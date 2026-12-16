@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "orc-content-package-example",
+  "title": "Example asset pack",
+  "kind": "asset-pack",
+  "repository": "https://github.com/OpenRollClient/orc-content-package-example",
+  "status": "awaiting-assets",
+  "release": null,
+  "relatedProjects": [],
+  "assets": []
+}

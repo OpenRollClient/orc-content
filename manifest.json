@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "orc-content",
+  "title": "Content",
+  "kind": "catalog",
+  "repository": "https://github.com/OpenRollClient/orc-content",
+  "status": "awaiting-assets",
+  "release": null,
+  "relatedProjects": [
+    "https://github.com/OpenRollClient/orc-content-base"
+  ],
+  "assets": [],
+  "projects": [
+    {
+      "id": "orc-vfx",
+      "title": "VFX",
+      "kind": "project",
+      "repository": "https://github.com/OpenRollClient/orc-vfx",
+      "manifest": "https://github.com/OpenRollClient/orc-vfx/blob/main/manifest.json"
+    },
+    {
+      "id": "orc-content-base",
+      "title": "Base content",
+      "kind": "base",
+      "repository": "https://github.com/OpenRollClient/orc-content-base",
+      "manifest": "https://github.com/OpenRollClient/orc-content-base/blob/main/manifest.json"
+    },
+    {
+      "id": "orc-content-package-dice",
+      "title": "Dice asset pack",
+      "kind": "asset-pack",
+      "repository": "https://github.com/OpenRollClient/orc-content-package-dice",
+      "manifest": "https://github.com/OpenRollClient/orc-content-package-dice/blob/main/manifest.json"
+    },
+    {
+      "id": "orc-content-package-vfxs",
+      "title": "VFX asset pack",
+      "kind": "asset-pack",
+      "repository": "https://github.com/OpenRollClient/orc-content-package-vfxs",
+      "manifest": "https://github.com/OpenRollClient/orc-content-package-vfxs/blob/main/manifest.json"
+    }
+  ],
+  "libraries": [
+    {
+      "repository": "https://github.com/OpenRollClient/dice",
+      "package": "@openrollclient/dice"
+    }
+  ]
+}
