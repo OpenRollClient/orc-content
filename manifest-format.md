@@ -18,3 +18,7 @@ Each repository owns its manifest.json. This is a public inventory for discovery
 The catalog also lists projects by id, title, kind, repository and manifest URL. Its libraries list gives the package name and repository of existing software. Follow each linked manifest for current availability.
 
 Use paths relative to the release root. Omit absolute paths, parent traversal, authoring credentials and local project settings. Check that all referenced dependencies resolve before marking a release available.
+
+## Entry packages
+
+The optional `entryRelease` object tracks structured game data separately from the media inventory. Verify `sha256` over the complete download before opening `catalogue` within the archive. Each payload has its own hash in that catalogue. Only `entries` are included. The `held` list identifies entries still under review. A candidate requires separate game integration and promotion.

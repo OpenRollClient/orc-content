@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<title>Spell library · OpenRollClient</title><link rel=icon href=orc.webp><link rel=stylesheet href=style.css>
+<header><img src=orc.webp width=44 height=44 alt="">OpenRollClient <nav><a href="#packs">Build a pack</a> <a href="#review">Contribute</a></nav></header>
+<main>
+<div class=eyebrow>CONTENT LIBRARY &nbsp; / &nbsp; SPELLS</div>
+<h1>Spell compendium</h1>
+<p id=summary role=status>Loading spell data…</p>
+<div class=layout>
+<aside>
+<label>Edition<select id=edition><option>SRD 5.1</option></select></label>
+<label>Search spells<input type=search id=q placeholder="Name, school or ID"></label>
+<label>Coverage<select id=filter><option>All spells</option><option>Paired</option><option>Awaiting review</option></select></label>
+<p id=count role=status></p><div id=list></div>
+</aside>
+<article id=detail tabindex=-1></article>
+</div>
+<section id=packs><h2>Build a custom spell pack</h2>
+<p>Choose a paired spell and load its example. Rename the pack, edit the note or add more unique spell IDs. Validate to preview the resolved entries and download your JSON. Edits stay in this browser.</p>
+<button id=load>Load selected spell</button> <a href="example.json" download>Two-spell template</a>
+<label>Pack JSON<textarea id=editor rows=11 spellcheck=false></textarea></label>
+<button id=validate>Validate pack</button> <a hidden id=download download=pack.json>Download JSON</a>
+<p id=result role=status></p>
+<p>This reference format links to public data by ID. It does not install content in the game. Keep the credits with redistributed data.</p></section>
+<section id=review><h2>Contribute to the game</h2><ol>
+<li>Choose a spell and open its GitHub proposal. Include the edition, page, field, proposed value, rights and a test case. Only submit material you can share.</li>
+<li>For a patch, fork the <a href="https://github.com/OpenRollClient/orc-content/tree/main">main branch</a>, follow the <a href="CONTRIBUTING.md">review template</a> and open a pull request against that branch.</li>
+<li>Maintainers check source rights, mapping, localization and behavior. Game inclusion requires separate integration, testing and release approval.</li></ol></section>
+<footer><h2>Sources & credits</h2><p id=credit></p>
+<p>Spell titles indexed, levels and schools normalized, selected mechanics summarized. ORC facts are partial. <a href="editions/5.1/spells.json">Slug index</a> · <a href="editions/5.1/reference.json">Reference data</a> · <a href="entries/spells/fireball.json">Canonical entry example</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></footer>
+</main><script type=module src=app.js></script></html>

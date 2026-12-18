@@ -45,5 +45,22 @@
       "repository": "https://github.com/OpenRollClient/dice",
       "package": "@openrollclient/dice"
     }
-  ]
+  ],
+  "entryRelease": {
+    "version": "0.1.0-rc.1",
+    "status": "candidate",
+    "downloadUrl": "https://github.com/OpenRollClient/orc-content/releases/download/spells-v0.1.0-rc.1/orc-spells-0.1.0-rc.1.zip",
+    "sha256": "ecf5c0beacbeb5f1c1b88df04fcce2d2963f5307f56741b9eee3b2100aad818e",
+    "catalogue": "entry-packages/public-spells/catalogue.json",
+    "entries": [
+      "cure-wounds",
+      "fireball",
+      "healing-word",
+      "magic-missile",
+      "shield"
+    ],
+    "held": [
+      "sleep"
+    ]
+  }
 }

@@ -1,0 +1,1609 @@
+{
+  "srd:5.1:acid-arrow": {
+    "page": 114,
+    "school": "evocation",
+    "level": 2
+  },
+  "srd:5.1:acid-splash": {
+    "page": 114,
+    "school": "conjuration",
+    "level": 0
+  },
+  "srd:5.1:aid": {
+    "page": 114,
+    "school": "abjuration",
+    "level": 2
+  },
+  "srd:5.1:alarm": {
+    "page": 114,
+    "school": "abjuration",
+    "level": 1
+  },
+  "srd:5.1:alter-self": {
+    "page": 114,
+    "school": "transmutation",
+    "level": 2
+  },
+  "srd:5.1:animal-friendship": {
+    "page": 115,
+    "school": "enchantment",
+    "level": 1
+  },
+  "srd:5.1:animal-messenger": {
+    "page": 115,
+    "school": "enchantment",
+    "level": 2
+  },
+  "srd:5.1:animal-shapes": {
+    "page": 115,
+    "school": "transmutation",
+    "level": 8
+  },
+  "srd:5.1:animate-dead": {
+    "page": 115,
+    "school": "necromancy",
+    "level": 3
+  },
+  "srd:5.1:animate-objects": {
+    "page": 116,
+    "school": "transmutation",
+    "level": 5
+  },
+  "srd:5.1:antilife-shell": {
+    "page": 116,
+    "school": "abjuration",
+    "level": 5
+  },
+  "srd:5.1:antimagic-field": {
+    "page": 117,
+    "school": "abjuration",
+    "level": 8
+  },
+  "srd:5.1:antipathy-sympathy": {
+    "page": 117,
+    "school": "enchantment",
+    "level": 8
+  },
+  "srd:5.1:arcane-eye": {
+    "page": 118,
+    "school": "divination",
+    "level": 4
+  },
+  "srd:5.1:arcane-hand": {
+    "page": 118,
+    "school": "evocation",
+    "level": 5
+  },
+  "srd:5.1:arcane-lock": {
+    "page": 118,
+    "school": "abjuration",
+    "level": 2
+  },
+  "srd:5.1:arcane-sword": {
+    "page": 119,
+    "school": "evocation",
+    "level": 7
+  },
+  "srd:5.1:arcanists-magic-aura": {
+    "page": 119,
+    "school": "illusion",
+    "level": 2
+  },
+  "srd:5.1:astral-projection": {
+    "page": 119,
+    "school": "necromancy",
+    "level": 9
+  },
+  "srd:5.1:augury": {
+    "page": 120,
+    "school": "divination",
+    "level": 2
+  },
+  "srd:5.1:awaken": {
+    "page": 120,
+    "school": "transmutation",
+    "level": 5
+  },
+  "srd:5.1:bane": {
+    "page": 120,
+    "school": "enchantment",
+    "level": 1
+  },
+  "srd:5.1:banishment": {
+    "page": 120,
+    "school": "abjuration",
+    "level": 4
+  },
+  "srd:5.1:barkskin": {
+    "page": 121,
+    "school": "transmutation",
+    "level": 2
+  },
+  "srd:5.1:beacon-of-hope": {
+    "page": 121,
+    "school": "abjuration",
+    "level": 3
+  },
+  "srd:5.1:bestow-curse": {
+    "page": 121,
+    "school": "necromancy",
+    "level": 3
+  },
+  "srd:5.1:black-tentacles": {
+    "page": 121,
+    "school": "conjuration",
+    "level": 4
+  },
+  "srd:5.1:blade-barrier": {
+    "page": 122,
+    "school": "evocation",
+    "level": 6
+  },
+  "srd:5.1:bless": {
+    "page": 122,
+    "school": "enchantment",
+    "level": 1
+  },
+  "srd:5.1:blight": {
+    "page": 122,
+    "school": "necromancy",
+    "level": 4
+  },
+  "srd:5.1:blindness-deafness": {
+    "page": 122,
+    "school": "necromancy",
+    "level": 2
+  },
+  "srd:5.1:blink": {
+    "page": 122,
+    "school": "transmutation",
+    "level": 3
+  },
+  "srd:5.1:blur": {
+    "page": 123,
+    "school": "illusion",
+    "level": 2
+  },
+  "srd:5.1:branding-smite": {
+    "page": 123,
+    "school": "evocation",
+    "level": 2
+  },
+  "srd:5.1:burning-hands": {
+    "page": 123,
+    "school": "evocation",
+    "level": 1
+  },
+  "srd:5.1:call-lightning": {
+    "page": 123,
+    "school": "conjuration",
+    "level": 3
+  },
+  "srd:5.1:calm-emotions": {
+    "page": 123,
+    "school": "enchantment",
+    "level": 2
+  },
+  "srd:5.1:chain-lightning": {
+    "page": 124,
+    "school": "evocation",
+    "level": 6
+  },
+  "srd:5.1:charm-person": {
+    "page": 124,
+    "school": "enchantment",
+    "level": 1
+  },
+  "srd:5.1:chill-touch": {
+    "page": 124,
+    "school": "necromancy",
+    "level": 0
+  },
+  "srd:5.1:circle-of-death": {
+    "page": 124,
+    "school": "necromancy",
+    "level": 6
+  },
+  "srd:5.1:clairvoyance": {
+    "page": 124,
+    "school": "divination",
+    "level": 3
+  },
+  "srd:5.1:clone": {
+    "page": 125,
+    "school": "necromancy",
+    "level": 8
+  },
+  "srd:5.1:cloudkill": {
+    "page": 125,
+    "school": "conjuration",
+    "level": 5
+  },
+  "srd:5.1:color-spray": {
+    "page": 125,
+    "school": "illusion",
+    "level": 1
+  },
+  "srd:5.1:command": {
+    "page": 125,
+    "school": "enchantment",
+    "level": 1
+  },
+  "srd:5.1:commune": {
+    "page": 126,
+    "school": "divination",
+    "level": 5
+  },
+  "srd:5.1:commune-with-nature": {
+    "page": 126,
+    "school": "divination",
+    "level": 5
+  },
+  "srd:5.1:comprehend-languages": {
+    "page": 126,
+    "school": "divination",
+    "level": 1
+  },
+  "srd:5.1:compulsion": {
+    "page": 126,
+    "school": "enchantment",
+    "level": 4
+  },
+  "srd:5.1:cone-of-cold": {
+    "page": 127,
+    "school": "evocation",
+    "level": 5
+  },
+  "srd:5.1:confusion": {
+    "page": 127,
+    "school": "enchantment",
+    "level": 4
+  },
+  "srd:5.1:conjure-animals": {
+    "page": 127,
+    "school": "conjuration",
+    "level": 3
+  },
+  "srd:5.1:conjure-celestial": {
+    "page": 127,
+    "school": "conjuration",
+    "level": 7
+  },
+  "srd:5.1:conjure-elemental": {
+    "page": 128,
+    "school": "conjuration",
+    "level": 5
+  },
+  "srd:5.1:conjure-fey": {
+    "page": 128,
+    "school": "conjuration",
+    "level": 6
+  },
+  "srd:5.1:conjure-minor-elementals": {
+    "page": 128,
+    "school": "conjuration",
+    "level": 4
+  },
+  "srd:5.1:conjure-woodland-beings": {
+    "page": 129,
+    "school": "conjuration",
+    "level": 4
+  },
+  "srd:5.1:contact-other-plane": {
+    "page": 129,
+    "school": "divination",
+    "level": 5
+  },
+  "srd:5.1:contagion": {
+    "page": 129,
+    "school": "necromancy",
+    "level": 5
+  },
+  "srd:5.1:contingency": {
+    "page": 130,
+    "school": "evocation",
+    "level": 6
+  },
+  "srd:5.1:continual-flame": {
+    "page": 130,
+    "school": "evocation",
+    "level": 2
+  },
+  "srd:5.1:control-water": {
+    "page": 130,
+    "school": "transmutation",
+    "level": 4
+  },
+  "srd:5.1:control-weather": {
+    "page": 131,
+    "school": "transmutation",
+    "level": 8
+  },
+  "srd:5.1:counterspell": {
+    "page": 131,
+    "school": "abjuration",
+    "level": 3
+  },
+  "srd:5.1:create-food-and-water": {
+    "page": 131,
+    "school": "conjuration",
+    "level": 3
+  },
+  "srd:5.1:create-or-destroy-water": {
+    "page": 132,
+    "school": "transmutation",
+    "level": 1
+  },
+  "srd:5.1:create-undead": {
+    "page": 132,
+    "school": "necromancy",
+    "level": 6
+  },
+  "srd:5.1:creation": {
+    "page": 132,
+    "school": "illusion",
+    "level": 5
+  },
+  "srd:5.1:cure-wounds": {
+    "page": 132,
+    "school": "evocation",
+    "level": 1,
+    "components": "V S",
+    "effect": "1d8 + spellcasting modifier"
+  },
+  "srd:5.1:dancing-lights": {
+    "page": 133,
+    "school": "evocation",
+    "level": 0
+  },
+  "srd:5.1:darkness": {
+    "page": 133,
+    "school": "evocation",
+    "level": 2
+  },
+  "srd:5.1:darkvision": {
+    "page": 133,
+    "school": "transmutation",
+    "level": 2
+  },
+  "srd:5.1:daylight": {
+    "page": 133,
+    "school": "evocation",
+    "level": 3
+  },
+  "srd:5.1:death-ward": {
+    "page": 133,
+    "school": "abjuration",
+    "level": 4
+  },
+  "srd:5.1:delayed-blast-fireball": {
+    "page": 133,
+    "school": "evocation",
+    "level": 7
+  },
+  "srd:5.1:demiplane": {
+    "page": 134,
+    "school": "conjuration",
+    "level": 8
+  },
+  "srd:5.1:detect-evil-and-good": {
+    "page": 134,
+    "school": "divination",
+    "level": 1
+  },
+  "srd:5.1:detect-magic": {
+    "page": 134,
+    "school": "divination",
+    "level": 1
+  },
+  "srd:5.1:detect-poison-and-disease": {
+    "page": 134,
+    "school": "divination",
+    "level": 1
+  },
+  "srd:5.1:detect-thoughts": {
+    "page": 135,
+    "school": "divination",
+    "level": 2
+  },
+  "srd:5.1:dimension-door": {
+    "page": 135,
+    "school": "conjuration",
+    "level": 4
+  },
+  "srd:5.1:disguise-self": {
+    "page": 135,
+    "school": "illusion",
+    "level": 1
+  },
+  "srd:5.1:disintegrate": {
+    "page": 135,
+    "school": "transmutation",
+    "level": 6
+  },
+  "srd:5.1:dispel-evil-and-good": {
+    "page": 136,
+    "school": "abjuration",
+    "level": 5
+  },
+  "srd:5.1:dispel-magic": {
+    "page": 136,
+    "school": "abjuration",
+    "level": 3
+  },
+  "srd:5.1:divination": {
+    "page": 136,
+    "school": "divination",
+    "level": 4
+  },
+  "srd:5.1:divine-favor": {
+    "page": 136,
+    "school": "evocation",
+    "level": 1
+  },
+  "srd:5.1:divine-word": {
+    "page": 137,
+    "school": "evocation",
+    "level": 7
+  },
+  "srd:5.1:dominate-beast": {
+    "page": 137,
+    "school": "enchantment",
+    "level": 4
+  },
+  "srd:5.1:dominate-monster": {
+    "page": 137,
+    "school": "enchantment",
+    "level": 8
+  },
+  "srd:5.1:dominate-person": {
+    "page": 138,
+    "school": "enchantment",
+    "level": 5
+  },
+  "srd:5.1:dream": {
+    "page": 138,
+    "school": "illusion",
+    "level": 5
+  },
+  "srd:5.1:druidcraft": {
+    "page": 138,
+    "school": "transmutation",
+    "level": 0
+  },
+  "srd:5.1:earthquake": {
+    "page": 139,
+    "school": "evocation",
+    "level": 8
+  },
+  "srd:5.1:eldritch-blast": {
+    "page": 139,
+    "school": "evocation",
+    "level": 0
+  },
+  "srd:5.1:enhance-ability": {
+    "page": 139,
+    "school": "transmutation",
+    "level": 2
+  },
+  "srd:5.1:enlarge-reduce": {
+    "page": 140,
+    "school": "transmutation",
+    "level": 2
+  },
+  "srd:5.1:entangle": {
+    "page": 140,
+    "school": "conjuration",
+    "level": 1
+  },
+  "srd:5.1:enthrall": {
+    "page": 140,
+    "school": "enchantment",
+    "level": 2
+  },
+  "srd:5.1:etherealness": {
+    "page": 140,
+    "school": "transmutation",
+    "level": 7
+  },
+  "srd:5.1:expeditious-retreat": {
+    "page": 141,
+    "school": "transmutation",
+    "level": 1
+  },
+  "srd:5.1:eyebite": {
+    "page": 141,
+    "school": "necromancy",
+    "level": 6
+  },
+  "srd:5.1:fabricate": {
+    "page": 141,
+    "school": "transmutation",
+    "level": 4
+  },
+  "srd:5.1:faerie-fire": {
+    "page": 141,
+    "school": "evocation",
+    "level": 1
+  },
+  "srd:5.1:faithful-hound": {
+    "page": 142,
+    "school": "conjuration",
+    "level": 4
+  },
+  "srd:5.1:false-life": {
+    "page": 142,
+    "school": "necromancy",
+    "level": 1
+  },
+  "srd:5.1:fear": {
+    "page": 142,
+    "school": "illusion",
+    "level": 3
+  },
+  "srd:5.1:feather-fall": {
+    "page": 142,
+    "school": "transmutation",
+    "level": 1
+  },
+  "srd:5.1:feeblemind": {
+    "page": 142,
+    "school": "enchantment",
+    "level": 8
+  },
+  "srd:5.1:find-familiar": {
+    "page": 143,
+    "school": "conjuration",
+    "level": 1
+  },
+  "srd:5.1:find-steed": {
+    "page": 143,
+    "school": "conjuration",
+    "level": 2
+  },
+  "srd:5.1:find-the-path": {
+    "page": 143,
+    "school": "divination",
+    "level": 6
+  },
+  "srd:5.1:find-traps": {
+    "page": 144,
+    "school": "divination",
+    "level": 2
+  },
+  "srd:5.1:finger-of-death": {
+    "page": 144,
+    "school": "necromancy",
+    "level": 7
+  },
+  "srd:5.1:fireball": {
+    "page": 144,
+    "school": "evocation",
+    "level": 3,
+    "components": "V S M",
+    "effect": "8d6 fire"
+  },
+  "srd:5.1:fire-bolt": {
+    "page": 144,
+    "school": "evocation",
+    "level": 0
+  },
+  "srd:5.1:fire-shield": {
+    "page": 144,
+    "school": "evocation",
+    "level": 4
+  },
+  "srd:5.1:fire-storm": {
+    "page": 145,
+    "school": "evocation",
+    "level": 7
+  },
+  "srd:5.1:flame-blade": {
+    "page": 145,
+    "school": "evocation",
+    "level": 2
+  },
+  "srd:5.1:flame-strike": {
+    "page": 145,
+    "school": "evocation",
+    "level": 5
+  },
+  "srd:5.1:flaming-sphere": {
+    "page": 145,
+    "school": "conjuration",
+    "level": 2
+  },
+  "srd:5.1:flesh-to-stone": {
+    "page": 145,
+    "school": "transmutation",
+    "level": 6
+  },
+  "srd:5.1:floating-disk": {
+    "page": 146,
+    "school": "conjuration",
+    "level": 1
+  },
+  "srd:5.1:fly": {
+    "page": 146,
+    "school": "transmutation",
+    "level": 3
+  },
+  "srd:5.1:fog-cloud": {
+    "page": 146,
+    "school": "conjuration",
+    "level": 1
+  },
+  "srd:5.1:forbiddance": {
+    "page": 146,
+    "school": "abjuration",
+    "level": 6
+  },
+  "srd:5.1:forcecage": {
+    "page": 147,
+    "school": "evocation",
+    "level": 7
+  },
+  "srd:5.1:foresight": {
+    "page": 147,
+    "school": "divination",
+    "level": 9
+  },
+  "srd:5.1:freedom-of-movement": {
+    "page": 147,
+    "school": "abjuration",
+    "level": 4
+  },
+  "srd:5.1:freezing-sphere": {
+    "page": 147,
+    "school": "evocation",
+    "level": 6
+  },
+  "srd:5.1:gaseous-form": {
+    "page": 148,
+    "school": "transmutation",
+    "level": 3
+  },
+  "srd:5.1:gate": {
+    "page": 148,
+    "school": "conjuration",
+    "level": 9
+  },
+  "srd:5.1:geas": {
+    "page": 148,
+    "school": "enchantment",
+    "level": 5
+  },
+  "srd:5.1:gentle-repose": {
+    "page": 148,
+    "school": "necromancy",
+    "level": 2
+  },
+  "srd:5.1:giant-insect": {
+    "page": 149,
+    "school": "transmutation",
+    "level": 4
+  },
+  "srd:5.1:glibness": {
+    "page": 149,
+    "school": "transmutation",
+    "level": 8
+  },
+  "srd:5.1:globe-of-invulnerability": {
+    "page": 149,
+    "school": "abjuration",
+    "level": 6
+  },
+  "srd:5.1:glyph-of-warding": {
+    "page": 149,
+    "school": "abjuration",
+    "level": 3
+  },
+  "srd:5.1:goodberry": {
+    "page": 150,
+    "school": "transmutation",
+    "level": 1
+  },
+  "srd:5.1:grease": {
+    "page": 150,
+    "school": "conjuration",
+    "level": 1
+  },
+  "srd:5.1:greater-invisibility": {
+    "page": 150,
+    "school": "illusion",
+    "level": 4
+  },
+  "srd:5.1:greater-restoration": {
+    "page": 150,
+    "school": "abjuration",
+    "level": 5
+  },
+  "srd:5.1:guardian-of-faith": {
+    "page": 150,
+    "school": "conjuration",
+    "level": 4
+  },
+  "srd:5.1:guards-and-wards": {
+    "page": 151,
+    "school": "abjuration",
+    "level": 6
+  },
+  "srd:5.1:guidance": {
+    "page": 151,
+    "school": "divination",
+    "level": 0
+  },
+  "srd:5.1:guiding-bolt": {
+    "page": 151,
+    "school": "evocation",
+    "level": 1
+  },
+  "srd:5.1:gust-of-wind": {
+    "page": 152,
+    "school": "evocation",
+    "level": 2
+  },
+  "srd:5.1:hallow": {
+    "page": 152,
+    "school": "evocation",
+    "level": 5
+  },
+  "srd:5.1:hallucinatory-terrain": {
+    "page": 152,
+    "school": "illusion",
+    "level": 4
+  },
+  "srd:5.1:harm": {
+    "page": 153,
+    "school": "necromancy",
+    "level": 6
+  },
+  "srd:5.1:haste": {
+    "page": 153,
+    "school": "transmutation",
+    "level": 3
+  },
+  "srd:5.1:heal": {
+    "page": 153,
+    "school": "evocation",
+    "level": 6
+  },
+  "srd:5.1:healing-word": {
+    "page": 153,
+    "school": "evocation",
+    "level": 1,
+    "components": "V",
+    "effect": "1d4 + spellcasting modifier"
+  },
+  "srd:5.1:heat-metal": {
+    "page": 153,
+    "school": "transmutation",
+    "level": 2
+  },
+  "srd:5.1:hellish-rebuke": {
+    "page": 154,
+    "school": "evocation",
+    "level": 1
+  },
+  "srd:5.1:heroes-feast": {
+    "page": 154,
+    "school": "conjuration",
+    "level": 6
+  },
+  "srd:5.1:heroism": {
+    "page": 154,
+    "school": "enchantment",
+    "level": 1
+  },
+  "srd:5.1:hideous-laughter": {
+    "page": 154,
+    "school": "enchantment",
+    "level": 1
+  },
+  "srd:5.1:hold-monster": {
+    "page": 154,
+    "school": "enchantment",
+    "level": 5
+  },
+  "srd:5.1:hold-person": {
+    "page": 154,
+    "school": "enchantment",
+    "level": 2
+  },
+  "srd:5.1:holy-aura": {
+    "page": 155,
+    "school": "abjuration",
+    "level": 8
+  },
+  "srd:5.1:hunters-mark": {
+    "page": 155,
+    "school": "divination",
+    "level": 1
+  },
+  "srd:5.1:hypnotic-pattern": {
+    "page": 155,
+    "school": "illusion",
+    "level": 3
+  },
+  "srd:5.1:ice-storm": {
+    "page": 155,
+    "school": "evocation",
+    "level": 4
+  },
+  "srd:5.1:identify": {
+    "page": 155,
+    "school": "divination",
+    "level": 1
+  },
+  "srd:5.1:illusory-script": {
+    "page": 156,
+    "school": "illusion",
+    "level": 1
+  },
+  "srd:5.1:imprisonment": {
+    "page": 156,
+    "school": "abjuration",
+    "level": 9
+  },
+  "srd:5.1:incendiary-cloud": {
+    "page": 157,
+    "school": "conjuration",
+    "level": 8
+  },
+  "srd:5.1:inflict-wounds": {
+    "page": 157,
+    "school": "necromancy",
+    "level": 1
+  },
+  "srd:5.1:insect-plague": {
+    "page": 157,
+    "school": "conjuration",
+    "level": 5
+  },
+  "srd:5.1:instant-summons": {
+    "page": 157,
+    "school": "conjuration",
+    "level": 6
+  },
+  "srd:5.1:invisibility": {
+    "page": 157,
+    "school": "illusion",
+    "level": 2
+  },
+  "srd:5.1:irresistible-dance": {
+    "page": 158,
+    "school": "enchantment",
+    "level": 6
+  },
+  "srd:5.1:jump": {
+    "page": 158,
+    "school": "transmutation",
+    "level": 1
+  },
+  "srd:5.1:knock": {
+    "page": 158,
+    "school": "transmutation",
+    "level": 2
+  },
+  "srd:5.1:legend-lore": {
+    "page": 158,
+    "school": "divination",
+    "level": 5
+  },
+  "srd:5.1:lesser-restoration": {
+    "page": 158,
+    "school": "abjuration",
+    "level": 2
+  },
+  "srd:5.1:levitate": {
+    "page": 158,
+    "school": "transmutation",
+    "level": 2
+  },
+  "srd:5.1:light": {
+    "page": 159,
+    "school": "evocation",
+    "level": 0
+  },
+  "srd:5.1:lightning-bolt": {
+    "page": 159,
+    "school": "evocation",
+    "level": 3
+  },
+  "srd:5.1:locate-animals-or-plants": {
+    "page": 159,
+    "school": "divination",
+    "level": 2
+  },
+  "srd:5.1:locate-creature": {
+    "page": 159,
+    "school": "divination",
+    "level": 4
+  },
+  "srd:5.1:locate-object": {
+    "page": 159,
+    "school": "divination",
+    "level": 2
+  },
+  "srd:5.1:longstrider": {
+    "page": 160,
+    "school": "transmutation",
+    "level": 1
+  },
+  "srd:5.1:mage-armor": {
+    "page": 160,
+    "school": "abjuration",
+    "level": 1
+  },
+  "srd:5.1:mage-hand": {
+    "page": 160,
+    "school": "conjuration",
+    "level": 0
+  },
+  "srd:5.1:magic-circle": {
+    "page": 160,
+    "school": "abjuration",
+    "level": 3
+  },
+  "srd:5.1:magic-jar": {
+    "page": 160,
+    "school": "necromancy",
+    "level": 6
+  },
+  "srd:5.1:magic-missile": {
+    "page": 161,
+    "school": "evocation",
+    "level": 1,
+    "components": "V S",
+    "effect": "1d4+1 force per dart × 3"
+  },
+  "srd:5.1:magic-mouth": {
+    "page": 161,
+    "school": "illusion",
+    "level": 2
+  },
+  "srd:5.1:magic-weapon": {
+    "page": 161,
+    "school": "transmutation",
+    "level": 2
+  },
+  "srd:5.1:magnificent-mansion": {
+    "page": 162,
+    "school": "conjuration",
+    "level": 7
+  },
+  "srd:5.1:major-image": {
+    "page": 162,
+    "school": "illusion",
+    "level": 3
+  },
+  "srd:5.1:mass-cure-wounds": {
+    "page": 162,
+    "school": "evocation",
+    "level": 5
+  },
+  "srd:5.1:mass-heal": {
+    "page": 163,
+    "school": "evocation",
+    "level": 9
+  },
+  "srd:5.1:mass-healing-word": {
+    "page": 163,
+    "school": "evocation",
+    "level": 3
+  },
+  "srd:5.1:mass-suggestion": {
+    "page": 163,
+    "school": "enchantment",
+    "level": 6
+  },
+  "srd:5.1:maze": {
+    "page": 163,
+    "school": "conjuration",
+    "level": 8
+  },
+  "srd:5.1:meld-into-stone": {
+    "page": 163,
+    "school": "transmutation",
+    "level": 3
+  },
+  "srd:5.1:mending": {
+    "page": 164,
+    "school": "transmutation",
+    "level": 0
+  },
+  "srd:5.1:message": {
+    "page": 164,
+    "school": "transmutation",
+    "level": 0
+  },
+  "srd:5.1:meteor-swarm": {
+    "page": 164,
+    "school": "evocation",
+    "level": 9
+  },
+  "srd:5.1:mind-blank": {
+    "page": 164,
+    "school": "abjuration",
+    "level": 8
+  },
+  "srd:5.1:minor-illusion": {
+    "page": 164,
+    "school": "illusion",
+    "level": 0
+  },
+  "srd:5.1:mirage-arcane": {
+    "page": 165,
+    "school": "illusion",
+    "level": 7
+  },
+  "srd:5.1:mirror-image": {
+    "page": 165,
+    "school": "illusion",
+    "level": 2
+  },
+  "srd:5.1:mislead": {
+    "page": 165,
+    "school": "illusion",
+    "level": 5
+  },
+  "srd:5.1:misty-step": {
+    "page": 165,
+    "school": "conjuration",
+    "level": 2
+  },
+  "srd:5.1:modify-memory": {
+    "page": 166,
+    "school": "enchantment",
+    "level": 5
+  },
+  "srd:5.1:moonbeam": {
+    "page": 166,
+    "school": "evocation",
+    "level": 2
+  },
+  "srd:5.1:move-earth": {
+    "page": 166,
+    "school": "transmutation",
+    "level": 6
+  },
+  "srd:5.1:nondetection": {
+    "page": 167,
+    "school": "abjuration",
+    "level": 3
+  },
+  "srd:5.1:pass-without-trace": {
+    "page": 167,
+    "school": "abjuration",
+    "level": 2
+  },
+  "srd:5.1:passwall": {
+    "page": 167,
+    "school": "transmutation",
+    "level": 5
+  },
+  "srd:5.1:phantasmal-killer": {
+    "page": 167,
+    "school": "illusion",
+    "level": 4
+  },
+  "srd:5.1:phantom-steed": {
+    "page": 167,
+    "school": "illusion",
+    "level": 3
+  },
+  "srd:5.1:planar-ally": {
+    "page": 168,
+    "school": "conjuration",
+    "level": 6
+  },
+  "srd:5.1:planar-binding": {
+    "page": 168,
+    "school": "abjuration",
+    "level": 5
+  },
+  "srd:5.1:plane-shift": {
+    "page": 168,
+    "school": "conjuration",
+    "level": 7
+  },
+  "srd:5.1:plant-growth": {
+    "page": 169,
+    "school": "transmutation",
+    "level": 3
+  },
+  "srd:5.1:poison-spray": {
+    "page": 169,
+    "school": "conjuration",
+    "level": 0
+  },
+  "srd:5.1:polymorph": {
+    "page": 169,
+    "school": "transmutation",
+    "level": 4
+  },
+  "srd:5.1:power-word-kill": {
+    "page": 170,
+    "school": "enchantment",
+    "level": 9
+  },
+  "srd:5.1:power-word-stun": {
+    "page": 170,
+    "school": "enchantment",
+    "level": 8
+  },
+  "srd:5.1:prayer-of-healing": {
+    "page": 170,
+    "school": "evocation",
+    "level": 2
+  },
+  "srd:5.1:prestidigitation": {
+    "page": 170,
+    "school": "transmutation",
+    "level": 0
+  },
+  "srd:5.1:prismatic-spray": {
+    "page": 170,
+    "school": "evocation",
+    "level": 7
+  },
+  "srd:5.1:prismatic-wall": {
+    "page": 171,
+    "school": "abjuration",
+    "level": 9
+  },
+  "srd:5.1:private-sanctum": {
+    "page": 171,
+    "school": "abjuration",
+    "level": 4
+  },
+  "srd:5.1:produce-flame": {
+    "page": 172,
+    "school": "conjuration",
+    "level": 0
+  },
+  "srd:5.1:programmed-illusion": {
+    "page": 172,
+    "school": "illusion",
+    "level": 6
+  },
+  "srd:5.1:project-image": {
+    "page": 172,
+    "school": "illusion",
+    "level": 7
+  },
+  "srd:5.1:protection-from-energy": {
+    "page": 173,
+    "school": "abjuration",
+    "level": 3
+  },
+  "srd:5.1:protection-from-evil-and-good": {
+    "page": 173,
+    "school": "abjuration",
+    "level": 1
+  },
+  "srd:5.1:protection-from-poison": {
+    "page": 173,
+    "school": "abjuration",
+    "level": 2
+  },
+  "srd:5.1:purify-food-and-drink": {
+    "page": 173,
+    "school": "transmutation",
+    "level": 1
+  },
+  "srd:5.1:raise-dead": {
+    "page": 173,
+    "school": "necromancy",
+    "level": 5
+  },
+  "srd:5.1:ray-of-enfeeblement": {
+    "page": 174,
+    "school": "necromancy",
+    "level": 2
+  },
+  "srd:5.1:ray-of-frost": {
+    "page": 174,
+    "school": "evocation",
+    "level": 0
+  },
+  "srd:5.1:regenerate": {
+    "page": 174,
+    "school": "transmutation",
+    "level": 7
+  },
+  "srd:5.1:reincarnate": {
+    "page": 174,
+    "school": "transmutation",
+    "level": 5
+  },
+  "srd:5.1:remove-curse": {
+    "page": 174,
+    "school": "abjuration",
+    "level": 3
+  },
+  "srd:5.1:resilient-sphere": {
+    "page": 175,
+    "school": "evocation",
+    "level": 4
+  },
+  "srd:5.1:resistance": {
+    "page": 175,
+    "school": "abjuration",
+    "level": 0
+  },
+  "srd:5.1:resurrection": {
+    "page": 175,
+    "school": "necromancy",
+    "level": 7
+  },
+  "srd:5.1:reverse-gravity": {
+    "page": 175,
+    "school": "transmutation",
+    "level": 7
+  },
+  "srd:5.1:revivify": {
+    "page": 175,
+    "school": "necromancy",
+    "level": 3
+  },
+  "srd:5.1:rope-trick": {
+    "page": 176,
+    "school": "transmutation",
+    "level": 2
+  },
+  "srd:5.1:sacred-flame": {
+    "page": 176,
+    "school": "evocation",
+    "level": 0
+  },
+  "srd:5.1:sanctuary": {
+    "page": 176,
+    "school": "abjuration",
+    "level": 1
+  },
+  "srd:5.1:scorching-ray": {
+    "page": 176,
+    "school": "evocation",
+    "level": 2
+  },
+  "srd:5.1:scrying": {
+    "page": 176,
+    "school": "divination",
+    "level": 5
+  },
+  "srd:5.1:secret-chest": {
+    "page": 177,
+    "school": "conjuration",
+    "level": 4
+  },
+  "srd:5.1:see-invisibility": {
+    "page": 177,
+    "school": "divination",
+    "level": 2
+  },
+  "srd:5.1:seeming": {
+    "page": 177,
+    "school": "illusion",
+    "level": 5
+  },
+  "srd:5.1:sending": {
+    "page": 177,
+    "school": "evocation",
+    "level": 3
+  },
+  "srd:5.1:sequester": {
+    "page": 178,
+    "school": "transmutation",
+    "level": 7
+  },
+  "srd:5.1:shapechange": {
+    "page": 178,
+    "school": "transmutation",
+    "level": 9
+  },
+  "srd:5.1:shatter": {
+    "page": 178,
+    "school": "evocation",
+    "level": 2
+  },
+  "srd:5.1:shield": {
+    "page": 179,
+    "school": "abjuration",
+    "level": 1,
+    "components": "V S",
+    "effect": "+5 AC"
+  },
+  "srd:5.1:shield-of-faith": {
+    "page": 179,
+    "school": "abjuration",
+    "level": 1
+  },
+  "srd:5.1:shillelagh": {
+    "page": 179,
+    "school": "transmutation",
+    "level": 0
+  },
+  "srd:5.1:shocking-grasp": {
+    "page": 179,
+    "school": "evocation",
+    "level": 0
+  },
+  "srd:5.1:silence": {
+    "page": 179,
+    "school": "illusion",
+    "level": 2
+  },
+  "srd:5.1:silent-image": {
+    "page": 179,
+    "school": "illusion",
+    "level": 1
+  },
+  "srd:5.1:simulacrum": {
+    "page": 180,
+    "school": "illusion",
+    "level": 7
+  },
+  "srd:5.1:sleep": {
+    "page": 180,
+    "school": "enchantment",
+    "level": 1,
+    "components": "V S M",
+    "effect": "5d8 HP pool"
+  },
+  "srd:5.1:sleet-storm": {
+    "page": 180,
+    "school": "conjuration",
+    "level": 3
+  },
+  "srd:5.1:slow": {
+    "page": 180,
+    "school": "transmutation",
+    "level": 3
+  },
+  "srd:5.1:spare-the-dying": {
+    "page": 181,
+    "school": "necromancy",
+    "level": 0
+  },
+  "srd:5.1:speak-with-animals": {
+    "page": 181,
+    "school": "divination",
+    "level": 1
+  },
+  "srd:5.1:speak-with-dead": {
+    "page": 181,
+    "school": "necromancy",
+    "level": 3
+  },
+  "srd:5.1:speak-with-plants": {
+    "page": 181,
+    "school": "transmutation",
+    "level": 3
+  },
+  "srd:5.1:spider-climb": {
+    "page": 182,
+    "school": "transmutation",
+    "level": 2
+  },
+  "srd:5.1:spike-growth": {
+    "page": 182,
+    "school": "transmutation",
+    "level": 2
+  },
+  "srd:5.1:spirit-guardians": {
+    "page": 182,
+    "school": "conjuration",
+    "level": 3
+  },
+  "srd:5.1:spiritual-weapon": {
+    "page": 182,
+    "school": "evocation",
+    "level": 2
+  },
+  "srd:5.1:stinking-cloud": {
+    "page": 182,
+    "school": "conjuration",
+    "level": 3
+  },
+  "srd:5.1:stone-shape": {
+    "page": 183,
+    "school": "transmutation",
+    "level": 4
+  },
+  "srd:5.1:stoneskin": {
+    "page": 183,
+    "school": "abjuration",
+    "level": 4
+  },
+  "srd:5.1:storm-of-vengeance": {
+    "page": 183,
+    "school": "conjuration",
+    "level": 9
+  },
+  "srd:5.1:suggestion": {
+    "page": 183,
+    "school": "enchantment",
+    "level": 2
+  },
+  "srd:5.1:sunbeam": {
+    "page": 184,
+    "school": "evocation",
+    "level": 6
+  },
+  "srd:5.1:sunburst": {
+    "page": 184,
+    "school": "evocation",
+    "level": 8
+  },
+  "srd:5.1:symbol": {
+    "page": 184,
+    "school": "abjuration",
+    "level": 7
+  },
+  "srd:5.1:telekinesis": {
+    "page": 185,
+    "school": "transmutation",
+    "level": 5
+  },
+  "srd:5.1:telepathic-bond": {
+    "page": 185,
+    "school": "divination",
+    "level": 5
+  },
+  "srd:5.1:teleport": {
+    "page": 185,
+    "school": "conjuration",
+    "level": 7
+  },
+  "srd:5.1:teleportation-circle": {
+    "page": 186,
+    "school": "conjuration",
+    "level": 5
+  },
+  "srd:5.1:thaumaturgy": {
+    "page": 187,
+    "school": "transmutation",
+    "level": 0
+  },
+  "srd:5.1:thunderwave": {
+    "page": 187,
+    "school": "evocation",
+    "level": 1
+  },
+  "srd:5.1:time-stop": {
+    "page": 187,
+    "school": "transmutation",
+    "level": 9
+  },
+  "srd:5.1:tiny-hut": {
+    "page": 187,
+    "school": "evocation",
+    "level": 3
+  },
+  "srd:5.1:tongues": {
+    "page": 187,
+    "school": "divination",
+    "level": 3
+  },
+  "srd:5.1:transport-via-plants": {
+    "page": 188,
+    "school": "conjuration",
+    "level": 6
+  },
+  "srd:5.1:tree-stride": {
+    "page": 188,
+    "school": "conjuration",
+    "level": 5
+  },
+  "srd:5.1:true-polymorph": {
+    "page": 188,
+    "school": "transmutation",
+    "level": 9
+  },
+  "srd:5.1:true-resurrection": {
+    "page": 189,
+    "school": "necromancy",
+    "level": 9
+  },
+  "srd:5.1:true-seeing": {
+    "page": 189,
+    "school": "divination",
+    "level": 6
+  },
+  "srd:5.1:true-strike": {
+    "page": 189,
+    "school": "divination",
+    "level": 0
+  },
+  "srd:5.1:unseen-servant": {
+    "page": 189,
+    "school": "conjuration",
+    "level": 1
+  },
+  "srd:5.1:vampiric-touch": {
+    "page": 189,
+    "school": "necromancy",
+    "level": 3
+  },
+  "srd:5.1:vicious-mockery": {
+    "page": 189,
+    "school": "enchantment",
+    "level": 0
+  },
+  "srd:5.1:wall-of-fire": {
+    "page": 190,
+    "school": "evocation",
+    "level": 4
+  },
+  "srd:5.1:wall-of-force": {
+    "page": 190,
+    "school": "evocation",
+    "level": 5
+  },
+  "srd:5.1:wall-of-ice": {
+    "page": 190,
+    "school": "evocation",
+    "level": 6
+  },
+  "srd:5.1:wall-of-stone": {
+    "page": 190,
+    "school": "evocation",
+    "level": 5
+  },
+  "srd:5.1:wall-of-thorns": {
+    "page": 191,
+    "school": "conjuration",
+    "level": 6
+  },
+  "srd:5.1:warding-bond": {
+    "page": 191,
+    "school": "abjuration",
+    "level": 2
+  },
+  "srd:5.1:water-breathing": {
+    "page": 191,
+    "school": "transmutation",
+    "level": 3
+  },
+  "srd:5.1:water-walk": {
+    "page": 191,
+    "school": "transmutation",
+    "level": 3
+  },
+  "srd:5.1:web": {
+    "page": 192,
+    "school": "conjuration",
+    "level": 2
+  },
+  "srd:5.1:weird": {
+    "page": 192,
+    "school": "illusion",
+    "level": 9
+  },
+  "srd:5.1:wind-walk": {
+    "page": 192,
+    "school": "transmutation",
+    "level": 6
+  },
+  "srd:5.1:wind-wall": {
+    "page": 192,
+    "school": "evocation",
+    "level": 3
+  },
+  "srd:5.1:wish": {
+    "page": 193,
+    "school": "conjuration",
+    "level": 9
+  },
+  "srd:5.1:word-of-recall": {
+    "page": 193,
+    "school": "conjuration",
+    "level": 6
+  },
+  "srd:5.1:zone-of-truth": {
+    "page": 193,
+    "school": "enchantment",
+    "level": 2
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "kind": "ability",
+  "category": "spell",
+  "slug": "magic-missile",
+  "template": "TEMPLATE_ABILITY__SPELL__ATTACK__RANGED__TARGET_ACTOR",
+  "name": {
+    "en": "Magic Missile",
+    "es": "Misil mágico",
+    "de": "Magische Rakete",
+    "fr": "Missile magique",
+    "zh": "魔法飞弹",
+    "jp": "マジックミサイル"
+  },
+  "desc": {
+    "en": "The caster conjures darts of pure magical force that streak unerringly to their marks, never missing. A reliable staple for picking off weak or hidden foes, its glowing bolts can be split among several targets or massed against one.",
+    "es": "El lanzador conjura dardos de pura fuerza mágica que se lanzan infaliblemente hacia sus blancos, sin fallar jamás. Un recurso fiable para abatir a enemigos débiles u ocultos, sus destellantes proyectiles pueden repartirse entre varios objetivos o concentrarse en uno solo.",
+    "de": "Der Zaubernde beschwört Pfeile aus reiner magischer Kraft, die unfehlbar auf ihre Ziele zurasen und nie verfehlen. Ein verlässliches Mittel, um schwache oder verborgene Feinde auszuschalten; seine leuchtenden Geschosse lassen sich auf mehrere Ziele verteilen oder auf ein einziges bündeln.",
+    "fr": "Le lanceur invoque des fléchettes de pure force magique qui filent immanquablement vers leurs cibles, sans jamais manquer. Valeur sûre pour éliminer les ennemis faibles ou dissimulés, ses projectiles lumineux peuvent se répartir entre plusieurs cibles ou se concentrer sur une seule.",
+    "zh": "施法者凝聚出纯粹魔法力量的飞镖，百发百中地射向目标，从不落空。它是清除虚弱或隐蔽敌人的可靠手段，其发光的弹丸可分散射向数个目标，也可尽数集中于一个。",
+    "jp": "術者は純粋な魔力の矢を生み出し、狙いを外すことなく的へ飛翔させる。弱き敵や隠れた敵を仕留める頼れる定番であり、その輝く弾は複数の対象に分けても、一体に集中させてもよい。"
+  },
+  "activationTemplate": "DEFAULT_ACTIVATION_ONE_ACTION",
+  "rangeTemplate": "DEFAULT_ABILITY_RANGE_RANGED__120FT",
+  "areaTemplate": "DEFAULT_ABILITY_AREA_ACTOR",
+  "activation": {
+    "type": 1,
+    "cost": 1,
+    "costType": 1,
+    "condition": ""
+  },
+  "range": {
+    "type": 16,
+    "distance": 36,
+    "flags": 4
+  },
+  "area": {
+    "shape": 0,
+    "size": 0,
+    "flags": 4,
+    "width": 0,
+    "height": 0
+  },
+  "type": 65,
+  "flags": 576,
+  "flags_extra": 393217,
+  "flags_family": 131088,
+  "flags_source": 1048616,
+  "flags_rarity": 1024,
+  "flags_genre": 1073741824,
+  "flags_visibility": 1,
+  "criteria_grant": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 4096,
+      "targetId": "",
+      "flags": 128,
+      "value": 1
+    }
+  ],
+  "criteria_usage": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 256,
+      "value": 1
+    }
+  ],
+  "criteria_target": [
+    {
+      "type": 128,
+      "target": 4,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 2048,
+      "value": 1
+    }
+  ],
+  "attributes": {},
+  "symbols": {
+    "type": [
+      "CoreMechanic",
+      "Spell"
+    ],
+    "flags": [
+      "Attack",
+      "Ranged"
+    ],
+    "flags_extra": [
+      "Core",
+      "Verbal",
+      "Somatic"
+    ],
+    "flags_family": [
+      "Evocation",
+      "Generic"
+    ],
+    "flags_source": [
+      "Arcane",
+      "Natural",
+      "Force"
+    ],
+    "flags_rarity": [
+      "Common"
+    ],
+    "flags_genre": [
+      "Universal"
+    ],
+    "flags_visibility": [
+      "Public"
+    ],
+    "range": {
+      "type": [
+        "Ranged"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "area": {
+      "shape": [
+        "None"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "activation": {
+      "type": [
+        "Action"
+      ],
+      "costType": [
+        "Action"
+      ]
+    },
+    "effects": [
+      {
+        "type": [
+          "Damage"
+        ],
+        "flags": [
+          "Modify",
+          "TargetsAttribute"
+        ],
+        "flags_source": [
+          "Force"
+        ],
+        "flags_visibility": [
+          "Gamemaster",
+          "Player_CalculatedOwnership"
+        ],
+        "duration": {
+          "type": [
+            "Permanent"
+          ],
+          "flags": [
+            "Automatic"
+          ]
+        },
+        "definedTarget": {
+          "type": [
+            "Target"
+          ]
+        }
+      }
+    ]
+  },
+  "effectTemplates": [
+    [
+      "TEMPLATE_EFFECT_DAMAGE"
+    ]
+  ],
+  "effects": [
+    {
+      "variables": [],
+      "title": {
+        "en": "{{@this.source}} Damage",
+        "es": "{{@this.source}} Daño",
+        "de": "{{@this.source}} Schaden",
+        "fr": "{{@this.source}} Dégâts",
+        "zh": "{{@this.source}} 伤害",
+        "jp": "{{@this.source}} ダメージ"
+      },
+      "desc": {
+        "en": "Deals {{@this.diceNotation}} of {{@this.source}} damage",
+        "es": "Inflige {{@this.diceNotation}} de daño",
+        "de": "Verursacht {{@this.diceNotation}} Schaden",
+        "fr": "Inflige {{@this.diceNotation}} de dégâts",
+        "zh": "造成 {{@this.diceNotation}} 伤害",
+        "jp": "ダメージを与える"
+      },
+      "duration": {
+        "value": 0,
+        "type": 0,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "definedOwner": {
+        "property": "",
+        "slug": "",
+        "type": 2,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "flags_source": 1048576,
+      "flags_family": 0,
+      "flags_visibility": 12,
+      "flags": 10,
+      "flags_extra": 16,
+      "definedTarget": {
+        "property": "value",
+        "slug": "health",
+        "type": 4,
+        "flags": 10,
+        "flags_extra": 16
+      },
+      "type": 2,
+      "diceNotation": "3d4+3",
+      "value": 0
+    }
+  ],
+  "links": [],
+  "contents": [
+    {
+      "text": {
+        "en": "Darts of magical force streak toward their chosen targets with unerring purpose, their paths guided by the spell rather than ordinary aim.",
+        "es": "Dardos de fuerza mágica se precipitan hacia sus objetivos elegidos con dirección infalible, guiados por el conjuro en vez de la puntería ordinaria.",
+        "de": "Geschosse aus magischer Kraft schießen unfehlbar auf die gewählten Ziele zu. Ihre Bahn folgt dem Zauber statt gewöhnlichem Zielen.",
+        "fr": "Des projectiles de force magique filent infailliblement vers les cibles choisies, leur trajectoire guidée par le sort plutôt que par une visée ordinaire.",
+        "zh": "魔法力量凝成的飞弹准确地奔向选定目标，其轨迹由法术引导，而非依靠普通瞄准。",
+        "jp": "魔法の力の矢が選ばれた標的へ確かに飛ぶ。その道筋は通常の狙いではなく、呪文によって導かれる。"
+      },
+      "flags": 2,
+      "flags_visibility": 1025
+    },
+    {
+      "text": {
+        "en": "You create three glowing darts of magical force. Each dart hits a creature of your choice that you can see within range, and the darts deal {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}} damage in total. The darts all strike simultaneously, and you can direct them to hit one creature or several.",
+        "es": "Creas tres dardos brillantes de fuerza mágica. Cada dardo golpea a una criatura de tu elección que puedes ver dentro del alcance, y los dardos causan {{@this.effect.damage.hit.full}} de daño {{@this.effect.damage.type}} en total. Todos los dardos golpean simultáneamente y puedes ordenarlos para que golpeen a una criatura o a varias.",
+        "de": "Du erschaffst drei leuchtende Pfeile mit magischer Kraft. Jeder Pfeil trifft eine Kreatur deiner Wahl, die du in Reichweite sehen kannst, und die Pfeile verursachen insgesamt {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}}schaden. Die Pfeile treffen alle gleichzeitig und Sie können sie so steuern, dass sie eine oder mehrere Kreaturen treffen.",
+        "fr": "Vous créez trois fléchettes lumineuses de force magique. Chaque fléchette touche une créature de votre choix que vous pouvez voir à portée, et les fléchettes infligent {{@this.effect.damage.hit.full}} dégâts {{@this.effect.damage.type}} au total. Les fléchettes frappent toutes simultanément et vous pouvez les diriger pour toucher une ou plusieurs créatures.",
+        "zh": "你创造出三支充满魔法力量的发光飞镖。每支飞镖都会击中你在射程内可以看到的、你所选择的生物，这些飞镖共造成 {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}} 伤害。所有飞镖同时命中，你可以引导它们击中一个或多个生物。",
+        "jp": "あなたは魔法の力で輝く 3 本のダーツを作成します。各ダーツは射程内に見える選択したクリーチャーに命中し、ダーツは合計で{{@this.effect.damage.hit.full}}の{{@this.effect.damage.type}}ダメージを与えます。ダーツはすべて同時に命中し、1 体または複数のクリーチャーを攻撃するように指示できます。"
+      },
+      "flags": 32,
+      "flags_gameSystems": 16386,
+      "credits": {
+        "slug": "dnd-5e-srd-5-1",
+        "title": "System Reference Document 5.1",
+        "url": "https://dnd.wizards.com/resources/systems-reference-document",
+        "desc": {
+          "en": "Mechanics adapted from the Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "es": "Mecánicas adaptadas del Documento de Referencia del Sistema 5.1 de Dungeons & Dragons 5.ª edición.",
+          "de": "Mechaniken adaptiert aus dem Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "fr": "Mécaniques adaptées du System Reference Document 5.1 de Dungeons & Dragons 5e édition.",
+          "zh": "改编自《龙与地下城》第五版系统参考文档 5.1 的机制。",
+          "jp": "ダンジョンズ＆ドラゴンズ第5版システム・リファレンス・ドキュメント5.1より翻案した機構。"
+        },
+        "disclaimer": {
+          "en": "This work includes material from the System Reference Document 5.1 by Wizards of the Coast LLC, available under the Creative Commons Attribution 4.0 International License.",
+          "es": "Esta obra incluye material del System Reference Document 5.1 de Wizards of the Coast LLC, disponible bajo la Licencia Creative Commons Atribución 4.0 Internacional.",
+          "de": "Dieses Werk enthält Material aus dem System Reference Document 5.1 von Wizards of the Coast LLC, verfügbar unter der Creative Commons Namensnennung 4.0 International Lizenz.",
+          "fr": "Cette œuvre inclut du contenu du System Reference Document 5.1 de Wizards of the Coast LLC, disponible sous la licence Creative Commons Attribution 4.0 International.",
+          "zh": "本作品包含来自 Wizards of the Coast LLC 的《System Reference Document 5.1》的素材，依据知识共享署名 4.0 国际许可协议提供。",
+          "jp": "本作品には、Wizards of the Coast LLC による System Reference Document 5.1 の素材が含まれ、クリエイティブ・コモンズ 表示 4.0 国際ライセンスのもとで提供されています。"
+        },
+        "copyright": "© Wizards of the Coast LLC — SRD 5.1, CC BY 4.0",
+        "flags": 1,
+        "type": 0
+      },
+      "flags_visibility": 1025
+    }
+  ]
+}

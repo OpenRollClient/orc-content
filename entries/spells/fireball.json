@@ -1,0 +1,532 @@
+{
+  "schemaVersion": 1,
+  "kind": "ability",
+  "category": "spell",
+  "slug": "fireball",
+  "template": "TEMPLATE_ABILITY__SPELL__ATTACK__RANGED",
+  "derivedFrom": "cast-fireball",
+  "name": {
+    "en": "Fireball",
+    "es": "Bola de Fuego",
+    "de": "Feuerball",
+    "fr": "Boule de feu",
+    "zh": "火球术",
+    "jp": "火の玉"
+  },
+  "desc": {
+    "en": "A staple evocation that flings a mote of fire to a chosen point, where it erupts into a roaring sphere of flame engulfing everything nearby. Battle-wizards prize it, and foes dread it, for turning a packed knot of enemies into an inferno in a heartbeat.",
+    "es": "Una evocación clásica que arroja una mota de fuego a un punto elegido, donde estalla en una rugiente esfera de llamas que envuelve todo lo cercano. Los magos de batalla la aprecian, y los enemigos la temen, por convertir a un apretado grupo de adversarios en un infierno en un instante.",
+    "de": "Eine klassische Hervorrufung, die einen Funken Feuer zu einem gewählten Punkt schleudert, wo er zu einer tosenden Flammenkugel aufbricht, die alles in der Nähe verschlingt. Kampfmagier schätzen sie und Feinde fürchten sie, weil sie einen dichten Pulk von Gegnern im Nu in ein Inferno verwandelt.",
+    "fr": "Une évocation classique qui projette une étincelle de feu vers un point choisi, où elle éclate en une sphère rugissante de flammes engloutissant tout à proximité. Les mages de guerre la prisent, et les ennemis la redoutent, car elle transforme un groupe serré d'adversaires en brasier en un instant.",
+    "zh": "一种经典的塑能法术，将一粒火种掷向选定之点，在那里炸裂成一团咆哮的火焰之球，吞没近旁的一切。战斗法师珍视它，敌人惧怕它，因它能在转瞬之间将密集的敌群化作一片火海。",
+    "jp": "選んだ地点へ火の種を投じ、そこで咆哮する炎の球へと爆ぜ、周囲のすべてを呑み込む定番の攻撃呪文。密集した敵の一団を一瞬で業火へと変えるがゆえに、戦の魔術師はこれを重んじ、敵はこれを恐れる。"
+  },
+  "activationTemplate": "DEFAULT_ACTIVATION_ONE_ACTION",
+  "rangeTemplate": "DEFAULT_ABILITY_RANGE_RANGED__150FT",
+  "areaTemplate": "DEFAULT_ABILITY_AREA_SPHERE",
+  "activation": {
+    "type": 1,
+    "cost": 1,
+    "costType": 1,
+    "condition": ""
+  },
+  "range": {
+    "type": 16,
+    "distance": 45,
+    "flags": 4
+  },
+  "area": {
+    "shape": 16,
+    "size": 6,
+    "flags": 4,
+    "width": 0.2,
+    "height": 0.2
+  },
+  "type": 65,
+  "flags": 576,
+  "flags_extra": 393217,
+  "flags_family": 131088,
+  "flags_source": 16424,
+  "flags_rarity": 1024,
+  "flags_genre": 1073741824,
+  "flags_visibility": 1,
+  "criteria_grant": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 4096,
+      "targetId": "",
+      "flags": 128,
+      "value": 1
+    }
+  ],
+  "criteria_usage": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 256,
+      "value": 1
+    }
+  ],
+  "criteria_target": [
+    {
+      "type": 128,
+      "target": 4,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 2048,
+      "value": 1
+    }
+  ],
+  "attributes": {},
+  "symbols": {
+    "type": [
+      "CoreMechanic",
+      "Spell"
+    ],
+    "flags": [
+      "Attack",
+      "Ranged"
+    ],
+    "flags_extra": [
+      "Core",
+      "Verbal",
+      "Somatic"
+    ],
+    "flags_family": [
+      "Evocation",
+      "Generic"
+    ],
+    "flags_source": [
+      "Arcane",
+      "Natural",
+      "Fire"
+    ],
+    "flags_rarity": [
+      "Common"
+    ],
+    "flags_genre": [
+      "Universal"
+    ],
+    "flags_visibility": [
+      "Public"
+    ],
+    "range": {
+      "type": [
+        "Ranged"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "area": {
+      "shape": [
+        "Sphere"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "activation": {
+      "type": [
+        "Action"
+      ],
+      "costType": [
+        "Action"
+      ]
+    },
+    "effects": [
+      {
+        "type": [
+          "Damage"
+        ],
+        "flags": [
+          "Modify",
+          "TargetsAttribute"
+        ],
+        "flags_source": [
+          "Fire"
+        ],
+        "flags_visibility": [
+          "Gamemaster",
+          "Player_CalculatedOwnership"
+        ],
+        "duration": {
+          "type": [
+            "Permanent"
+          ],
+          "flags": [
+            "Automatic"
+          ]
+        },
+        "definedTarget": {
+          "type": [
+            "Target"
+          ]
+        }
+      },
+      {
+        "type": [
+          "Utility"
+        ],
+        "flags": [
+          "Grants",
+          "TargetsAbility"
+        ],
+        "flags_source": [
+          "Inherent"
+        ],
+        "flags_visibility": [
+          "Gamemaster",
+          "Player_CalculatedOwnership"
+        ],
+        "duration": {
+          "type": [
+            "Permanent"
+          ],
+          "flags": [
+            "Automatic"
+          ]
+        },
+        "definedTarget": {
+          "type": [
+            "Owner"
+          ]
+        }
+      }
+    ]
+  },
+  "effectTemplates": [
+    [
+      "TEMPLATE_EFFECT_DAMAGE__HALVED_BY__DEX_SAVE"
+    ],
+    [
+      "TEMPLATE_EFFECT_GRANTS_ABILITY"
+    ]
+  ],
+  "effects": [
+    {
+      "variables": [],
+      "title": {
+        "en": "{{@this.source}} Damage",
+        "es": "{{@this.source}} Daño",
+        "de": "{{@this.source}} Schaden",
+        "fr": "{{@this.source}} Dégâts",
+        "zh": "{{@this.source}} 伤害",
+        "jp": "{{@this.source}} ダメージ"
+      },
+      "desc": {
+        "en": "{{}} saving throw for half damage.",
+        "es": "Salvo por la mitad del daño.",
+        "de": "Rettungswurf für halben Schaden.",
+        "fr": "Sauvegarde pour la moitié des dégâts.",
+        "zh": "节省一半伤害。",
+        "jp": "ダメージを半分に抑えるためのセーブ。"
+      },
+      "duration": {
+        "value": 0,
+        "type": 0,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "definedOwner": {
+        "property": "",
+        "slug": "",
+        "type": 2,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "flags_source": 16384,
+      "flags_family": 0,
+      "flags_visibility": 12,
+      "flags": 10,
+      "flags_extra": 16,
+      "definedTarget": {
+        "property": "value",
+        "slug": "health",
+        "type": 4,
+        "flags": 10,
+        "flags_extra": 16
+      },
+      "type": 2,
+      "diceNotation": "8d6",
+      "value": 0
+    },
+    {
+      "variables": [],
+      "title": {
+        "en": "Grant Ability: {{@this.target}}",
+        "es": "Conceder Habilidad: {{@this.target}}",
+        "de": "Fähigkeit gewähren: {{@this.target}}",
+        "fr": "Accorder la capacité: {{@this.target}}",
+        "zh": "授予能力: {{@this.target}}",
+        "jp": "能力の付与: {{@this.target}}"
+      },
+      "desc": {
+        "en": "Grants the {{@this.target}} ability",
+        "es": "Concede la habilidad {{@this.target}}",
+        "de": "Verleiht die Fähigkeit {{@this.target}}",
+        "fr": "Accorde la capacité {{@this.target}}",
+        "zh": "授予 {{@this.target}} 能力",
+        "jp": "能力の付与: {{@this.target}}"
+      },
+      "duration": {
+        "value": 0,
+        "type": 0,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "definedOwner": {
+        "property": "",
+        "slug": "",
+        "type": 2,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "flags_source": 1,
+      "flags_family": 0,
+      "flags_visibility": 12,
+      "definedTarget": {
+        "slug": "cast-fireball",
+        "property": "abilities",
+        "type": 2,
+        "flags": 17,
+        "flags_extra": 128
+      },
+      "value": 0,
+      "diceNotation": "",
+      "type": 16,
+      "flags": 17,
+      "flags_extra": 1,
+      "grantedAbility": {
+        "_kind": "ability",
+        "attributes": {},
+        "flags_visibility": 0,
+        "area": {
+          "shape": 16,
+          "size": 6,
+          "flags": 4,
+          "width": 0.2,
+          "height": 0.2
+        },
+        "range": {
+          "type": 16,
+          "distance": 45,
+          "flags": 4
+        },
+        "activation": {
+          "type": 1,
+          "cost": 1,
+          "costType": 1,
+          "condition": ""
+        },
+        "criteria_usage": [
+          {
+            "type": 128,
+            "target": 2,
+            "targetType": 1,
+            "targetId": "",
+            "flags": 256,
+            "value": 1
+          }
+        ],
+        "type": 65,
+        "flags": 576,
+        "flags_extra": 2490369,
+        "flags_family": 131088,
+        "flags_source": 16424,
+        "flags_rarity": 1024,
+        "flags_genre": 1073741824,
+        "criteria_grant": [
+          {
+            "type": 128,
+            "target": 2,
+            "targetType": 4096,
+            "targetId": "",
+            "flags": 128,
+            "value": 1
+          }
+        ],
+        "criteria_target": [
+          {
+            "type": 128,
+            "target": 4,
+            "targetType": 1,
+            "targetId": "",
+            "flags": 2048,
+            "value": 1
+          }
+        ],
+        "slug": "cast-fireball",
+        "name": {
+          "en": "Cast: Fireball",
+          "es": "Lanzar: Bola de Fuego",
+          "de": "Wirken: Feuerball",
+          "fr": "Lancer : Boule de feu",
+          "zh": "施放：火球术",
+          "jp": "詠唱：火の玉"
+        },
+        "desc": {
+          "en": "Hurl a bead of fire that erupts into a sphere of flame.",
+          "es": "Lanza una chispa que estalla en una esfera de llamas.",
+          "de": "Schleudere eine Feuerperle, die zu einer Flammenkugel explodiert.",
+          "fr": "Projetez une perle de feu qui explose en une sphère de flammes.",
+          "zh": "投出一颗火珠，使其爆发成一团球形烈焰。",
+          "jp": "火の珠を放ち、球状の炎を炸裂させる。"
+        },
+        "effects": [
+          {
+            "variables": [],
+            "title": {
+              "en": "{{@this.source}} Damage",
+              "es": "{{@this.source}} Daño",
+              "de": "{{@this.source}} Schaden",
+              "fr": "{{@this.source}} Dégâts",
+              "zh": "{{@this.source}} 伤害",
+              "jp": "{{@this.source}} ダメージ"
+            },
+            "desc": {
+              "en": "{{}} saving throw for half damage.",
+              "es": "Salvo por la mitad del daño.",
+              "de": "Rettungswurf für halben Schaden.",
+              "fr": "Sauvegarde pour la moitié des dégâts.",
+              "zh": "节省一半伤害。",
+              "jp": "ダメージを半分に抑えるためのセーブ。"
+            },
+            "duration": {
+              "value": 0,
+              "type": 0,
+              "flags": 0,
+              "flags_extra": 0
+            },
+            "definedOwner": {
+              "property": "",
+              "slug": "",
+              "type": 2,
+              "flags": 0,
+              "flags_extra": 0
+            },
+            "flags_source": 16384,
+            "flags_family": 0,
+            "flags_visibility": 12,
+            "flags": 10,
+            "flags_extra": 16,
+            "definedTarget": {
+              "property": "value",
+              "slug": "health",
+              "type": 4,
+              "flags": 10,
+              "flags_extra": 16
+            },
+            "type": 2,
+            "diceNotation": "8d6",
+            "value": 0
+          }
+        ],
+        "contents": []
+      }
+    }
+  ],
+  "links": [
+    {
+      "relation": "derivedFrom",
+      "target": "cast-fireball",
+      "resolution": "embedded"
+    },
+    {
+      "relation": "grantsAbility",
+      "target": "cast-fireball",
+      "resolution": "embedded"
+    }
+  ],
+  "contents": [
+    {
+      "text": {
+        "en": "A staple evocation that flings a mote of fire to a chosen point, where it erupts into a roaring sphere of flame engulfing everything nearby. Battle-wizards prize it, and foes dread it, for turning a packed knot of enemies into an inferno in a heartbeat.",
+        "es": "Una evocación clásica que arroja una mota de fuego a un punto elegido, donde estalla en una rugiente esfera de llamas que envuelve todo lo cercano. Los magos de batalla la aprecian, y los enemigos la temen, por convertir a un apretado grupo de adversarios en un infierno en un instante.",
+        "de": "Eine klassische Hervorrufung, die einen Funken Feuer zu einem gewählten Punkt schleudert, wo er zu einer tosenden Flammenkugel aufbricht, die alles in der Nähe verschlingt. Kampfmagier schätzen sie und Feinde fürchten sie, weil sie einen dichten Pulk von Gegnern im Nu in ein Inferno verwandelt.",
+        "fr": "Une évocation classique qui projette une étincelle de feu vers un point choisi, où elle éclate en une sphère rugissante de flammes engloutissant tout à proximité. Les mages de guerre la prisent, et les ennemis la redoutent, car elle transforme un groupe serré d'adversaires en brasier en un instant.",
+        "zh": "一种经典的塑能法术，将一粒火种掷向选定之点，在那里炸裂成一团咆哮的火焰之球，吞没近旁的一切。战斗法师珍视它，敌人惧怕它，因它能在转瞬之间将密集的敌群化作一片火海。",
+        "jp": "選んだ地点へ火の種を投じ、そこで咆哮する炎の球へと爆ぜ、周囲のすべてを呑み込む定番の攻撃呪文。密集した敵の一団を一瞬で業火へと変えるがゆえに、戦の魔術師はこれを重んじ、敵はこれを恐れる。"
+      },
+      "flags": 2,
+      "flags_visibility": 1025
+    },
+    {
+      "text": {
+        "en": "The caster hurls a mote of fire to a point within range, where it blooms into a sphere of roaring flame. Each creature caught in the blast must fling itself clear or be seared; those who react in time take only a portion of the fire.",
+        "es": "El lanzador arroja una mota de fuego a un punto dentro del alcance, donde florece en una esfera de llamas rugientes. Cada criatura atrapada en la explosión debe apartarse de un salto o ser abrasada; quienes reaccionan a tiempo reciben solo una parte del fuego.",
+        "de": "Der Zaubernde schleudert einen Funken Feuer zu einem Punkt in Reichweite, wo er zu einer Kugel tosender Flammen erblüht. Jede vom Ausbruch erfasste Kreatur muss sich fortwerfen oder wird versengt; wer rechtzeitig reagiert, erleidet nur einen Teil des Feuers.",
+        "fr": "Le lanceur projette une étincelle de feu vers un point à portée, où elle s'épanouit en une sphère de flammes rugissantes. Chaque créature prise dans l'explosion doit se jeter à l'écart ou être brûlée ; ceux qui réagissent à temps ne subissent qu'une partie du feu.",
+        "zh": "施法者将一粒火种掷向射程内的一点，火种在那里绽放为一团咆哮的火焰之球。被爆炸波及的每个生物都须纵身避开，否则将被灼烧；及时反应者只承受部分火焰。",
+        "jp": "術者は射程内の一点へ火の種を投じ、それはそこで咆哮する炎の球へと花開く。爆発に巻き込まれたクリーチャーは、身を投げて逃れねば焼かれ、間に合った者は炎の一部のみを被る。"
+      },
+      "flags": 32,
+      "flags_gameSystems": 1025,
+      "credits": {
+        "slug": "orc-first-edition",
+        "title": "OpenRollClient — First Edition",
+        "url": "https://openrollclient.com/",
+        "desc": {
+          "en": "The neutral house ruleset of OpenRollClient, the default edition an entry targets.",
+          "es": "El conjunto de reglas neutral de OpenRollClient, la edición predeterminada a la que apunta una entrada.",
+          "de": "Das neutrale Hausregelwerk von OpenRollClient, die Standardedition, auf die ein Eintrag abzielt.",
+          "fr": "Le système de règles neutre d'OpenRollClient, l'édition par défaut que vise une entrée.",
+          "zh": "OpenRollClient 的中立自有规则体系，条目默认对应的版本。",
+          "jp": "OpenRollClient の中立なハウスルール。エントリが既定で対象とする版。"
+        },
+        "disclaimer": {
+          "en": "Original OpenRollClient content.",
+          "es": "Contenido original de OpenRollClient.",
+          "de": "Originaler OpenRollClient-Inhalt.",
+          "fr": "Contenu original OpenRollClient.",
+          "zh": "OpenRollClient 原创内容。",
+          "jp": "OpenRollClient のオリジナルコンテンツ。"
+        },
+        "copyright": "© OpenRollClient",
+        "flags": 1,
+        "type": 0
+      },
+      "flags_visibility": 1025
+    },
+    {
+      "text": {
+        "en": "A bright streak flashes from your pointing finger to a point you choose within range and then blossoms with a low roar into an explosion of flame. Each creature in a 20-foot-radius sphere centered on that point must make a Dexterity saving throw. A target takes {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}} damage on a failed save, or half as much damage on a successful one.",
+        "es": "Un rayo brillante sale de tu dedo apuntando a un punto que elijas dentro del alcance y luego florece con un rugido bajo en una explosión de llamas. Cada criatura en una esfera de 20 pies de radio centrada en ese punto debe realizar una tirada de salvación de Destreza. Un objetivo recibe {{@this.effect.damage.hit.full}} de daño {{@this.effect.damage.type}} si falla la salvación, o la mitad de daño si tiene éxito.",
+        "de": "Ein heller Streifen blitzt von Ihrem Zeigefinger zu einem von Ihnen gewählten Punkt in Reichweite und erblüht dann mit leisem Brüllen zu einer Flammenexplosion. Jede Kreatur in einer Kugel mit einem Radius von 20 Fuß, die auf diesem Punkt zentriert ist, muss einen Geschicklichkeitsrettungswurf ausführen. Ein Ziel erleidet bei einem fehlgeschlagenen Rettungswurf {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}}schaden oder halb so viel Schaden bei einem erfolgreichen Rettungswurf.",
+        "fr": "Une traînée lumineuse jaillit de votre doigt pointé vers un point que vous choisissez à portée, puis s'épanouit avec un faible rugissement en une explosion de flammes. Chaque créature dans une sphère de 6 mètres de rayon centrée sur ce point doit effectuer un jet de sauvegarde de Dextérité. Une cible subit {{@this.effect.damage.hit.full}} dégâts {{@this.effect.damage.type}} en cas d'échec, ou la moitié de ces dégâts en cas de réussite.",
+        "zh": "一条明亮的条纹从你的手指闪烁到你在范围内选择的一点，然后伴随着低沉的轰鸣声变成火焰爆炸。以该点为中心的 20 英尺半径球体中的每个生物都必须进行敏捷豁免。豁免失败时，目标会受到 {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}} 伤害；豁免成功时，目标会受到一半的伤害。",
+        "jp": "明るい筋が人差し指から範囲内で選択した点に向かって点滅し、低い轟音とともに花開き、炎の爆発となります。その点を中心とした半径 20 フィートの球体の各クリーチャーは、器用さセーヴィング スローを行わなければなりません。ターゲットはセーブに失敗すると{{@this.effect.damage.hit.full}}の{{@this.effect.damage.type}}ダメージを受け、成功するとその半分のダメージを受けます。"
+      },
+      "flags": 32,
+      "flags_gameSystems": 16386,
+      "credits": {
+        "slug": "dnd-5e-srd-5-1",
+        "title": "System Reference Document 5.1",
+        "url": "https://dnd.wizards.com/resources/systems-reference-document",
+        "desc": {
+          "en": "Mechanics adapted from the Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "es": "Mecánicas adaptadas del Documento de Referencia del Sistema 5.1 de Dungeons & Dragons 5.ª edición.",
+          "de": "Mechaniken adaptiert aus dem Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "fr": "Mécaniques adaptées du System Reference Document 5.1 de Dungeons & Dragons 5e édition.",
+          "zh": "改编自《龙与地下城》第五版系统参考文档 5.1 的机制。",
+          "jp": "ダンジョンズ＆ドラゴンズ第5版システム・リファレンス・ドキュメント5.1より翻案した機構。"
+        },
+        "disclaimer": {
+          "en": "This work includes material from the System Reference Document 5.1 by Wizards of the Coast LLC, available under the Creative Commons Attribution 4.0 International License.",
+          "es": "Esta obra incluye material del System Reference Document 5.1 de Wizards of the Coast LLC, disponible bajo la Licencia Creative Commons Atribución 4.0 Internacional.",
+          "de": "Dieses Werk enthält Material aus dem System Reference Document 5.1 von Wizards of the Coast LLC, verfügbar unter der Creative Commons Namensnennung 4.0 International Lizenz.",
+          "fr": "Cette œuvre inclut du contenu du System Reference Document 5.1 de Wizards of the Coast LLC, disponible sous la licence Creative Commons Attribution 4.0 International.",
+          "zh": "本作品包含来自 Wizards of the Coast LLC 的《System Reference Document 5.1》的素材，依据知识共享署名 4.0 国际许可协议提供。",
+          "jp": "本作品には、Wizards of the Coast LLC による System Reference Document 5.1 の素材が含まれ、クリエイティブ・コモンズ 表示 4.0 国際ライセンスのもとで提供されています。"
+        },
+        "copyright": "© Wizards of the Coast LLC — SRD 5.1, CC BY 4.0",
+        "flags": 1,
+        "type": 0
+      },
+      "flags_visibility": 1025
+    }
+  ]
+}

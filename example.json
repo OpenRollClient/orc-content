@@ -1,0 +1,9 @@
+{
+  "name": "Ember watch",
+  "edition": "5.1",
+  "spells": [
+    "srd:5.1:fireball",
+    "srd:5.1:magic-missile"
+  ],
+  "note": "Prepared by the watch captain."
+}

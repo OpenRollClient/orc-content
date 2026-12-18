@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "kind": "ability",
+  "category": "spell",
+  "slug": "shield",
+  "template": "TEMPLATE_ABILITY__SPELL__ONE_REACTION",
+  "name": {
+    "en": "Shield",
+    "es": "Blindaje",
+    "de": "Schild",
+    "fr": "Bouclier",
+    "zh": "盾",
+    "jp": "シールド"
+  },
+  "desc": {
+    "en": "A sorcerous reflex of pure force: a shimmering, invisible wall that snaps into being for an instant to turn aside a blow already falling. Fleeting but absolute, it is the duelist's last word against an unexpected strike, and shrugs off the darts of lesser magic entirely.",
+    "es": "Un reflejo hechicero de pura fuerza: un muro reluciente e invisible que surge por un instante para desviar un golpe que ya cae. Fugaz pero absoluto, es la última palabra del duelista ante un ataque inesperado, y desdeña por completo los dardos de la magia menor.",
+    "de": "Ein zauberischer Reflex aus purer Kraft: eine schimmernde, unsichtbare Wand, die für einen Augenblick entsteht, um einen bereits fallenden Schlag abzuwenden. Flüchtig, doch absolut, ist sie das letzte Wort des Duellanten gegen einen unerwarteten Hieb und schüttelt die Pfeile geringerer Magie gänzlich ab.",
+    "fr": "Un réflexe sorcier de pure force : une paroi chatoyante et invisible qui surgit un instant pour détourner un coup déjà tombant. Fugace mais absolue, c'est le dernier mot du duelliste face à une frappe inattendue, et elle repousse entièrement les traits de la magie mineure.",
+    "zh": "一种纯粹力场的法术本能：一道微光闪烁、无形的墙，在刹那间凭空而现，挡开一记已然落下的击打。短暂却绝对，它是决斗者面对突袭的最后一语，并将低阶魔法的飞矢尽数弹开。",
+    "jp": "純粋な力の魔術的反射。きらめく見えざる壁が一瞬だけ現れ、すでに振り下ろされた一撃を逸らす。儚くも絶対的で、不意の一撃に対する決闘者の最後の一言であり、下位の魔法の投げ矢をことごとく弾き返す。"
+  },
+  "activationTemplate": "DEFAULT_ACTIVATION_ONE_REACTION",
+  "rangeTemplate": "DEFAULT_ABILITY_RANGE_SELF",
+  "areaTemplate": "DEFAULT_ABILITY_AREA_SELF",
+  "activation": {
+    "type": 4,
+    "cost": 1,
+    "costType": 4,
+    "condition": ""
+  },
+  "range": {
+    "type": 1,
+    "distance": 0,
+    "flags": 4
+  },
+  "area": {
+    "shape": 0,
+    "size": 0,
+    "flags": 4,
+    "width": 0,
+    "height": 0
+  },
+  "type": 65,
+  "flags": 0,
+  "flags_extra": 393217,
+  "flags_family": 131073,
+  "flags_source": 40,
+  "flags_rarity": 2048,
+  "flags_genre": 2,
+  "flags_visibility": 1,
+  "criteria_grant": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 4096,
+      "targetId": "",
+      "flags": 128,
+      "value": 1
+    }
+  ],
+  "criteria_usage": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 256,
+      "value": 1
+    }
+  ],
+  "criteria_target": [
+    {
+      "type": 128,
+      "target": 4,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 2048,
+      "value": 1
+    }
+  ],
+  "attributes": {},
+  "symbols": {
+    "type": [
+      "CoreMechanic",
+      "Spell"
+    ],
+    "flags": [
+      "None"
+    ],
+    "flags_extra": [
+      "Core",
+      "Verbal",
+      "Somatic"
+    ],
+    "flags_family": [
+      "Abjuration",
+      "Generic"
+    ],
+    "flags_source": [
+      "Arcane",
+      "Natural"
+    ],
+    "flags_rarity": [
+      "Uncommon"
+    ],
+    "flags_genre": [
+      "Fantasy"
+    ],
+    "flags_visibility": [
+      "Public"
+    ],
+    "range": {
+      "type": [
+        "Self"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "area": {
+      "shape": [
+        "None"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "activation": {
+      "type": [
+        "Reaction"
+      ],
+      "costType": [
+        "Reaction"
+      ]
+    },
+    "effects": [
+      {
+        "type": [
+          "Buff"
+        ],
+        "flags": [
+          "Modify",
+          "TargetsAttribute"
+        ],
+        "flags_source": [
+          "Inherent"
+        ],
+        "flags_visibility": [
+          "Gamemaster",
+          "Player_CalculatedOwnership"
+        ],
+        "duration": {
+          "type": [
+            "WhileHostIsActive"
+          ],
+          "flags": [
+            "ValueIsRounds"
+          ]
+        },
+        "definedTarget": {
+          "type": [
+            "Owner"
+          ]
+        }
+      },
+      {
+        "type": [
+          "Utility"
+        ],
+        "flags": [
+          "None"
+        ],
+        "flags_source": [
+          "Inherent"
+        ],
+        "flags_visibility": [
+          "Gamemaster",
+          "Player_CalculatedOwnership"
+        ],
+        "duration": {
+          "type": [
+            "WhileHostIsActive"
+          ],
+          "flags": [
+            "ValueIsTurns"
+          ]
+        },
+        "definedTarget": {
+          "type": [
+            "Owner"
+          ]
+        }
+      }
+    ]
+  },
+  "effectTemplates": [
+    [
+      "TEMPLATE_EFFECT_ATTRIBUTE__BUFF__DEFENSE__5",
+      "TEMPLATE_EFFECT__PART____DURATION__UNTIL_NEXT_ROUND"
+    ],
+    [
+      "SPELL_IMMUNITY__MAGIC_MISSILE",
+      "TEMPLATE_EFFECT__PART____DURATION__UNTIL_NEXT_TURN"
+    ]
+  ],
+  "effects": [
+    {
+      "variables": [],
+      "title": {
+        "en": "Attribute Buff",
+        "es": "Bonificador de Atributo",
+        "de": "Attributsbuff",
+        "fr": "Buff d'attribut",
+        "zh": "属性增益",
+        "jp": "能力値バフ"
+      },
+      "desc": {
+        "en": "+{{@this.value}} bonus to AC.",
+        "es": "Bonificación +{{@this.value}} a la CA.",
+        "de": "+{{@this.value}} Bonus auf AC.",
+        "fr": "Bonus de +{{@this.value}} à la CA.",
+        "zh": "AC 奖励+{{@this.value}}。",
+        "jp": "ACに+{{@this.value}}のボーナス。"
+      },
+      "duration": {
+        "value": 1,
+        "type": 2,
+        "flags": 2,
+        "flags_extra": 0
+      },
+      "definedOwner": {
+        "property": "",
+        "slug": "",
+        "type": 2,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "flags_source": 1,
+      "flags_family": 0,
+      "flags_visibility": 12,
+      "definedTarget": {
+        "property": "value",
+        "slug": "defense",
+        "type": 2,
+        "flags": 10,
+        "flags_extra": 16
+      },
+      "type": 64,
+      "flags": 10,
+      "flags_extra": 4,
+      "diceNotation": "",
+      "value": 5
+    },
+    {
+      "variables": [],
+      "title": {
+        "en": "Spell Immunity: Magic Missile",
+        "es": "Inmunidad a hechizos: Misil mágico",
+        "de": "Zauberimmunität: Magische Rakete",
+        "fr": "Immunité aux sorts: Missile magique",
+        "zh": "技能免疫: 魔法飞弹",
+        "jp": "呪文耐性: マジック・ミサイル"
+      },
+      "desc": {
+        "en": "You take no damage from magic missile.",
+        "es": "No recibes daño del misil mágico.",
+        "de": "Sie erleiden keinen Schaden durch magische Raketen.",
+        "fr": "Vous ne subissez aucun dégât du missile magique.",
+        "zh": "你不会受到魔法飞弹造成的伤害。",
+        "jp": "マジック・ミサイルからはダメージを受けません。"
+      },
+      "duration": {
+        "value": 1,
+        "type": 2,
+        "flags": 1,
+        "flags_extra": 0
+      },
+      "definedOwner": {
+        "property": "",
+        "slug": "",
+        "type": 2,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "flags_source": 1,
+      "flags_family": 0,
+      "flags_visibility": 12,
+      "definedTarget": {
+        "slug": "magic-missile",
+        "property": "abilities",
+        "type": 2,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "value": 0,
+      "diceNotation": "",
+      "type": 16,
+      "flags": 0,
+      "flags_extra": 4
+    }
+  ],
+  "links": [
+    {
+      "relation": "targetsAbility",
+      "target": "magic-missile",
+      "resolution": "entries/spells/magic-missile.json"
+    }
+  ],
+  "contents": [
+    {
+      "text": {
+        "en": "Thrown up as a reaction to an incoming strike, an invisible barrier of force surrounds the caster until their next turn, granting a {{@this.effect.buff.value.full}} bonus to defense — including against the triggering attack — and negating the darts of a magic-missile volley.",
+        "es": "Alzada como reacción a un golpe entrante, una barrera invisible de fuerza rodea al lanzador hasta su próximo turno, otorgando un bono de {{@this.effect.buff.value.full}} a la defensa —incluso contra el ataque desencadenante— y anulando los dardos de una andanada de proyectiles mágicos.",
+        "de": "Als Reaktion auf einen eingehenden Schlag hochgeworfen, umgibt eine unsichtbare Kraftbarriere den Zaubernden bis zu seinem nächsten Zug, gewährt einen Bonus von {{@this.effect.buff.value.full}} auf die Verteidigung – auch gegen den auslösenden Angriff – und hebt die Pfeile einer Zaubergeschoss-Salve auf.",
+        "fr": "Dressée en réaction à un coup entrant, une barrière invisible de force entoure le lanceur jusqu'à son prochain tour, accordant un bonus de {{@this.effect.buff.value.full}} à la défense — y compris contre l'attaque déclenchante — et annulant les traits d'une salve de projectiles magiques.",
+        "zh": "作为对来袭一击的反应而升起，一道无形的力场屏障环绕施法者直到其下一回合，赋予 {{@this.effect.buff.value.full}} 的防御加值——包括对抗触发攻击——并抵消一轮魔法飞弹的飞矢。",
+        "jp": "襲い来る一撃への反応として張られる見えざる力の障壁が、術者の次のターンまでその身を包み、防御に {{@this.effect.buff.value.full}} のボーナスを与え——誘発した攻撃に対しても——魔法の投げ矢の斉射を打ち消す。"
+      },
+      "flags": 32,
+      "flags_gameSystems": 1025,
+      "credits": {
+        "slug": "orc-first-edition",
+        "title": "OpenRollClient — First Edition",
+        "url": "https://openrollclient.com/",
+        "desc": {
+          "en": "The neutral house ruleset of OpenRollClient, the default edition an entry targets.",
+          "es": "El conjunto de reglas neutral de OpenRollClient, la edición predeterminada a la que apunta una entrada.",
+          "de": "Das neutrale Hausregelwerk von OpenRollClient, die Standardedition, auf die ein Eintrag abzielt.",
+          "fr": "Le système de règles neutre d'OpenRollClient, l'édition par défaut que vise une entrée.",
+          "zh": "OpenRollClient 的中立自有规则体系，条目默认对应的版本。",
+          "jp": "OpenRollClient の中立なハウスルール。エントリが既定で対象とする版。"
+        },
+        "disclaimer": {
+          "en": "Original OpenRollClient content.",
+          "es": "Contenido original de OpenRollClient.",
+          "de": "Originaler OpenRollClient-Inhalt.",
+          "fr": "Contenu original OpenRollClient.",
+          "zh": "OpenRollClient 原创内容。",
+          "jp": "OpenRollClient のオリジナルコンテンツ。"
+        },
+        "copyright": "© OpenRollClient",
+        "flags": 1,
+        "type": 0
+      },
+      "flags_visibility": 1025
+    },
+    {
+      "text": {
+        "en": "An invisible barrier of magical force appears and protects you. Until the start of your next turn, you have a {{@this.effect.buff.value.full}} bonus to AC, including against the triggering attack, and you take no damage from magic missile.",
+        "es": "Una barrera invisible de fuerza mágica aparece y te protege. Hasta el comienzo de tu próximo turno, tienes una bonificación de {{@this.effect.buff.value.full}} a AC, incluso contra el ataque desencadenante, y no recibes daño del misil mágico.",
+        "de": "Eine unsichtbare Barriere aus magischer Kraft erscheint und schützt Sie. Bis zum Beginn Ihres nächsten Zuges haben Sie einen Bonus von {{@this.effect.buff.value.full}} auf AC, auch gegen den auslösenden Angriff, und Sie erleiden keinen Schaden durch magische Raketen.",
+        "fr": "Une barrière invisible de force magique apparaît et vous protège. Jusqu'au début de votre prochain tour, vous disposez d'un bonus de {{@this.effect.buff.value.full}} à AC, y compris contre l'attaque déclenchante, et vous ne subissez aucun dégât du missile magique.",
+        "zh": "一道无形的魔法力量屏障出现并保护你。在你的下一回合开始之前，你对 AC 有 {{@this.effect.buff.value.full}} 加值，包括对抗触发攻击，并且你不会受到魔法飞弹造成的伤害。",
+        "jp": "目に見えない魔力の障壁が現れてあなたを守ります。次のターンの開始まで、あなたは、誘発攻撃に対するものも含め、AC に {{@this.effect.buff.value.full}} のボーナスを持ち、マジック ミサイルからはダメージを受けません。"
+      },
+      "flags": 32,
+      "flags_gameSystems": 16386,
+      "credits": {
+        "slug": "dnd-5e-srd-5-1",
+        "title": "System Reference Document 5.1",
+        "url": "https://dnd.wizards.com/resources/systems-reference-document",
+        "desc": {
+          "en": "Mechanics adapted from the Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "es": "Mecánicas adaptadas del Documento de Referencia del Sistema 5.1 de Dungeons & Dragons 5.ª edición.",
+          "de": "Mechaniken adaptiert aus dem Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "fr": "Mécaniques adaptées du System Reference Document 5.1 de Dungeons & Dragons 5e édition.",
+          "zh": "改编自《龙与地下城》第五版系统参考文档 5.1 的机制。",
+          "jp": "ダンジョンズ＆ドラゴンズ第5版システム・リファレンス・ドキュメント5.1より翻案した機構。"
+        },
+        "disclaimer": {
+          "en": "This work includes material from the System Reference Document 5.1 by Wizards of the Coast LLC, available under the Creative Commons Attribution 4.0 International License.",
+          "es": "Esta obra incluye material del System Reference Document 5.1 de Wizards of the Coast LLC, disponible bajo la Licencia Creative Commons Atribución 4.0 Internacional.",
+          "de": "Dieses Werk enthält Material aus dem System Reference Document 5.1 von Wizards of the Coast LLC, verfügbar unter der Creative Commons Namensnennung 4.0 International Lizenz.",
+          "fr": "Cette œuvre inclut du contenu du System Reference Document 5.1 de Wizards of the Coast LLC, disponible sous la licence Creative Commons Attribution 4.0 International.",
+          "zh": "本作品包含来自 Wizards of the Coast LLC 的《System Reference Document 5.1》的素材，依据知识共享署名 4.0 国际许可协议提供。",
+          "jp": "本作品には、Wizards of the Coast LLC による System Reference Document 5.1 の素材が含まれ、クリエイティブ・コモンズ 表示 4.0 国際ライセンスのもとで提供されています。"
+        },
+        "copyright": "© Wizards of the Coast LLC — SRD 5.1, CC BY 4.0",
+        "flags": 1,
+        "type": 0
+      },
+      "flags_visibility": 1025
+    },
+    {
+      "text": {
+        "en": "Shield raises a brief defense of magical force in response to danger, making an incoming strike harder to land.",
+        "es": "Escudo levanta una breve defensa de fuerza mágica ante el peligro y dificulta que un golpe entrante alcance su objetivo.",
+        "de": "Schild errichtet bei Gefahr kurz eine Abwehr aus magischer Kraft, die einen bevorstehenden Treffer erschwert.",
+        "fr": "Bouclier dresse brièvement une défense de force magique face au danger, rendant une frappe entrante plus difficile à porter.",
+        "zh": "护盾术在危险来临时短暂竖起魔法力场防御，使袭来的攻击更难命中。",
+        "jp": "シールドは危険に応じて短い魔力の守りを立て、迫る攻撃を当たりにくくする。"
+      },
+      "flags": 2,
+      "flags_visibility": 1025
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "kind": "ability",
+  "category": "spell",
+  "slug": "healing-word",
+  "template": "TEMPLATE_ABILITY__SPELL__ATTACK__RANGED__TARGET_ACTOR",
+  "name": {
+    "en": "Healing Word",
+    "es": "Palabra curativa",
+    "de": "Heilendes Wort",
+    "fr": "Mot de guérison",
+    "zh": "治愈之言",
+    "jp": "癒しの言葉"
+  },
+  "desc": {
+    "en": "A single word of power, spoken from afar, that knits an ally's wounds even in the thick of battle. Prized by healers for restoring a fallen comrade without stepping into danger, though it offers nothing to the undead or the constructs of artifice.",
+    "es": "Una sola palabra de poder, pronunciada a distancia, que cierra las heridas de un aliado incluso en pleno fragor de la batalla. Apreciada por los sanadores para reanimar a un camarada caído sin exponerse al peligro, aunque nada ofrece a los muertos vivientes ni a los constructos del artificio.",
+    "de": "Ein einziges Wort der Macht, aus der Ferne gesprochen, das die Wunden eines Verbündeten selbst im dichtesten Kampfgetümmel schließt. Von Heilern geschätzt, um einen gefallenen Gefährten wiederzubeleben, ohne sich in Gefahr zu begeben, doch Untoten und den Konstrukten der Kunstfertigkeit bietet es nichts.",
+    "fr": "Un seul mot de pouvoir, prononcé de loin, qui referme les blessures d'un allié même au cœur de la mêlée. Prisé des guérisseurs pour ranimer un camarade tombé sans s'exposer au danger, il n'offre pourtant rien aux morts-vivants ni aux constructions de l'artifice.",
+    "zh": "一个自远方吐出的力量之词，纵在酣战之中亦能愈合同伴的伤口。医者珍视它，可在不涉险境的情况下救回倒下的战友，然而它对不死生物与匠术构装体却毫无助益。",
+    "jp": "遠くから唱えるただ一言の力の言葉が、乱戦の只中でさえ仲間の傷を癒す。危険に踏み込むことなく倒れた戦友を蘇らせられるため癒し手に重んじられるが、アンデッドや匠の技の構築物には何ももたらさない。"
+  },
+  "activationTemplate": "DEFAULT_ACTIVATION_ONE_ACTION",
+  "rangeTemplate": "DEFAULT_ABILITY_RANGE_RANGED__60FT",
+  "areaTemplate": "DEFAULT_ABILITY_AREA_ACTOR",
+  "activation": {
+    "type": 1,
+    "cost": 1,
+    "costType": 1,
+    "condition": ""
+  },
+  "range": {
+    "type": 16,
+    "distance": 18,
+    "flags": 4
+  },
+  "area": {
+    "shape": 0,
+    "size": 0,
+    "flags": 4,
+    "width": 0,
+    "height": 0
+  },
+  "type": 65,
+  "flags": 576,
+  "flags_extra": 131073,
+  "flags_family": 131088,
+  "flags_source": 48,
+  "flags_rarity": 1024,
+  "flags_genre": 1073741824,
+  "flags_visibility": 1,
+  "criteria_grant": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 4096,
+      "targetId": "",
+      "flags": 128,
+      "value": 1
+    }
+  ],
+  "criteria_usage": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 256,
+      "value": 1
+    }
+  ],
+  "criteria_target": [
+    {
+      "type": 128,
+      "target": 4,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 2048,
+      "value": 1
+    }
+  ],
+  "attributes": {},
+  "symbols": {
+    "type": [
+      "CoreMechanic",
+      "Spell"
+    ],
+    "flags": [
+      "Attack",
+      "Ranged"
+    ],
+    "flags_extra": [
+      "Core",
+      "Verbal"
+    ],
+    "flags_family": [
+      "Evocation",
+      "Generic"
+    ],
+    "flags_source": [
+      "Divine",
+      "Natural"
+    ],
+    "flags_rarity": [
+      "Common"
+    ],
+    "flags_genre": [
+      "Universal"
+    ],
+    "flags_visibility": [
+      "Public"
+    ],
+    "range": {
+      "type": [
+        "Ranged"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "area": {
+      "shape": [
+        "None"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "activation": {
+      "type": [
+        "Action"
+      ],
+      "costType": [
+        "Action"
+      ]
+    },
+    "effects": [
+      {
+        "type": [
+          "Heal"
+        ],
+        "flags": [
+          "Modify",
+          "TargetsAttribute"
+        ],
+        "flags_source": [
+          "Inherent"
+        ],
+        "flags_visibility": [
+          "Gamemaster",
+          "Player_CalculatedOwnership"
+        ],
+        "duration": {
+          "type": [
+            "Permanent"
+          ],
+          "flags": [
+            "Automatic"
+          ]
+        },
+        "definedTarget": {
+          "type": [
+            "Target"
+          ]
+        }
+      }
+    ]
+  },
+  "effectTemplates": [
+    [
+      "TEMPLATE_EFFECT_HEAL"
+    ]
+  ],
+  "effects": [
+    {
+      "variables": [],
+      "title": {
+        "en": "Healing",
+        "es": "Curación",
+        "de": "Heilung",
+        "fr": "Soin",
+        "zh": "治疗",
+        "jp": "回復"
+      },
+      "desc": {
+        "en": "Restores hit points",
+        "es": "Restaura puntos de golpe",
+        "de": "Stellt Trefferpunkte wieder her",
+        "fr": "Restaure les points de vie",
+        "zh": "恢复生命值",
+        "jp": "ヒットポイントを回復する"
+      },
+      "duration": {
+        "value": 0,
+        "type": 0,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "definedOwner": {
+        "property": "",
+        "slug": "",
+        "type": 2,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "flags_source": 1,
+      "flags_family": 0,
+      "flags_visibility": 12,
+      "flags": 10,
+      "flags_extra": 16,
+      "definedTarget": {
+        "property": "value",
+        "slug": "health",
+        "type": 4,
+        "flags": 10,
+        "flags_extra": 16
+      },
+      "type": 4,
+      "diceNotation": "1d4+modifier",
+      "value": 0
+    }
+  ],
+  "links": [],
+  "contents": [
+    {
+      "text": {
+        "en": "A creature of your choice that you can see within range regains hit points equal to {{@this.effect.heal.hit.full}}. This spell has no effect on undead or constructs.",
+        "es": "Una criatura de tu elección que puedas ver dentro del alcance recupera puntos de vida iguales a {{@this.effect.heal.hit.full}}. Este hechizo no tiene efecto sobre los muertos vivientes ni sobre los constructos.",
+        "de": "Eine Kreatur deiner Wahl, die du in Reichweite sehen kannst, erhält Trefferpunkte in Höhe von {{@this.effect.heal.hit.full}} zurück. Dieser Zauber hat keine Wirkung auf Untote oder Konstrukte.",
+        "fr": "Une créature de votre choix que vous pouvez voir à portée récupère des points de vie égaux à {{@this.effect.heal.hit.full}}. Ce sort n'a aucun effet sur les morts-vivants ou les constructions.",
+        "zh": "你选择的、在范围内可以看到的生物会恢复等于 {{@this.effect.heal.hit.full}} 的生命值。该法术对不死生物或构装体没有效果。",
+        "jp": "範囲内に見えるあなたが選んだクリーチャーは、{{@this.effect.heal.hit.full}} に等しいヒット・ポイントを回復します。この呪文はアンデッドや構築物には効果がありません。"
+      },
+      "flags": 32,
+      "flags_gameSystems": 16386,
+      "credits": {
+        "slug": "dnd-5e-srd-5-1",
+        "title": "System Reference Document 5.1",
+        "url": "https://dnd.wizards.com/resources/systems-reference-document",
+        "desc": {
+          "en": "Mechanics adapted from the Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "es": "Mecánicas adaptadas del Documento de Referencia del Sistema 5.1 de Dungeons & Dragons 5.ª edición.",
+          "de": "Mechaniken adaptiert aus dem Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "fr": "Mécaniques adaptées du System Reference Document 5.1 de Dungeons & Dragons 5e édition.",
+          "zh": "改编自《龙与地下城》第五版系统参考文档 5.1 的机制。",
+          "jp": "ダンジョンズ＆ドラゴンズ第5版システム・リファレンス・ドキュメント5.1より翻案した機構。"
+        },
+        "disclaimer": {
+          "en": "This work includes material from the System Reference Document 5.1 by Wizards of the Coast LLC, available under the Creative Commons Attribution 4.0 International License.",
+          "es": "Esta obra incluye material del System Reference Document 5.1 de Wizards of the Coast LLC, disponible bajo la Licencia Creative Commons Atribución 4.0 Internacional.",
+          "de": "Dieses Werk enthält Material aus dem System Reference Document 5.1 von Wizards of the Coast LLC, verfügbar unter der Creative Commons Namensnennung 4.0 International Lizenz.",
+          "fr": "Cette œuvre inclut du contenu du System Reference Document 5.1 de Wizards of the Coast LLC, disponible sous la licence Creative Commons Attribution 4.0 International.",
+          "zh": "本作品包含来自 Wizards of the Coast LLC 的《System Reference Document 5.1》的素材，依据知识共享署名 4.0 国际许可协议提供。",
+          "jp": "本作品には、Wizards of the Coast LLC による System Reference Document 5.1 の素材が含まれ、クリエイティブ・コモンズ 表示 4.0 国際ライセンスのもとで提供されています。"
+        },
+        "copyright": "© Wizards of the Coast LLC — SRD 5.1, CC BY 4.0",
+        "flags": 1,
+        "type": 0
+      },
+      "flags_visibility": 1025
+    },
+    {
+      "text": {
+        "en": "A spoken word carries healing magic to a living ally at a distance, helping a wounded companion recover without the caster approaching to touch them.",
+        "es": "Una palabra pronunciada lleva magia curativa a un aliado vivo a distancia y ayuda al compañero herido sin que el lanzador se acerque a tocarlo.",
+        "de": "Ein gesprochenes Wort trägt Heilmagie zu einem lebenden Verbündeten in der Ferne und hilft einem Verwundeten, ohne dass der Zaubernde ihn berühren muss.",
+        "fr": "Un mot prononcé porte une magie de guérison à un allié vivant distant, aidant un compagnon blessé sans que le lanceur doive s'approcher pour le toucher.",
+        "zh": "说出的咒言将治疗魔法送到远处仍活着的同伴身上，使伤者恢复，而无需施法者靠近触摸。",
+        "jp": "唱えた言葉が離れた生きている仲間へ癒やしの魔法を運び、術者が近づいて触れずとも負傷した仲間の回復を助ける。"
+      },
+      "flags": 2,
+      "flags_visibility": 1025
+    }
+  ]
+}

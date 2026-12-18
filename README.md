@@ -1,6 +1,30 @@
 # OpenRollClient · Content
 
-Catalog of content projects and pack handoffs. This repository currently contains documentation and a [catalog manifest](manifest.json). No asset download is available yet.
+[Browse the spell library](https://openrollclient.github.io/orc-content/) or start with the [example pack](example.json). The [catalog manifest](manifest.json) tracks separate media projects. The spell data release contains no images, audio or models.
+
+## Entry data
+
+[Download the five-spell candidate](https://github.com/OpenRollClient/orc-content/releases/download/spells-v0.1.0-rc.1/orc-spells-0.1.0-rc.1.zip) · [SHA-256](https://github.com/OpenRollClient/orc-content/releases/download/spells-v0.1.0-rc.1/orc-spells-0.1.0-rc.1.zip.sha256). Verify the ZIP before extracting. Keep NOTICE.txt with the data.
+
+[Spell entries](entries/spells/) own the public definitions. Each JSON file has a stable slug independent of any rulebook. Localized content blocks carry their own credits. The [SRD 5.1 index](editions/5.1/spells.json) points from source IDs to those slugs. It covers six of 319 reference spells. The other 313 titles have no entry in this import. Original ORC work does not require an SRD mapping.
+
+The site reads these files directly. The [addressable builder](addressables/README.md) projects their gameplay fields into a downloadable package. The game still requires a separate, approved content rollout. This repository is not an npm dependency.
+
+Sleep remains visible for review. Its condition target is unresolved in the source and it is excluded from the release. Shield references Magic Missile at use time. The translated Magic Missile damage label still omits source placeholders in five locales, as in the game. Its numeric effect data is unchanged. Fireball includes its granted casting ability.
+
+## Verify
+
+Run `node check.mjs` and `node --test addressables/build-addressables.test.mjs` from the repository root. The release gate additionally requires the matching game workspace, Bun 1.4.5 and the [official SRD PDF](https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf).
+
+```sh
+bun release-check.mjs --workspace "$GAME_ROOT" --pdf "$SRD_PDF" --out "$NEW_OUTPUT_DIRECTORY"
+```
+
+## Credits
+
+This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+The SRD reference has been indexed, summarized and adapted into localized game data. ORC-specific material is credited separately within the entries. The SRD license applies to the SRD material only.
 
 ## Projects and asset packs
 

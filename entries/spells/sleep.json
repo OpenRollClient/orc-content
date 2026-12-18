@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "kind": "ability",
+  "category": "spell",
+  "slug": "sleep",
+  "template": "TEMPLATE_ABILITY__SPELL__ATTACK__RANGED__TARGET_POSITION",
+  "name": {
+    "en": "Sleep",
+    "es": "Dormir",
+    "de": "Schlafen",
+    "fr": "Dormir",
+    "zh": "睡觉",
+    "jp": "寝る"
+  },
+  "desc": {
+    "en": "A gentle enchantment that steals over the mind and drags creatures down into a deep, dreamless slumber. It pulls the weakest and most weary under first, dropping foes where they stand, though the undead and the strong-willed shrug it off entirely.",
+    "es": "Un suave encantamiento que se apodera de la mente y arrastra a las criaturas hacia un sueño profundo y sin ensueños. Somete primero a las más débiles y agotadas, derribando a los enemigos donde están, aunque los muertos vivientes y los de voluntad férrea lo resisten por completo.",
+    "de": "Eine sanfte Verzauberung, die sich über den Geist legt und Kreaturen in einen tiefen, traumlosen Schlummer hinabzieht. Sie zieht die Schwächsten und Erschöpftesten zuerst hinab und lässt Feinde dort niedersinken, wo sie stehen, während Untote und Willensstarke sie gänzlich abschütteln.",
+    "fr": "Un doux enchantement qui envahit l'esprit et entraîne les créatures dans un sommeil profond et sans rêves. Il emporte d'abord les plus faibles et les plus épuisés, faisant s'effondrer les ennemis sur place, tandis que les morts-vivants et ceux à la volonté de fer s'en défont entièrement.",
+    "zh": "一道温柔的魔法悄然侵占心神，将生物拖入深沉而无梦的沉眠。它先将最虚弱、最疲惫者拉入梦乡，令敌人当场倒下，然而不死生物与意志坚定者却能将它完全抖落。",
+    "jp": "心にそっと忍び寄り、クリーチャーを深く夢のない眠りへと引きずり込む穏やかな魔法。最も弱く疲れた者から先に引き込み、敵をその場に倒れ伏させる。もっともアンデッドや意志の強い者はこれを完全に払いのける。"
+  },
+  "activationTemplate": "DEFAULT_ACTIVATION_ONE_ACTION",
+  "rangeTemplate": "DEFAULT_ABILITY_RANGE_RANGED__90FT",
+  "areaTemplate": "DEFAULT_ABILITY_AREA_TARGET_POSITION",
+  "activation": {
+    "type": 1,
+    "cost": 1,
+    "costType": 1,
+    "condition": ""
+  },
+  "range": {
+    "type": 16,
+    "distance": 27,
+    "flags": 4
+  },
+  "area": {
+    "shape": 16,
+    "size": 0,
+    "flags": 4,
+    "width": 0,
+    "height": 0
+  },
+  "type": 65,
+  "flags": 576,
+  "flags_extra": 917505,
+  "flags_family": 131080,
+  "flags_source": 40,
+  "flags_rarity": 1024,
+  "flags_genre": 1073741824,
+  "flags_visibility": 1,
+  "criteria_grant": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 4096,
+      "targetId": "",
+      "flags": 128,
+      "value": 1
+    }
+  ],
+  "criteria_usage": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 256,
+      "value": 1
+    }
+  ],
+  "criteria_target": [
+    {
+      "type": 128,
+      "target": 4,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 2048,
+      "value": 1
+    }
+  ],
+  "attributes": {},
+  "symbols": {
+    "type": [
+      "CoreMechanic",
+      "Spell"
+    ],
+    "flags": [
+      "Attack",
+      "Ranged"
+    ],
+    "flags_extra": [
+      "Core",
+      "Verbal",
+      "Somatic",
+      "Material"
+    ],
+    "flags_family": [
+      "Enchantment",
+      "Generic"
+    ],
+    "flags_source": [
+      "Arcane",
+      "Natural"
+    ],
+    "flags_rarity": [
+      "Common"
+    ],
+    "flags_genre": [
+      "Universal"
+    ],
+    "flags_visibility": [
+      "Public"
+    ],
+    "range": {
+      "type": [
+        "Ranged"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "area": {
+      "shape": [
+        "Sphere"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "activation": {
+      "type": [
+        "Action"
+      ],
+      "costType": [
+        "Action"
+      ]
+    },
+    "effects": [
+      {
+        "type": [
+          "Status"
+        ],
+        "flags": [
+          "Modify"
+        ],
+        "flags_source": [
+          "Inherent"
+        ],
+        "flags_visibility": [
+          "Gamemaster",
+          "Player_CalculatedOwnership"
+        ],
+        "duration": {
+          "type": [
+            "Permanent"
+          ],
+          "flags": [
+            "Automatic"
+          ]
+        },
+        "definedTarget": {
+          "type": [
+            "Owner"
+          ]
+        }
+      }
+    ]
+  },
+  "effectTemplates": [
+    [
+      "TEMPLATE_EFFECT_STATUS__GRANTS_CONDITION"
+    ]
+  ],
+  "effects": [
+    {
+      "variables": [],
+      "title": {
+        "en": "Sleep",
+        "es": "Dormir",
+        "de": "Schlafen",
+        "fr": "Dormir",
+        "zh": "睡觉",
+        "jp": "寝る"
+      },
+      "desc": {
+        "en": "Affects up to {{@this.diceNotation}} hit points of creatures. Starting with the creature with the lowest current hit points, each creature falls unconscious.",
+        "es": "Afecta hasta {{@this.diceNotation}} puntos de vida de criaturas. Comenzando con la criatura con los puntos de vida actuales más bajos, cada criatura queda inconsciente.",
+        "de": "Beeinflusst bis zu {{@this.diceNotation}} Trefferpunkte an Kreaturen. Beginnend mit der Kreatur mit den niedrigsten aktuellen Trefferpunkten wird jede Kreatur bewusstlos.",
+        "fr": "Affecte jusqu'à {{@this.diceNotation}} points de vie de créatures. En commençant par la créature avec les points de vie actuels les plus bas, chaque créature tombe inconsciente.",
+        "zh": "影响至多 {{@this.diceNotation}} 点生命值的生物。从当前生命值最低的生物开始，每个生物都会陷入昏迷。",
+        "jp": "合計 {{@this.diceNotation}} ヒットポイントまでのクリーチャーに影響を与える。現在のヒットポイントが最も低いクリーチャーから順に、各クリーチャーは意識を失います。"
+      },
+      "duration": {
+        "value": 0,
+        "type": 0,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "definedOwner": {
+        "property": "",
+        "slug": "",
+        "type": 2,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "flags_source": 1,
+      "flags_family": 0,
+      "flags_visibility": 12,
+      "definedTarget": {
+        "property": "value",
+        "slug": "##replace##",
+        "type": 2,
+        "flags": 2,
+        "flags_extra": 2
+      },
+      "type": 8,
+      "flags": 2,
+      "flags_extra": 16,
+      "value": 0,
+      "diceNotation": "5d8"
+    }
+  ],
+  "links": [],
+  "contents": [
+    {
+      "text": {
+        "en": "A quiet enchantment settles over its targets, weighing down eyelids and loosening tense postures. Affected creatures sink into unnaturally deep slumber.",
+        "es": "Un encantamiento silencioso se posa sobre sus objetivos, pesando en los párpados y relajando las posturas tensas. Las criaturas afectadas caen en un sueño de profundidad sobrenatural.",
+        "de": "Eine stille Verzauberung legt sich über ihre Ziele, macht Augenlider schwer und löst angespannte Haltungen. Betroffene Wesen sinken in unnatürlich tiefen Schlaf.",
+        "fr": "Un enchantement paisible se pose sur ses cibles, alourdissant les paupières et détendant les postures tendues. Les créatures touchées sombrent dans un sommeil surnaturellement profond.",
+        "zh": "宁静的魔法笼罩目标，使眼睑沉重、紧绷的姿势松弛。受影响的生物陷入异常深沉的睡眠。",
+        "jp": "静かな魔法が対象に降り、まぶたを重くし、緊張した姿勢を緩める。影響された生き物は不自然に深い眠りへ沈む。"
+      },
+      "flags": 2,
+      "flags_visibility": 1025
+    },
+    {
+      "text": {
+        "en": "This spell sends creatures into a magical slumber. It can affect up to {{@this.effect.status.hit.full}} hit points of creatures. Creatures within 20 feet of a point you choose are affected in ascending order of their current hit points. Each creature affected falls unconscious until the spell ends, the sleeper takes damage, or someone uses an action to shake or slap the sleeper awake. Undead and creatures immune to being charmed aren't affected.",
+        "es": "Este hechizo envía a las criaturas a un sueño mágico. Puede afectar hasta {{@this.effect.status.hit.full}} puntos de vida de criaturas. Las criaturas a 20 pies de un punto que elijas se verán afectadas en orden ascendente de sus puntos de vida actuales. Cada criatura afectada queda inconsciente hasta que el hechizo termina, el durmiente sufre daño o alguien usa una acción para sacudir o abofetear al durmiente para despertarlo. Los muertos vivientes y las criaturas inmunes a ser encantadas no se ven afectados.",
+        "de": "Dieser Zauber versetzt Kreaturen in einen magischen Schlaf. Er kann bis zu {{@this.effect.status.hit.full}} Trefferpunkte an Kreaturen beeinflussen. Kreaturen im Umkreis von 20 Fuß um einen von Ihnen gewählten Punkt werden in aufsteigender Reihenfolge ihrer aktuellen Trefferpunkte betroffen. Jede betroffene Kreatur wird bewusstlos, bis der Zauber endet, der Schläfer Schaden erleidet oder jemand eine Aktion ausführt, um den Schläfer aufzurütteln oder wachzuschlagen. Untote und Kreaturen, die gegen Verzauberung immun sind, sind nicht betroffen.",
+        "fr": "Ce sort envoie les créatures dans un sommeil magique. Il peut affecter jusqu'à {{@this.effect.status.hit.full}} points de vie de créatures. Les créatures situées à moins de 6 mètres d'un point que vous choisissez sont affectées par ordre croissant de leurs points de vie actuels. Chaque créature affectée tombe inconsciente jusqu'à ce que le sort se termine, que le dormeur subisse des dégâts ou que quelqu'un utilise une action pour secouer ou gifler le dormeur pour le réveiller. Les morts-vivants et les créatures immunisées contre les charmes ne sont pas affectés.",
+        "zh": "该法术使生物进入神奇的睡眠。它可影响至多 {{@this.effect.status.hit.full}} 点生命值的生物。您选择的点 20 英尺内的生物会按照其当前生命值的升序受到影响。每个受影响的生物都会陷入昏迷状态，直到法术结束、沉睡者受到伤害，或者有人使用动作摇醒或拍打沉睡者。不死生物和免疫魅惑的生物不受影响。",
+        "jp": "この呪文は生き物を魔法の眠りに誘います。合計 {{@this.effect.status.hit.full}} ヒットポイントまでのクリーチャーに影響を与えることができます。あなたが選択したポイントから 20 フィート以内のクリーチャーは、現在のヒット ポイントの昇順で影響を受けます。影響を受けた各クリーチャーは、呪文が終了するか、眠っている人がダメージを受けるか、誰かがアクションを使用して眠っている人を揺すったり平手打ちしたりするまで意識を失います。アンデッドや魅了されないクリーチャーは影響を受けません。"
+      },
+      "flags": 32,
+      "flags_gameSystems": 16386,
+      "credits": {
+        "slug": "dnd-5e-srd-5-1",
+        "title": "System Reference Document 5.1",
+        "url": "https://dnd.wizards.com/resources/systems-reference-document",
+        "desc": {
+          "en": "Mechanics adapted from the Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "es": "Mecánicas adaptadas del Documento de Referencia del Sistema 5.1 de Dungeons & Dragons 5.ª edición.",
+          "de": "Mechaniken adaptiert aus dem Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "fr": "Mécaniques adaptées du System Reference Document 5.1 de Dungeons & Dragons 5e édition.",
+          "zh": "改编自《龙与地下城》第五版系统参考文档 5.1 的机制。",
+          "jp": "ダンジョンズ＆ドラゴンズ第5版システム・リファレンス・ドキュメント5.1より翻案した機構。"
+        },
+        "disclaimer": {
+          "en": "This work includes material from the System Reference Document 5.1 by Wizards of the Coast LLC, available under the Creative Commons Attribution 4.0 International License.",
+          "es": "Esta obra incluye material del System Reference Document 5.1 de Wizards of the Coast LLC, disponible bajo la Licencia Creative Commons Atribución 4.0 Internacional.",
+          "de": "Dieses Werk enthält Material aus dem System Reference Document 5.1 von Wizards of the Coast LLC, verfügbar unter der Creative Commons Namensnennung 4.0 International Lizenz.",
+          "fr": "Cette œuvre inclut du contenu du System Reference Document 5.1 de Wizards of the Coast LLC, disponible sous la licence Creative Commons Attribution 4.0 International.",
+          "zh": "本作品包含来自 Wizards of the Coast LLC 的《System Reference Document 5.1》的素材，依据知识共享署名 4.0 国际许可协议提供。",
+          "jp": "本作品には、Wizards of the Coast LLC による System Reference Document 5.1 の素材が含まれ、クリエイティブ・コモンズ 表示 4.0 国際ライセンスのもとで提供されています。"
+        },
+        "copyright": "© Wizards of the Coast LLC — SRD 5.1, CC BY 4.0",
+        "flags": 1,
+        "type": 0
+      },
+      "flags_visibility": 1025
+    }
+  ]
+}
