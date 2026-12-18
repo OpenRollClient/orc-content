@@ -1,5 +1,5 @@
 #!/usr/bin/env bun
-// Public release gate for the six SRD 5.1 spell entries.
+// Public release gate for the SRD 5.1 spell entries.
 //
 // Usage:
 //   bun release-check.mjs --workspace ABSOLUTE_GAME_ROOT --pdf ABSOLUTE_SRD_PDF --out NEW_BUILD_DIRECTORY

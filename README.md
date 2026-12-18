@@ -4,13 +4,13 @@
 
 ## Entry data
 
-[Download the five-spell candidate](https://github.com/OpenRollClient/orc-content/releases/download/spells-v0.1.0-rc.1/orc-spells-0.1.0-rc.1.zip) · [SHA-256](https://github.com/OpenRollClient/orc-content/releases/download/spells-v0.1.0-rc.1/orc-spells-0.1.0-rc.1.zip.sha256). Verify the ZIP before extracting. Keep NOTICE.txt with the data.
+[Download the ten-spell candidate](https://github.com/OpenRollClient/orc-content/releases/download/spells-v0.1.0-rc.2/orc-spells-0.1.0-rc.2.zip) · [SHA-256](https://github.com/OpenRollClient/orc-content/releases/download/spells-v0.1.0-rc.2/orc-spells-0.1.0-rc.2.zip.sha256). Verify the ZIP before extracting. Keep NOTICE.txt with the data.
 
-[Spell entries](entries/spells/) own the public definitions. Each JSON file has a stable slug independent of any rulebook. Localized content blocks carry their own credits. The [SRD 5.1 index](editions/5.1/spells.json) points from source IDs to those slugs. It covers six of 319 reference spells. The other 313 titles have no entry in this import. Original ORC work does not require an SRD mapping.
+[Spell entries](entries/spells/) own the public definitions. Each JSON file has a stable slug independent of any rulebook. Localized content blocks carry their own credits. The [SRD 5.1 index](editions/5.1/spells.json) points from source IDs to those slugs. It covers eleven of 319 reference spells. The other 308 titles have no entry in this import. Original ORC work does not require an SRD mapping.
 
 The site reads these files directly. The [addressable builder](addressables/README.md) projects their gameplay fields into a downloadable package. The game still requires a separate, approved content rollout. This repository is not an npm dependency.
 
-Sleep remains visible for review. Its condition target is unresolved in the source and it is excluded from the release. Shield references Magic Missile at use time. The translated Magic Missile damage label still omits source placeholders in five locales, as in the game. Its numeric effect data is unchanged. Fireball includes its granted casting ability.
+Sleep remains visible for review. Its condition target is unresolved in the source and it is excluded from the release. Shield references Magic Missile at use time. Fire Bolt, Heat Metal and Magic Missile inherit missing placeholders in five localized damage labels each. The numeric effects match the game. Fireball includes its granted casting ability.
 
 ## Verify
 

@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "kind": "ability",
+  "category": "spell",
+  "slug": "fire-bolt",
+  "template": "TEMPLATE_ABILITY__SPELL__ATTACK__RANGED",
+  "name": {
+    "en": "Fire Bolt",
+    "es": "Descarga de Fuego",
+    "de": "Feuerblitz",
+    "fr": "Éclair de feu",
+    "zh": "火焰箭",
+    "jp": "ファイアボルト"
+  },
+  "desc": {
+    "en": "The most basic offensive cantrip of the battle-mage: a flung mote of fire that streaks unerringly at a foe and bursts against them in a searing flash. Reliable, tireless, and never exhausted, it is the first evocation many war-casters ever learn.",
+    "es": "El truco de magia ofensivo más básico del mago de batalla: una mota de fuego lanzada que se precipita infalible hacia un enemigo y estalla contra él en un abrasador destello. Fiable, incansable y nunca agotado, es la primera evocación que muchos lanzadores de guerra aprenden.",
+    "de": "Der grundlegendste Angriffszaubertrick des Kampfmagiers: ein geschleuderter Feuerfunke, der unfehlbar auf einen Feind zuschießt und in einem sengenden Aufblitzen an ihm zerplatzt. Zuverlässig, unermüdlich und nie erschöpft, ist er die erste Hervorrufung, die viele Kampfzauberer je erlernen.",
+    "fr": "Le tour de magie offensif le plus élémentaire du mage de guerre : un grain de feu lancé qui file infailliblement vers un ennemi et éclate contre lui en un éclair brûlant. Fiable, infatigable et jamais épuisé, c'est la première évocation que bien des lanceurs de guerre apprennent.",
+    "zh": "战斗法师最基础的攻击戏法：一颗掷出的火粒，无误地射向敌人，在其身上炸开一道灼热的闪光。可靠、不知疲倦、永不耗竭，它是许多战斗施法者最先学会的塑能法术。",
+    "jp": "戦の魔術師の最も基本的な攻撃の初級呪文。投げ放たれた火の塊が誤たず敵へと飛び、灼けつく閃光となって弾ける。確実で、疲れを知らず、決して尽きることのない、多くの戦闘術者が最初に習い覚える喚起術である。"
+  },
+  "activationTemplate": "DEFAULT_ACTIVATION_ONE_ACTION",
+  "rangeTemplate": "DEFAULT_ABILITY_RANGE_RANGED__120FT",
+  "areaTemplate": "DEFAULT_ABILITY_AREA_BOLT",
+  "activation": {
+    "type": 1,
+    "cost": 1,
+    "costType": 1,
+    "condition": ""
+  },
+  "range": {
+    "type": 16,
+    "distance": 36,
+    "flags": 4
+  },
+  "area": {
+    "shape": 16,
+    "size": 0,
+    "flags": 4,
+    "width": 0,
+    "height": 0
+  },
+  "type": 65,
+  "flags": 576,
+  "flags_extra": 393217,
+  "flags_family": 131088,
+  "flags_source": 16424,
+  "flags_rarity": 1024,
+  "flags_genre": 1073741824,
+  "flags_visibility": 1,
+  "criteria_grant": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 4096,
+      "targetId": "",
+      "flags": 128,
+      "value": 1
+    }
+  ],
+  "criteria_usage": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 256,
+      "value": 1
+    }
+  ],
+  "criteria_target": [
+    {
+      "type": 128,
+      "target": 4,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 2048,
+      "value": 1
+    }
+  ],
+  "attributes": {},
+  "symbols": {
+    "type": [
+      "CoreMechanic",
+      "Spell"
+    ],
+    "flags": [
+      "Attack",
+      "Ranged"
+    ],
+    "flags_extra": [
+      "Core",
+      "Verbal",
+      "Somatic"
+    ],
+    "flags_family": [
+      "Evocation",
+      "Generic"
+    ],
+    "flags_source": [
+      "Arcane",
+      "Natural",
+      "Fire"
+    ],
+    "flags_rarity": [
+      "Common"
+    ],
+    "flags_genre": [
+      "Universal"
+    ],
+    "flags_visibility": [
+      "Public"
+    ],
+    "range": {
+      "type": [
+        "Ranged"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "area": {
+      "shape": [
+        "Sphere"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "activation": {
+      "type": [
+        "Action"
+      ],
+      "costType": [
+        "Action"
+      ]
+    },
+    "effects": [
+      {
+        "type": [
+          "Damage"
+        ],
+        "flags": [
+          "Modify",
+          "TargetsAttribute"
+        ],
+        "flags_source": [
+          "Fire"
+        ],
+        "flags_visibility": [
+          "Gamemaster",
+          "Player_CalculatedOwnership"
+        ],
+        "duration": {
+          "type": [
+            "Permanent"
+          ],
+          "flags": [
+            "Automatic"
+          ]
+        },
+        "definedTarget": {
+          "type": [
+            "Target"
+          ]
+        }
+      }
+    ]
+  },
+  "effectTemplates": [
+    [
+      "TEMPLATE_EFFECT_DAMAGE"
+    ]
+  ],
+  "effects": [
+    {
+      "variables": [],
+      "title": {
+        "en": "{{@this.source}} Damage",
+        "es": "{{@this.source}} Daño",
+        "de": "{{@this.source}} Schaden",
+        "fr": "{{@this.source}} Dégâts",
+        "zh": "{{@this.source}} 伤害",
+        "jp": "{{@this.source}} ダメージ"
+      },
+      "desc": {
+        "en": "Deals {{@this.diceNotation}} of {{@this.source}} damage",
+        "es": "Inflige {{@this.diceNotation}} de daño",
+        "de": "Verursacht {{@this.diceNotation}} Schaden",
+        "fr": "Inflige {{@this.diceNotation}} de dégâts",
+        "zh": "造成 {{@this.diceNotation}} 伤害",
+        "jp": "ダメージを与える"
+      },
+      "duration": {
+        "value": 0,
+        "type": 0,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "definedOwner": {
+        "property": "",
+        "slug": "",
+        "type": 2,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "flags_source": 16384,
+      "flags_family": 0,
+      "flags_visibility": 12,
+      "flags": 10,
+      "flags_extra": 16,
+      "definedTarget": {
+        "property": "value",
+        "slug": "health",
+        "type": 4,
+        "flags": 10,
+        "flags_extra": 16
+      },
+      "type": 2,
+      "value": 0,
+      "diceNotation": "1d10"
+    }
+  ],
+  "links": [],
+  "contents": [
+    {
+      "text": {
+        "en": "A hurled mote of fire streaks through the air as a searing orange bolt, trailing sparks and a thin ribbon of smoke from a caster's outstretched fingers. The small dart of flame glows white-hot at its core, casting flickering light and faint heat-shimmer across the dim air around it.",
+        "es": "Una mota de fuego lanzada surca el aire como un abrasador rayo naranja, dejando un rastro de chispas y una fina cinta de humo desde los dedos extendidos de un lanzador. El pequeño dardo de llama brilla al rojo blanco en su núcleo, arrojando una luz parpadeante y un tenue temblor de calor por el aire tenue a su alrededor.",
+        "de": "Ein geschleuderter Feuerfunke schießt als sengender orangefarbener Blitz durch die Luft, hinterlässt Funken und ein dünnes Rauchband von den ausgestreckten Fingern eines Zaubernden. Der kleine Flammenpfeil glüht in seinem Kern weißglühend und wirft flackerndes Licht und schwaches Hitzeflimmern durch die düstere Luft um ihn herum.",
+        "fr": "Un grain de feu lancé fend l'air en un éclair orange brûlant, laissant une traînée d'étincelles et un mince ruban de fumée depuis les doigts tendus d'un lanceur. Le petit dard de flamme rougeoie à blanc en son cœur, jetant une lumière vacillante et un faible tremblement de chaleur dans l'air sombre alentour.",
+        "zh": "一颗掷出的火粒如灼热的橙色光矢般划破空气，自施法者伸出的指尖拖曳出串串火花与一缕细烟。这枚小小的火焰飞镖内核炽白如烙，在四周昏暗的空气中投下摇曳的光与淡淡的热浪。",
+        "jp": "投げ放たれた火の塊が、灼けつくオレンジの矢となって空を切り裂き、術者の伸ばした指先から火花と細い煙の帯を引く。小さな炎の投げ矢はその芯が白熱し、周囲の薄暗い空気にちらつく光とかすかな陽炎を投げかける。"
+      },
+      "flags": 2,
+      "flags_visibility": 1025
+    },
+    {
+      "text": {
+        "en": "A mote of fire flung at a target within range, resolved as a ranged spell attack. A hit sears the target for {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}} damage.",
+        "es": "Una mota de fuego lanzada a un objetivo dentro del alcance, resuelta como un ataque de hechizo a distancia. Un impacto abrasa al objetivo con {{@this.effect.damage.hit.full}} de daño {{@this.effect.damage.type}}.",
+        "de": "Ein Feuerfunke, der auf ein Ziel in Reichweite geschleudert und als Fernkampf-Zauberangriff abgehandelt wird. Ein Treffer versengt das Ziel für {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}}schaden.",
+        "fr": "Un grain de feu lancé sur une cible à portée, résolu comme une attaque de sort à distance. Un coup au but brûle la cible pour {{@this.effect.damage.hit.full}} dégâts {{@this.effect.damage.type}}.",
+        "zh": "向射程内的目标掷出一颗火粒，以远程法术攻击判定。命中则灼烧目标，造成 {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}} 伤害。",
+        "jp": "射程内の目標へ火の塊を投じ、遠隔呪文攻撃として処理する。命中すれば対象を焼き、{{@this.effect.damage.hit.full}}の{{@this.effect.damage.type}}ダメージを与える。"
+      },
+      "flags": 32,
+      "flags_gameSystems": 1025,
+      "credits": {
+        "slug": "orc-first-edition",
+        "title": "OpenRollClient — First Edition",
+        "url": "https://openrollclient.com/",
+        "desc": {
+          "en": "The neutral house ruleset of OpenRollClient, the default edition an entry targets.",
+          "es": "El conjunto de reglas neutral de OpenRollClient, la edición predeterminada a la que apunta una entrada.",
+          "de": "Das neutrale Hausregelwerk von OpenRollClient, die Standardedition, auf die ein Eintrag abzielt.",
+          "fr": "Le système de règles neutre d'OpenRollClient, l'édition par défaut que vise une entrée.",
+          "zh": "OpenRollClient 的中立自有规则体系，条目默认对应的版本。",
+          "jp": "OpenRollClient の中立なハウスルール。エントリが既定で対象とする版。"
+        },
+        "disclaimer": {
+          "en": "Original OpenRollClient content.",
+          "es": "Contenido original de OpenRollClient.",
+          "de": "Originaler OpenRollClient-Inhalt.",
+          "fr": "Contenu original OpenRollClient.",
+          "zh": "OpenRollClient 原创内容。",
+          "jp": "OpenRollClient のオリジナルコンテンツ。"
+        },
+        "copyright": "© OpenRollClient",
+        "flags": 1,
+        "type": 0
+      },
+      "flags_visibility": 1025
+    },
+    {
+      "text": {
+        "en": "You hurl a mote of fire at a creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}} damage. A flammable object hit by this spell ignites if it isn't being worn or carried.",
+        "es": "Lanzas una mota de fuego a una criatura u objeto dentro del alcance. Realiza un ataque de hechizo a distancia contra el objetivo. Al impactar, el objetivo recibe {{@this.effect.damage.hit.full}} de daño {{@this.effect.damage.type}}. Un objeto inflamable alcanzado por este hechizo se prende si no lo lleva puesto ni lo transporta nadie.",
+        "de": "Du schleuderst einen Feuerfunken auf eine Kreatur oder einen Gegenstand in Reichweite. Führe einen Fernkampf-Zauberangriff gegen das Ziel durch. Bei einem Treffer erleidet das Ziel {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}}schaden. Ein brennbarer Gegenstand, der von diesem Zauber getroffen wird, entzündet sich, sofern er nicht getragen oder gehalten wird.",
+        "fr": "Vous lancez un grain de feu sur une créature ou un objet à portée. Effectuez une attaque de sort à distance contre la cible. En cas de coup au but, la cible subit {{@this.effect.damage.hit.full}} dégâts {{@this.effect.damage.type}}. Un objet inflammable touché par ce sort s'enflamme s'il n'est ni porté ni transporté.",
+        "zh": "你向射程内的一个生物或物体掷出一颗火粒。对目标进行一次远程法术攻击。命中时，目标受到 {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}} 伤害。被此法术命中的可燃物体若无人穿着或持握，则会燃烧起来。",
+        "jp": "この呪文は射程内のクリーチャーか物体1つに火の塊を投じる。対象に対して遠隔呪文攻撃を行う。命中すると、対象は{{@this.effect.damage.hit.full}}の{{@this.effect.damage.type}}ダメージを受ける。この呪文が命中した可燃物は、誰かが身につけたり持ったりしていなければ発火する。"
+      },
+      "flags": 32,
+      "flags_gameSystems": 16386,
+      "credits": {
+        "slug": "dnd-5e-srd-5-1",
+        "title": "System Reference Document 5.1",
+        "url": "https://dnd.wizards.com/resources/systems-reference-document",
+        "desc": {
+          "en": "Mechanics adapted from the Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "es": "Mecánicas adaptadas del Documento de Referencia del Sistema 5.1 de Dungeons & Dragons 5.ª edición.",
+          "de": "Mechaniken adaptiert aus dem Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "fr": "Mécaniques adaptées du System Reference Document 5.1 de Dungeons & Dragons 5e édition.",
+          "zh": "改编自《龙与地下城》第五版系统参考文档 5.1 的机制。",
+          "jp": "ダンジョンズ＆ドラゴンズ第5版システム・リファレンス・ドキュメント5.1より翻案した機構。"
+        },
+        "disclaimer": {
+          "en": "This work includes material from the System Reference Document 5.1 by Wizards of the Coast LLC, available under the Creative Commons Attribution 4.0 International License.",
+          "es": "Esta obra incluye material del System Reference Document 5.1 de Wizards of the Coast LLC, disponible bajo la Licencia Creative Commons Atribución 4.0 Internacional.",
+          "de": "Dieses Werk enthält Material aus dem System Reference Document 5.1 von Wizards of the Coast LLC, verfügbar unter der Creative Commons Namensnennung 4.0 International Lizenz.",
+          "fr": "Cette œuvre inclut du contenu du System Reference Document 5.1 de Wizards of the Coast LLC, disponible sous la licence Creative Commons Attribution 4.0 International.",
+          "zh": "本作品包含来自 Wizards of the Coast LLC 的《System Reference Document 5.1》的素材，依据知识共享署名 4.0 国际许可协议提供。",
+          "jp": "本作品には、Wizards of the Coast LLC による System Reference Document 5.1 の素材が含まれ、クリエイティブ・コモンズ 表示 4.0 国際ライセンスのもとで提供されています。"
+        },
+        "copyright": "© Wizards of the Coast LLC — SRD 5.1, CC BY 4.0",
+        "flags": 1,
+        "type": 0
+      },
+      "flags_visibility": 1025
+    }
+  ]
+}

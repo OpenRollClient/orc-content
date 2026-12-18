@@ -47,17 +47,22 @@
     }
   ],
   "entryRelease": {
-    "version": "0.1.0-rc.1",
+    "version": "0.1.0-rc.2",
     "status": "candidate",
-    "downloadUrl": "https://github.com/OpenRollClient/orc-content/releases/download/spells-v0.1.0-rc.1/orc-spells-0.1.0-rc.1.zip",
-    "sha256": "ecf5c0beacbeb5f1c1b88df04fcce2d2963f5307f56741b9eee3b2100aad818e",
+    "downloadUrl": "https://github.com/OpenRollClient/orc-content/releases/download/spells-v0.1.0-rc.2/orc-spells-0.1.0-rc.2.zip",
+    "sha256": "acc84ae76ba465b5d0c929337ec0e7b0d36243b052e2f1479bdae9ca2b3fc79f",
     "catalogue": "entry-packages/public-spells/catalogue.json",
     "entries": [
       "cure-wounds",
+      "fire-bolt",
       "fireball",
       "healing-word",
+      "heat-metal",
+      "lightning-bolt",
       "magic-missile",
-      "shield"
+      "shield",
+      "wall-of-fire",
+      "wall-of-ice"
     ],
     "held": [
       "sleep"

@@ -586,7 +586,9 @@
   "srd:5.1:fire-bolt": {
     "page": 144,
     "school": "evocation",
-    "level": 0
+    "level": 0,
+    "effect": "1d10 fire",
+    "components": "V S"
   },
   "srd:5.1:fire-shield": {
     "page": 144,
@@ -778,7 +780,9 @@
   "srd:5.1:heat-metal": {
     "page": 153,
     "school": "transmutation",
-    "level": 2
+    "level": 2,
+    "effect": "2d8 fire",
+    "components": "V S M"
   },
   "srd:5.1:hellish-rebuke": {
     "page": 154,
@@ -908,7 +912,9 @@
   "srd:5.1:lightning-bolt": {
     "page": 159,
     "school": "evocation",
-    "level": 3
+    "level": 3,
+    "effect": "8d6 lightning",
+    "components": "V S M"
   },
   "srd:5.1:locate-animals-or-plants": {
     "page": 159,
@@ -1534,7 +1540,9 @@
   "srd:5.1:wall-of-fire": {
     "page": 190,
     "school": "evocation",
-    "level": 4
+    "level": 4,
+    "effect": "5d8 fire",
+    "components": "V S M"
   },
   "srd:5.1:wall-of-force": {
     "page": 190,
@@ -1544,7 +1552,9 @@
   "srd:5.1:wall-of-ice": {
     "page": 190,
     "school": "evocation",
-    "level": 6
+    "level": 6,
+    "effect": "10d6 cold on appearance",
+    "components": "V S M"
   },
   "srd:5.1:wall-of-stone": {
     "page": 190,

@@ -146,8 +146,11 @@ async function start() {
       article.append(node('p', 'Reference only. The source has an unresolved effect target, so this spell is excluded from the runtime release.'))
     }
 
-    if (entry?.slug === 'magic-missile') {
-      article.append(node('p', 'Translation review pending. Five localized damage labels omit information found in English. The damage roll is unchanged.'))
+    if (entry?.effects.some(({desc}) => {
+      const placeholders = desc?.en?.match(/\{\{[^}]+\}\}/g) ?? []
+      return placeholders.some(token => Object.values(desc).some(text => !text.includes(token)))
+    })) {
+      article.append(node('p', 'Translation review pending. Some translated effect labels omit information found in English. The damage roll is unchanged.'))
     }
     if (entry?.desc?.en) {
       const summary = node('p', entry.desc.en)

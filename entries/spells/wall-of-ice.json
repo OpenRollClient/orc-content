@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "kind": "ability",
+  "category": "spell",
+  "slug": "wall-of-ice",
+  "template": "TEMPLATE_ABILITY__SPELL__ATTACK__RANGED__LINE",
+  "name": {
+    "en": "Wall of Ice",
+    "es": "Muro de Hielo",
+    "de": "Wand aus Eis",
+    "fr": "Mur de glace",
+    "zh": "冰墙术",
+    "jp": "ウォール・オブ・アイス"
+  },
+  "desc": {
+    "en": "A conjured barrier of thick, glassy ice erupts along a chosen line or dome, a frozen wall that batters and chills any caught in its rise and blocks passage and sight beyond. Casters raise it to sever a battlefield, shield an escape, or entomb foes behind a pane of bitter cold.",
+    "es": "Una barrera invocada de hielo grueso y vítreo irrumpe a lo largo de una línea o cúpula elegida, un muro helado que golpea y congela a cuanto queda atrapado en su surgir y bloquea el paso y la vista más allá. Los lanzadores la alzan para dividir un campo de batalla, resguardar una huida o sepultar enemigos tras un panel de frío glacial.",
+    "de": "Eine herbeigerufene Barriere aus dickem, glasigem Eis bricht entlang einer gewählten Linie oder Kuppel hervor, eine gefrorene Wand, die alles, was bei ihrem Aufsteigen erfasst wird, zerschlägt und durchkältet und Durchgang wie Sicht dahinter versperrt. Zaubernde errichten sie, um ein Schlachtfeld zu durchtrennen, eine Flucht zu decken oder Feinde hinter einer Scheibe bitterer Kälte einzuschließen.",
+    "fr": "Une barrière invoquée de glace épaisse et vitreuse jaillit le long d'une ligne ou d'un dôme choisi, un mur gelé qui frappe et glace tout ce qui est pris dans son surgissement et bloque le passage comme la vue au-delà. Les lanceurs la dressent pour trancher un champ de bataille, couvrir une fuite ou ensevelir des ennemis derrière une vitre de froid mordant.",
+    "zh": "一道被召唤而出的厚重如玻璃的冰之屏障沿着选定的直线或穹顶迸发而起，一道冰封之墙，重击并冻僵一切在其升起之际被卷入者，并阻断通行与其后的视线。施法者升起它，以割裂战场、掩护撤退，或将敌人封葬于一面刺骨寒冷的晶面之后。",
+    "jp": "選んだ直線またはドームに沿って、厚くガラスのような氷の障壁が呼び出されて噴き上がる。立ち上がるときに巻き込まれたものを打ち据え凍えさせ、通行と向こうの視界を阻む凍てついた壁。術者はこれを立て、戦場を断ち切り、逃走を庇い、あるいは敵を刺すような寒気の面の奥へ封じ込める。"
+  },
+  "activationTemplate": "DEFAULT_ACTIVATION_ONE_ACTION",
+  "rangeTemplate": "DEFAULT_ABILITY_RANGE_RANGED__120FT",
+  "areaTemplate": "DEFAULT_ABILITY_AREA_LINE",
+  "activation": {
+    "type": 1,
+    "cost": 1,
+    "costType": 1,
+    "condition": ""
+  },
+  "range": {
+    "type": 16,
+    "distance": 36,
+    "flags": 4
+  },
+  "area": {
+    "shape": 8,
+    "size": 1,
+    "flags": 4,
+    "width": 1,
+    "height": 1
+  },
+  "type": 65,
+  "flags": 576,
+  "flags_extra": 950273,
+  "flags_family": 131088,
+  "flags_source": 32808,
+  "flags_rarity": 1024,
+  "flags_genre": 1073741824,
+  "flags_visibility": 1,
+  "criteria_grant": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 4096,
+      "targetId": "",
+      "flags": 128,
+      "value": 1
+    }
+  ],
+  "criteria_usage": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 256,
+      "value": 1
+    }
+  ],
+  "criteria_target": [
+    {
+      "type": 128,
+      "target": 4,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 2048,
+      "value": 1
+    }
+  ],
+  "attributes": {},
+  "symbols": {
+    "type": [
+      "CoreMechanic",
+      "Spell"
+    ],
+    "flags": [
+      "Attack",
+      "Ranged"
+    ],
+    "flags_extra": [
+      "Core",
+      "Concentration",
+      "Verbal",
+      "Somatic",
+      "Material"
+    ],
+    "flags_family": [
+      "Evocation",
+      "Generic"
+    ],
+    "flags_source": [
+      "Arcane",
+      "Natural",
+      "Cold"
+    ],
+    "flags_rarity": [
+      "Common"
+    ],
+    "flags_genre": [
+      "Universal"
+    ],
+    "flags_visibility": [
+      "Public"
+    ],
+    "range": {
+      "type": [
+        "Ranged"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "area": {
+      "shape": [
+        "Line"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "activation": {
+      "type": [
+        "Action"
+      ],
+      "costType": [
+        "Action"
+      ]
+    },
+    "effects": [
+      {
+        "type": [
+          "Damage"
+        ],
+        "flags": [
+          "Modify",
+          "TargetsAttribute"
+        ],
+        "flags_source": [
+          "Cold"
+        ],
+        "flags_visibility": [
+          "Gamemaster",
+          "Player_CalculatedOwnership"
+        ],
+        "duration": {
+          "type": [
+            "Permanent"
+          ],
+          "flags": [
+            "Automatic"
+          ]
+        },
+        "definedTarget": {
+          "type": [
+            "Target"
+          ]
+        }
+      }
+    ]
+  },
+  "effectTemplates": [
+    [
+      "TEMPLATE_EFFECT_DAMAGE__HALVED_BY__DEX_SAVE"
+    ]
+  ],
+  "effects": [
+    {
+      "variables": [],
+      "title": {
+        "en": "{{@this.source}} Damage",
+        "es": "{{@this.source}} Daño",
+        "de": "{{@this.source}} Schaden",
+        "fr": "{{@this.source}} Dégâts",
+        "zh": "{{@this.source}} 伤害",
+        "jp": "{{@this.source}} ダメージ"
+      },
+      "desc": {
+        "en": "{{}} saving throw for half damage.",
+        "es": "Salvo por la mitad del daño.",
+        "de": "Rettungswurf für halben Schaden.",
+        "fr": "Sauvegarde pour la moitié des dégâts.",
+        "zh": "节省一半伤害。",
+        "jp": "ダメージを半分に抑えるためのセーブ。"
+      },
+      "duration": {
+        "value": 0,
+        "type": 0,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "definedOwner": {
+        "property": "",
+        "slug": "",
+        "type": 2,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "flags_source": 32768,
+      "flags_family": 0,
+      "flags_visibility": 12,
+      "flags": 10,
+      "flags_extra": 16,
+      "definedTarget": {
+        "property": "value",
+        "slug": "health",
+        "type": 4,
+        "flags": 10,
+        "flags_extra": 16
+      },
+      "type": 2,
+      "diceNotation": "10d6",
+      "value": 0
+    }
+  ],
+  "links": [],
+  "contents": [
+    {
+      "text": {
+        "en": "A thick barrier of conjured ice rises from a solid surface. Frost crusts its edges and chilling vapor trails around the newly formed wall.",
+        "es": "Una barrera gruesa de hielo conjurado se alza desde una superficie sólida. La escarcha cubre sus bordes y un vapor helado rodea el muro recién formado.",
+        "de": "Eine dicke Barriere beschworenen Eises erhebt sich aus festem Grund. Frost verkrustet ihre Ränder und eisiger Dampf zieht um die neue Wand.",
+        "fr": "Une épaisse barrière de glace invoquée s'élève d'une surface solide. Le givre en croûte les bords et une vapeur glaciale entoure le mur nouveau.",
+        "zh": "厚重的召唤冰障从坚实表面升起。边缘结满寒霜，冰冷的雾气缭绕新形成的墙体。",
+        "jp": "固い面から厚い氷の障壁が立ち上がる。縁を霜が覆い、新しい壁の周りを冷たい蒸気が流れる。"
+      },
+      "flags": 2,
+      "flags_visibility": 1025
+    },
+    {
+      "text": {
+        "en": "You create a wall of ice on a solid surface within range. You can make the wall up to 30 feet long, 10 feet high, and 1 foot thick, or a hemispherical dome up to 20 feet in diameter. The wall is opaque and lasts for the duration. When the wall appears, each creature within its area must make a Dexterity saving throw. On a failed save, a creature takes {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}} damage, or half as much damage on a successful save.",
+        "es": "Creas una pared opaca de hielo sobre una superficie sólida que puedas ver dentro del alcance. La pared tiene 1 pie de espesor y hasta 30 pies de largo y 10 pies de alto, o es una cúpula hemisférica de hasta 20 de diámetro. La pared dura la duración del hechizo. Cuando aparece, cada criatura en el área debe realizar una salvación de Destreza, recibiendo {{@this.effect.damage.hit.full}} de daño {{@this.effect.damage.type}} si falla, o la mitad si tiene éxito.",
+        "de": "Sie erzeugen eine Wand aus Eis auf einer festen Oberfläche in Reichweite. Sie können die Wand bis zu 30 Fuß lang, 10 Fuß hoch und 1 Fuß dick machen oder eine halbkugelförmige Kuppel mit einem Durchmesser von bis zu 20 Fuß. Die Wand ist undurchsichtig und bleibt für die Dauer bestehen. Wenn die Wand erscheint, muss jede Kreatur in ihrem Bereich einen Geschicklichkeitsrettungswurf ablegen. Bei einem fehlgeschlagenen Rettungswurf erleidet eine Kreatur {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}}schaden, bei einem erfolgreichen Rettungswurf halb so viel.",
+        "fr": "Vous créez un mur de glace opaque sur une surface solide à portée. Le mur mesure 1 pied d'épaisseur et jusqu'à 30 pieds de long et 10 pieds de haut, ou il s'agit d'un dôme hémisphérique jusqu'à 20 pieds de diamètre. Le mur dure pour toute la durée. Lorsque le mur apparaît, chaque créature dans sa zone doit effectuer un jet de sauvegarde de Dextérité, subissant {{@this.effect.damage.hit.full}} dégâts {{@this.effect.damage.type}} en cas d'échec, ou la moitié en cas de réussite.",
+        "zh": "你在范围内的固体表面上制造出一道不透明的冰墙。你可以使墙长达 30 英尺、高 10 英尺、厚 1 英尺，或者是一个直径达 20 英尺的半球形圆顶。墙是不透明的，并在持续时间内存在。当墙出现时，该区域内的每个生物必须进行敏捷豁免检定。豁免失败时，生物受到 {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}} 伤害；豁免成功时，受到一半伤害。",
+        "jp": "射程内の静止した表面上に氷の壁を作り出す。壁は厚さ1フィート、長さ30フィート、高さ10フィートまでの直線状にするか、あるいは直径20フィートまでの半球状のドームにすることができる。壁は不透明で、持続時間中持続する。壁が出現したとき、そのエリア内のクリーチャーはみな【敏捷力】セーヴィング・スローを行わねばならず、失敗すると{{@this.effect.damage.hit.full}}の{{@this.effect.damage.type}}ダメージを受け、成功すれば半分のダメージを受ける。"
+      },
+      "flags": 32,
+      "flags_gameSystems": 16386,
+      "credits": {
+        "slug": "dnd-5e-srd-5-1",
+        "title": "System Reference Document 5.1",
+        "url": "https://dnd.wizards.com/resources/systems-reference-document",
+        "desc": {
+          "en": "Mechanics adapted from the Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "es": "Mecánicas adaptadas del Documento de Referencia del Sistema 5.1 de Dungeons & Dragons 5.ª edición.",
+          "de": "Mechaniken adaptiert aus dem Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "fr": "Mécaniques adaptées du System Reference Document 5.1 de Dungeons & Dragons 5e édition.",
+          "zh": "改编自《龙与地下城》第五版系统参考文档 5.1 的机制。",
+          "jp": "ダンジョンズ＆ドラゴンズ第5版システム・リファレンス・ドキュメント5.1より翻案した機構。"
+        },
+        "disclaimer": {
+          "en": "This work includes material from the System Reference Document 5.1 by Wizards of the Coast LLC, available under the Creative Commons Attribution 4.0 International License.",
+          "es": "Esta obra incluye material del System Reference Document 5.1 de Wizards of the Coast LLC, disponible bajo la Licencia Creative Commons Atribución 4.0 Internacional.",
+          "de": "Dieses Werk enthält Material aus dem System Reference Document 5.1 von Wizards of the Coast LLC, verfügbar unter der Creative Commons Namensnennung 4.0 International Lizenz.",
+          "fr": "Cette œuvre inclut du contenu du System Reference Document 5.1 de Wizards of the Coast LLC, disponible sous la licence Creative Commons Attribution 4.0 International.",
+          "zh": "本作品包含来自 Wizards of the Coast LLC 的《System Reference Document 5.1》的素材，依据知识共享署名 4.0 国际许可协议提供。",
+          "jp": "本作品には、Wizards of the Coast LLC による System Reference Document 5.1 の素材が含まれ、クリエイティブ・コモンズ 表示 4.0 国際ライセンスのもとで提供されています。"
+        },
+        "copyright": "© Wizards of the Coast LLC — SRD 5.1, CC BY 4.0",
+        "flags": 1,
+        "type": 0
+      },
+      "flags_visibility": 1025
+    }
+  ]
+}

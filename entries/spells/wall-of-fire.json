@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "kind": "ability",
+  "category": "spell",
+  "slug": "wall-of-fire",
+  "template": "TEMPLATE_ABILITY__SPELL__ATTACK__RANGED",
+  "name": {
+    "en": "Wall of Fire",
+    "es": "Muro de fuego",
+    "de": "Feuerwand",
+    "fr": "Mur de feu",
+    "zh": "火墙术",
+    "jp": "ウォール・オブ・ファイア"
+  },
+  "desc": {
+    "en": "A conjured curtain of roaring flame springs up along a chosen line or ring, an impassable barrier of fire that sears anything caught in its birth and scorches those who linger at its edge. Battlefield casters raise it to split a charge, pen foes against a wall, or seal a corridor in living flame.",
+    "es": "Una cortina invocada de llamas rugientes se alza a lo largo de una línea o anillo elegido, una barrera infranqueable de fuego que abrasa a cuanto queda atrapado en su nacimiento y chamusca a quienes se demoran en su borde. Los lanzadores de batalla la alzan para partir una carga, acorralar enemigos contra un muro o sellar un corredor con llama viva.",
+    "de": "Ein herbeigerufener Vorhang aus tosenden Flammen erhebt sich entlang einer gewählten Linie oder eines Rings, eine unpassierbare Feuerbarriere, die alles versengt, was bei ihrer Entstehung erfasst wird, und jene sengt, die an ihrem Rand verweilen. Kampfmagier errichten ihn, um einen Angriff zu spalten, Feinde an eine Wand zu drängen oder einen Gang in lebendiger Flamme zu versiegeln.",
+    "fr": "Un rideau invoqué de flammes rugissantes se dresse le long d'une ligne ou d'un anneau choisi, une barrière de feu infranchissable qui brûle tout ce qui est pris dans sa naissance et roussit ceux qui s'attardent à son bord. Les lanceurs de guerre le dressent pour fendre une charge, acculer des ennemis contre un mur ou sceller un couloir de flamme vive.",
+    "zh": "一道被召唤而出的咆哮火幕沿着选定的直线或环形升起，一道不可逾越的火焰屏障，灼烧一切在其诞生之际被卷入者，并炙烤那些逗留于其边缘的人。战场施法者升起它，以劈开冲锋、将敌人逼至墙前，或以活火封锁通道。",
+    "jp": "選んだ直線または環に沿って、吠え猛る炎の帳が呼び出されて立ち上がる。生まれ出づるときに巻き込まれたものを焼き、その縁に留まる者を焦がす、越えられぬ炎の障壁。戦場の術者はこれを立て、突撃を断ち、敵を壁際へ追い込み、あるいは通路を生きた炎で封じる。"
+  },
+  "activationTemplate": "DEFAULT_ACTIVATION_ONE_ACTION",
+  "rangeTemplate": "DEFAULT_ABILITY_RANGE_RANGED__120FT",
+  "areaTemplate": "DEFAULT_ABILITY_AREA_LINE",
+  "activation": {
+    "type": 1,
+    "cost": 1,
+    "costType": 1,
+    "condition": ""
+  },
+  "range": {
+    "type": 16,
+    "distance": 36,
+    "flags": 4
+  },
+  "area": {
+    "shape": 8,
+    "size": 1,
+    "flags": 4,
+    "width": 1,
+    "height": 1
+  },
+  "type": 65,
+  "flags": 576,
+  "flags_extra": 950273,
+  "flags_family": 131088,
+  "flags_source": 16424,
+  "flags_rarity": 1024,
+  "flags_genre": 1073741824,
+  "flags_visibility": 1,
+  "criteria_grant": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 4096,
+      "targetId": "",
+      "flags": 128,
+      "value": 1
+    }
+  ],
+  "criteria_usage": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 256,
+      "value": 1
+    }
+  ],
+  "criteria_target": [
+    {
+      "type": 128,
+      "target": 4,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 2048,
+      "value": 1
+    }
+  ],
+  "attributes": {},
+  "symbols": {
+    "type": [
+      "CoreMechanic",
+      "Spell"
+    ],
+    "flags": [
+      "Attack",
+      "Ranged"
+    ],
+    "flags_extra": [
+      "Core",
+      "Concentration",
+      "Verbal",
+      "Somatic",
+      "Material"
+    ],
+    "flags_family": [
+      "Evocation",
+      "Generic"
+    ],
+    "flags_source": [
+      "Arcane",
+      "Natural",
+      "Fire"
+    ],
+    "flags_rarity": [
+      "Common"
+    ],
+    "flags_genre": [
+      "Universal"
+    ],
+    "flags_visibility": [
+      "Public"
+    ],
+    "range": {
+      "type": [
+        "Ranged"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "area": {
+      "shape": [
+        "Line"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "activation": {
+      "type": [
+        "Action"
+      ],
+      "costType": [
+        "Action"
+      ]
+    },
+    "effects": [
+      {
+        "type": [
+          "Damage"
+        ],
+        "flags": [
+          "Modify",
+          "TargetsAttribute"
+        ],
+        "flags_source": [
+          "Fire"
+        ],
+        "flags_visibility": [
+          "Gamemaster",
+          "Player_CalculatedOwnership"
+        ],
+        "duration": {
+          "type": [
+            "Permanent"
+          ],
+          "flags": [
+            "Automatic"
+          ]
+        },
+        "definedTarget": {
+          "type": [
+            "Target"
+          ]
+        }
+      }
+    ]
+  },
+  "effectTemplates": [
+    [
+      "TEMPLATE_EFFECT_DAMAGE__HALVED_BY__DEX_SAVE"
+    ]
+  ],
+  "effects": [
+    {
+      "variables": [],
+      "title": {
+        "en": "{{@this.source}} Damage",
+        "es": "{{@this.source}} Daño",
+        "de": "{{@this.source}} Schaden",
+        "fr": "{{@this.source}} Dégâts",
+        "zh": "{{@this.source}} 伤害",
+        "jp": "{{@this.source}} ダメージ"
+      },
+      "desc": {
+        "en": "{{}} saving throw for half damage.",
+        "es": "Salvo por la mitad del daño.",
+        "de": "Rettungswurf für halben Schaden.",
+        "fr": "Sauvegarde pour la moitié des dégâts.",
+        "zh": "节省一半伤害。",
+        "jp": "ダメージを半分に抑えるためのセーブ。"
+      },
+      "duration": {
+        "value": 0,
+        "type": 0,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "definedOwner": {
+        "property": "",
+        "slug": "",
+        "type": 2,
+        "flags": 0,
+        "flags_extra": 0
+      },
+      "flags_source": 16384,
+      "flags_family": 0,
+      "flags_visibility": 12,
+      "flags": 10,
+      "flags_extra": 16,
+      "definedTarget": {
+        "property": "value",
+        "slug": "health",
+        "type": 4,
+        "flags": 10,
+        "flags_extra": 16
+      },
+      "type": 2,
+      "diceNotation": "5d8",
+      "value": 0
+    }
+  ],
+  "links": [],
+  "contents": [
+    {
+      "text": {
+        "en": "An opaque curtain of roaring flames rises from a solid surface in a line or ring, giving off intense heat.",
+        "es": "Una cortina opaca de llamas rugientes se alza desde una superficie sólida en una línea o un anillo y desprende un calor intenso.",
+        "de": "Ein undurchsichtiger Vorhang aus tosenden Flammen erhebt sich von einer festen Fläche als Linie oder Ring und strahlt starke Hitze aus.",
+        "fr": "Un rideau opaque de flammes rugissantes se dresse sur une surface solide, en ligne ou en anneau, et dégage une chaleur intense.",
+        "zh": "一道不透明的咆哮火幕从坚实表面升起，呈直线或环形，散发强烈热量。",
+        "jp": "固い地面から、向こう側の見えない激しい炎の帳が直線または輪の形に立ち上がり、強い熱を放つ。"
+      },
+      "flags": 2,
+      "flags_visibility": 1025
+    },
+    {
+      "text": {
+        "en": "You create a wall of fire on a solid surface within range. You can make the wall up to 60 feet long, 20 feet high, and 1 foot thick, or a ringed wall up to 20 feet in diameter, 20 feet high, and 1 foot thick. The wall is opaque and lasts for the duration. When the wall appears, each creature within its area must make a Dexterity saving throw. On a failed save, a creature takes {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}} damage, or half as much damage on a successful save.",
+        "es": "Creas un muro de fuego sobre una superficie sólida dentro del alcance. Puedes hacer que la pared tenga hasta 60 pies de largo, 20 pies de alto y 1 pie de espesor, o una pared en forma de anillo de hasta 20 pies de diámetro, 20 de alto y 1 pie de espesor. La pared es opaca y dura el tiempo establecido. Cuando aparece la pared, cada criatura dentro de su área debe realizar una tirada de salvación de Destreza. Si falla, una criatura sufre {{@this.effect.damage.hit.full}} de daño {{@this.effect.damage.type}}, o la mitad si tiene éxito.",
+        "de": "Sie erzeugen eine Feuerwand auf einer festen Oberfläche in Reichweite. Sie können die Wand bis zu 60 Fuß lang, 20 Fuß hoch und 1 Fuß dick machen oder eine ringförmige Wand mit einem Durchmesser von bis zu 20 Fuß, einer Höhe von 20 Fuß und einer Dicke von 1 Fuß. Die Wand ist undurchsichtig und bleibt für die Dauer bestehen. Wenn die Wand erscheint, muss jede Kreatur in ihrem Bereich einen Geschicklichkeitsrettungswurf ablegen. Bei einem fehlgeschlagenen Rettungswurf erleidet eine Kreatur {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}}schaden, bei einem erfolgreichen Rettungswurf halb so viel.",
+        "fr": "Vous créez un mur de feu sur une surface solide à portée. Vous pouvez faire un mur mesurant jusqu'à 60 pieds de long, 20 pieds de haut et 1 pied d'épaisseur, ou un mur circulaire de 20 pieds de diamètre, 20 pieds de haut et 1 pied d'épaisseur. Le mur est opaque et dure pour toute la durée. Lorsque le mur apparaît, chaque créature dans sa zone doit effectuer un jet de sauvegarde de Dextérité. En cas d'échec, elle subit {{@this.effect.damage.hit.full}} dégâts {{@this.effect.damage.type}}, ou la moitié en cas de réussite.",
+        "zh": "你在范围内的固体表面上制造出一道火墙。你可以使墙长达 60 英尺、高 20 英尺、厚 1 英尺，或者是一个直径达 20 英尺、高 20 英尺、厚 1 英尺的环状墙。墙是不透明的，并在持续时间内存在。当墙出现时，该区域内的每个生物必须进行敏捷豁免检定。豁免失败时，生物受到 {{@this.effect.damage.hit.full}} {{@this.effect.damage.type}} 伤害；豁免成功时，受到一半伤害。",
+        "jp": "射程内の静止した表面上に火の壁を作り出す。壁の形状は、長さ60フィート、高さ20フィート、厚さ1フィートまでの直線状にするか、あるいは直径20フィート、高さ20フィート、厚さ1フィートまでの環状にすることができる。壁は不透明で、持続時間中持続する。壁が出現したとき、そのエリア内のクリーチャーはみな【敏捷力】セーヴィング・スローを行わねばならず、失敗すると{{@this.effect.damage.hit.full}}の{{@this.effect.damage.type}}ダメージを受け、成功すれば半分のダメージを受ける。"
+      },
+      "flags": 32,
+      "flags_gameSystems": 16386,
+      "credits": {
+        "slug": "dnd-5e-srd-5-1",
+        "title": "System Reference Document 5.1",
+        "url": "https://dnd.wizards.com/resources/systems-reference-document",
+        "desc": {
+          "en": "Mechanics adapted from the Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "es": "Mecánicas adaptadas del Documento de Referencia del Sistema 5.1 de Dungeons & Dragons 5.ª edición.",
+          "de": "Mechaniken adaptiert aus dem Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "fr": "Mécaniques adaptées du System Reference Document 5.1 de Dungeons & Dragons 5e édition.",
+          "zh": "改编自《龙与地下城》第五版系统参考文档 5.1 的机制。",
+          "jp": "ダンジョンズ＆ドラゴンズ第5版システム・リファレンス・ドキュメント5.1より翻案した機構。"
+        },
+        "disclaimer": {
+          "en": "This work includes material from the System Reference Document 5.1 by Wizards of the Coast LLC, available under the Creative Commons Attribution 4.0 International License.",
+          "es": "Esta obra incluye material del System Reference Document 5.1 de Wizards of the Coast LLC, disponible bajo la Licencia Creative Commons Atribución 4.0 Internacional.",
+          "de": "Dieses Werk enthält Material aus dem System Reference Document 5.1 von Wizards of the Coast LLC, verfügbar unter der Creative Commons Namensnennung 4.0 International Lizenz.",
+          "fr": "Cette œuvre inclut du contenu du System Reference Document 5.1 de Wizards of the Coast LLC, disponible sous la licence Creative Commons Attribution 4.0 International.",
+          "zh": "本作品包含来自 Wizards of the Coast LLC 的《System Reference Document 5.1》的素材，依据知识共享署名 4.0 国际许可协议提供。",
+          "jp": "本作品には、Wizards of the Coast LLC による System Reference Document 5.1 の素材が含まれ、クリエイティブ・コモンズ 表示 4.0 国際ライセンスのもとで提供されています。"
+        },
+        "copyright": "© Wizards of the Coast LLC — SRD 5.1, CC BY 4.0",
+        "flags": 1,
+        "type": 0
+      },
+      "flags_visibility": 1025
+    }
+  ]
+}

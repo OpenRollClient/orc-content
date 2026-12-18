@@ -43,7 +43,7 @@ assert.match(data.sha256, /^[0-9a-f]{64}$/)
 assert.match(data.attribution, /System Reference Document 5\.1/)
 assert.match(data.attribution, /Creative Commons Attribution 4\.0/)
 assert.equal(Object.hasOwn(data, 'entries'), false, 'duplicate abbreviated entries must stay removed')
-assert.equal(paired.length, 6)
+assert.equal(paired.length, 11)
 assert.deepEqual(Object.keys(entryFiles).sort(), Object.values(data.index).sort())
 assert.equal(new Set(Object.values(data.index)).size, paired.length)
 
@@ -180,7 +180,7 @@ const appSource = readFileSync('app.js', 'utf8')
 assert.equal(/\.innerHTML\b|\.outerHTML\b|document\.write\b/.test(appSource), false)
 assert.match(appSource, /textContent/)
 
-console.log(`${ids.length} references, ${paired.length} canonical entries, ${ids.length - paired.length} pending. All drift, provenance, schema and pack checks passed.`)
+
 
 // The release inventory must remain separate from the media catalog.
 const {entryRelease: release} = read('manifest.json')
@@ -196,3 +196,4 @@ for (const slug of release.entries) {
     else assert(entryFiles[slug].effects.some(effect => effect.grantedAbility?.slug === link.target))
   }
 }
+console.log(`${ids.length} references, ${paired.length} canonical entries, ${ids.length - paired.length} pending. All drift, provenance, schema and pack checks passed.`)
