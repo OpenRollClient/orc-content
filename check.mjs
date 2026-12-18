@@ -173,6 +173,9 @@ assert.throws(() => badEntry('fireball', entry => { delete entry.contents[1].cre
 assert.throws(() => badEntry('fireball', entry => { entry.contents[1].credits.slug = 'dnd-5e-srd-5-1'; entry.contents[1].credits.title = 'System Reference Document 5.1' }))
 assert.throws(() => badEntry('fireball', entry => { entry.links[0].resolution = 'entries/spells/../../private.json' }))
 assert.throws(() => badEntry('fireball', entry => { entry.contents[1].text.en = '' }))
+assert.throws(() => badEntry('fireball', entry => { delete entry.contents[2].flags_gameSystems }))
+assert.throws(() => badEntry('fireball', entry => { entry.contents[1].flags_gameSystems |= 16386 }))
+assert.throws(() => badEntry('fireball', entry => { entry.contents[2].flags_gameSystems = 1025 }))
 assert.throws(() => validateEntry('../fireball', entryFiles.fireball))
 
 // The page layer must keep using safe DOM text APIs.

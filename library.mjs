@@ -146,11 +146,11 @@ export function validateEntry(slug, entry) {
     if ((content.flags & SPECIFIC_EDITION_MECHANICS) !== 0) {
       if (!content.credits) throw Error(where + ' needs a public source credit.')
       if (content.credits.slug === 'orc-first-edition' &&
-          content.flags_gameSystems !== undefined && (content.flags_gameSystems & 1025) !== 1025) {
+          content.flags_gameSystems !== 1025) {
         throw Error(where + ' ORC credit does not match its game-system flags.')
       }
       if (content.credits.slug === 'dnd-5e-srd-5-1' &&
-          content.flags_gameSystems !== undefined && (content.flags_gameSystems & 16386) !== 16386) {
+          content.flags_gameSystems !== 16386) {
         throw Error(where + ' SRD credit does not match its game-system flags.')
       }
     }

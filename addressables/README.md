@@ -78,3 +78,13 @@ or generated output.
   provenance and licenses.
 - The builder uses only Node built-ins and Bun only for the optional real-loader
   smoke, with argument arrays and no shell interpolation.
+
+## Check a downloaded release
+
+Use a fresh output directory from the [release gate](../README.md#verify) at the matching revision. Download the ZIP linked by the trusted manifest. Run the following with Python 3.9 or newer.
+
+```sh
+python3 addressables/verify-release.py "$DOWNLOADED_ZIP" "$NEW_OUTPUT_DIRECTORY"
+```
+
+The check reads the ZIP without extracting it. It verifies the archive digest, notice, complete file inventory, every payload hash and byte equality with the clean build. A mismatch stops the check before installation.
