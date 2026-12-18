@@ -3,8 +3,8 @@
   "source": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
   "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
   "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
-  "changes": "Spell headings indexed with local IDs. OpenRollClient entry facts projected into a partial lookup. Observed flags are subsets. No executable spells or rules text.",
-  "coverage": "Use the 319 bold spell titles from Acid Arrow through Zone of Truth on PDF pages 114–193. Lowercase, remove curly apostrophes, replace nonletter runs with a hyphen and prefix srd:5.1:. Subtract entries[].sourceId from roster keys for 317 pending review. Only 2 paired. Pending does not imply absence from the game.",
+  "changes": "Spell headings indexed with local IDs. OpenRollClient entry facts projected into a partial lookup. Observed flags are subsets. No executable spells or rules text. Reference data includes normalized school and level with base effects and components for paired spells.",
+  "coverage": "Use the 319 bold spell titles from Acid Arrow through Zone of Truth on PDF pages 114–193. Lowercase, remove curly apostrophes, replace nonletter runs with a hyphen and prefix srd:5.1:. Subtract entries[].sourceId from roster keys for 313 pending review. 6 paired. Pending does not imply absence from the game.",
   "example": "jq '. as $doc | .entries[] | select(.slug == \"magic-missile\") | [$doc.roster[.sourceId], .damage.diceNotation]' spells.json",
   "roster": {
     "srd:5.1:acid-arrow": "Acid Arrow",
@@ -356,6 +356,57 @@
         "diceNotation": "3d4+3",
         "scope": "three darts combined"
       }
+    },
+    {
+      "sourceId": "srd:5.1:shield",
+      "slug": "shield",
+      "page": 179,
+      "family": [
+        "Abjuration"
+      ],
+      "componentsObserved": [
+        "Verbal",
+        "Somatic"
+      ]
+    },
+    {
+      "sourceId": "srd:5.1:cure-wounds",
+      "slug": "cure-wounds",
+      "page": 132,
+      "family": [
+        "Evocation"
+      ],
+      "componentsObserved": [
+        "Verbal",
+        "Somatic"
+      ],
+      "roll": "1d8+SpellcastingAbilityModifier"
+    },
+    {
+      "sourceId": "srd:5.1:healing-word",
+      "slug": "healing-word",
+      "page": 153,
+      "family": [
+        "Evocation"
+      ],
+      "componentsObserved": [
+        "Verbal"
+      ],
+      "roll": "1d4+modifier"
+    },
+    {
+      "sourceId": "srd:5.1:sleep",
+      "slug": "sleep",
+      "page": 180,
+      "family": [
+        "Enchantment"
+      ],
+      "componentsObserved": [
+        "Verbal",
+        "Somatic",
+        "Material"
+      ],
+      "roll": "5d8"
     }
   ]
 }
