@@ -263,7 +263,7 @@ function parseArgs(argv) {
       args.packages.push({ scope: raw.slice(0, eq), source: raw.slice(eq + 1) })
     } else throw new Error(`Unknown argument: ${token}`)
   }
-  if (!args.out) throw new Error('Usage: node build-addressables.mjs --out <external-temp-dir> [--source entries/spells] [--scope public-spells] [--package scope=dir ...] [--workspace <local-game-workspace>]')
+  if (!args.out) throw new Error('Usage: bun build-addressables.mjs --out <external-temp-dir> [--source entries/spells] [--scope public-spells] [--package scope=dir ...] [--workspace <local-game-workspace>]')
   if (args.packages.length > 0 && (args.source !== undefined || args.scope !== undefined)) {
     throw new Error('Use either --source/--scope or one or more --package arguments, not both')
   }

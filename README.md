@@ -8,13 +8,13 @@
 
 [Spell entries](entries/spells/) own the public definitions. Each JSON file has a stable slug independent of any rulebook. Localized content blocks carry their own credits. The [SRD 5.1 index](editions/5.1/spells.json) points from source IDs to those slugs. It covers thirteen of 319 reference spells. The other 306 titles have no entry in this import. Original ORC work does not require an SRD mapping.
 
-The site reads these files directly. The [addressable builder](addressables/README.md) projects their gameplay fields into a downloadable package. The game still requires a separate, approved content rollout. This repository is not an npm dependency.
+The site reads these files directly. The [addressable builder](addressables/README.md) projects their gameplay fields into a downloadable package. The game still requires a separate, approved content rollout. Use the catalog files directly.
 
 Bless and Hold Monster have credited rules for manual resolution and no automated effects. Sleep remains visible for review. Its condition target is unresolved in the source and it is excluded from the release. Shield references Magic Missile at use time. Fire Bolt, Heat Metal and Magic Missile inherit missing placeholders in five localized damage labels each. The numeric effects match the game. Fireball includes its granted casting ability.
 
 ## Verify
 
-Run `node check.mjs` and `node --test addressables/build-addressables.test.mjs` from the repository root. The release gate additionally requires the matching game workspace, Bun 1.4.5 and the [official SRD PDF](https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf).
+Run `bun check.mjs` and `bun test addressables/build-addressables.test.mjs` from the repository root. The release gate additionally requires the matching game workspace, Bun 1.4.5 and the [official SRD PDF](https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf).
 
 ```sh
 bun release-check.mjs --workspace "$GAME_ROOT" --pdf "$SRD_PDF" --out "$NEW_OUTPUT_DIRECTORY"

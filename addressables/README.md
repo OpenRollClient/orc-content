@@ -9,7 +9,7 @@ in a temporary or deployment build directory.
 The command below builds all entries, including review holds. Never distribute this preview. For a release use the [workspace parity gate](../README.md#verify).
 
 ```bash
-node build-addressables.mjs --out /tmp/orc-public-spells
+bun build-addressables.mjs --out /tmp/orc-public-spells
 ```
 
 The default package reads `entries/spells/*.json` and writes:
@@ -31,7 +31,7 @@ The builder is edition- and origin-neutral. Package another directory or serve
 multiple editions/originals together with repeatable `--package` arguments:
 
 ```bash
-node build-addressables.mjs --out /tmp/orc-packages \
+bun build-addressables.mjs --out /tmp/orc-packages \
   --package public-spells=entries/spells \
   --package dnd-5-1-spells=entries/editions/5.1/spells \
   --package originals=entries/originals/spells
@@ -47,7 +47,7 @@ Pass a local ORC game workspace to run the real Core catalogue opener, hash
 verifier, Markdown decoder, and dependency loader over the generated files:
 
 ```bash
-node build-addressables.mjs --out /tmp/orc-public-spells --workspace /path/to/orc
+bun build-addressables.mjs --out /tmp/orc-public-spells --workspace /path/to/orc
 ```
 
 Or run it directly with Bun from the workspace's `core` directory:
@@ -76,8 +76,8 @@ or generated output.
 - Assets referenced by an entry (portraits, art, audio) are not generated here
   and must be published through the existing media pipeline with their own
   provenance and licenses.
-- The builder uses only Node built-ins and Bun only for the optional real-loader
-  smoke, with argument arrays and no shell interpolation.
+- Run the builder and the optional loader smoke test with Bun. The builder
+  passes arguments directly without shell interpolation.
 
 ## Check a downloaded release
 
