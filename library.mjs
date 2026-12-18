@@ -228,3 +228,17 @@ export function resolve(pack, library) {
     return entry
   })
 }
+
+/** Match only credited entries. Original ORC spells can share a reference title. */
+export function editionEntries(data, records) {
+  const entries = new Map()
+  const index = {}
+  for (const [slug, entry] of records) {
+    if (!entry.contents.some(block => block.credits?.slug === data.credit)) continue
+    const id = 'srd:' + data.edition + ':' + slug
+    if (!Object.hasOwn(data.roster, id) || entries.has(slug)) throw Error('Invalid edition mapping: ' + slug)
+    entries.set(slug, entry)
+    index[id] = slug
+  }
+  return {index, entries}
+}

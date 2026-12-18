@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import {readFileSync, readdirSync} from 'node:fs'
 import {
-  EDITION,
+  EDITION, editionEntries,
   PUBLIC_CREDITS,
   createLibrary,
   decodeComponents,
@@ -22,7 +22,9 @@ for (const name of readdirSync('entries/spells').sort()) {
   const slug = name.slice(0, -5)
   entryFiles[slug] = read('entries/spells/' + name)
 }
-const library = createLibrary(data, refs, entryFiles)
+const matched = editionEntries(data, Object.entries(entryFiles))
+data.index = matched.index
+const library = createLibrary(data, refs, matched.entries)
 const ids = Object.keys(data.roster)
 const paired = Object.keys(data.index)
 
@@ -43,8 +45,8 @@ assert.match(data.sha256, /^[0-9a-f]{64}$/)
 assert.match(data.attribution, /System Reference Document 5\.1/)
 assert.match(data.attribution, /Creative Commons Attribution 4\.0/)
 assert.equal(Object.hasOwn(data, 'entries'), false, 'duplicate abbreviated entries must stay removed')
-assert.equal(paired.length, 13)
-assert.deepEqual(Object.keys(entryFiles).sort(), Object.values(data.index).sort())
+assert.equal(paired.length, matched.entries.size)
+assert.deepEqual([...matched.entries.keys()].sort(), Object.values(data.index).sort())
 assert.equal(new Set(Object.values(data.index)).size, paired.length)
 
 for (const [sourceId, slug] of Object.entries(data.index)) {

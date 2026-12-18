@@ -1,4 +1,4 @@
-import {decodeComponents, decodeSchool, diceNotations, entryUrl, createLibrary} from './library.mjs'
+import {EDITION, editionEntries, decodeComponents, decodeSchool, diceNotations, entryUrl, createLibrary} from './library.mjs'
 import {resolve} from './pack.mjs'
 
 const el = id => document.getElementById(id)
@@ -47,21 +47,24 @@ function publicCredits(entry) {
 }
 
 async function start() {
-  const [data, refs, sample] = await Promise.all([
-    json('editions/5.1/spells.json'),
-    json('editions/5.1/reference.json'),
+  const [data, refs, sample, {entryRelease}] = await Promise.all([
+    json('editions/' + EDITION + '/spells.json'),
+    json('editions/' + EDITION + '/reference.json'),
     json('example.json'),
+    json('manifest.json'),
   ])
-  const slugs = Object.values(data.index || {})
+  const slugs = [...entryRelease.entries, ...entryRelease.held]
   const records = new Map()
   await Promise.all(slugs.map(async slug => {
     records.set(slug, await json(entryUrl(slug)))
   }))
-  const library = createLibrary(data, refs, records)
+  const {index, entries} = editionEntries(data, records)
+  const library = createLibrary({...data, index}, refs, entries)
+  el('edition').options[0].textContent = 'SRD ' + data.edition
   const {roster: names, references: reference} = library
   const ids = Object.keys(names)
   const paired = library.index
-  let current = 'srd:5.1:fireball'
+  let current = Object.keys(paired).sort()[0] ?? ids[0]
   const actionUrl = 'https://github.com/OpenRollClient/orc-content/issues/new'
 
   const selected = () => {
@@ -100,7 +103,7 @@ async function start() {
     }
     const name = names[id]
     const source = data.source + '#page=' + ref.page
-    document.title = `${name} · SRD 5.1 · OpenRollClient`
+    document.title = `${name} · SRD ${data.edition} · OpenRollClient`
     const school = decodeSchool(entry?.flags_family)
     const components = entry ? decodeComponents(entry.flags_extra) || undefined : undefined
     const levelLabel = ref.level === 0 ? 'Cantrip' : String(ref.level)
@@ -112,7 +115,7 @@ async function start() {
     ]
 
     const issue = new URL(actionUrl)
-    issue.searchParams.set('title', `[SRD 5.1] ${name} · ${entry ? 'Correction' : 'Pairing'}`)
+    issue.searchParams.set('title', `[SRD ${data.edition}] ${name} · ${entry ? 'Correction' : 'Pairing'}`)
     issue.searchParams.set('body', [
       id,
       source,
@@ -125,7 +128,7 @@ async function start() {
 
     const article = el('detail')
     article.replaceChildren(
-      node('small', `SRD 5.1 · ${entry ? 'PAIRED' : 'AWAITING REVIEW'}`),
+      node('small', `SRD ${data.edition} · ${entry ? 'PAIRED' : 'AWAITING REVIEW'}`),
       node('h2', name),
     )
     const meta = node('p')
@@ -143,8 +146,8 @@ async function start() {
     const idLine = node('p')
     idLine.append(node('code', id))
     article.append(meta, idLine)
-    if (entry?.effects.some(effect => effect.definedTarget?.slug === '##replace##')) {
-      article.append(node('p', 'Reference only. The source has an unresolved effect target, so this spell is excluded from the runtime release.'))
+    if (entryRelease.held.includes(canonicalSlug)) {
+      article.append(node('p', 'Reference only. This spell is excluded from the runtime release.'))
     }
 
     if (entry?.effects.some(({desc}) => {
@@ -165,7 +168,7 @@ async function start() {
     const table = node('table', undefined, {'aria-label': 'Spell field comparison'})
     const thead = node('thead')
     const headRow = node('tr')
-    for (const label of ['Field', 'SRD 5.1', 'ORC', 'Status']) headRow.append(node('th', label, {scope: 'col'}))
+    for (const label of ['Field', 'SRD ' + data.edition, 'ORC', 'Status']) headRow.append(node('th', label, {scope: 'col'}))
     thead.append(headRow)
     const tbody = node('tbody')
     for (const [key, srdValue, orcValue, status] of rows) {

@@ -6,7 +6,7 @@
 
 [Download the twelve-spell candidate](https://github.com/OpenRollClient/orc-content/releases/download/spells-v0.1.0-rc.3/orc-spells-0.1.0-rc.3.zip) · [SHA-256](https://github.com/OpenRollClient/orc-content/releases/download/spells-v0.1.0-rc.3/orc-spells-0.1.0-rc.3.zip.sha256). Verify the ZIP before extracting. Keep NOTICE.txt with the data.
 
-[Spell entries](entries/spells/) own the public definitions. Each JSON file has a stable slug independent of any rulebook. Localized content blocks carry their own credits. The [SRD 5.1 index](editions/5.1/spells.json) points from source IDs to those slugs. It covers thirteen of 319 reference spells. The other 306 titles have no entry in this import. Original ORC work does not require an SRD mapping.
+[Spell entries](entries/spells/) own the public definitions. Each JSON file has a stable slug independent of any rulebook. Localized content blocks carry their own credits. The site matches the SRD roster against canonical spell slugs and edition credits in the release inventory. Original ORC work does not require an SRD mapping.
 
 The site reads these files directly. The [addressable builder](addressables/README.md) projects their gameplay fields into a downloadable package. The game still requires a separate, approved content rollout. This repository is not an npm dependency.
 
