@@ -43,7 +43,7 @@ assert.match(data.sha256, /^[0-9a-f]{64}$/)
 assert.match(data.attribution, /System Reference Document 5\.1/)
 assert.match(data.attribution, /Creative Commons Attribution 4\.0/)
 assert.equal(Object.hasOwn(data, 'entries'), false, 'duplicate abbreviated entries must stay removed')
-assert.equal(paired.length, 11)
+assert.equal(paired.length, 13)
 assert.deepEqual(Object.keys(entryFiles).sort(), Object.values(data.index).sort())
 assert.equal(new Set(Object.values(data.index)).size, paired.length)
 
@@ -88,6 +88,12 @@ for (const [sourceId, slug] of Object.entries(data.index)) {
   }
 }
 
+for (const slug of ['bless', 'hold-monster']) {
+  const entry = library.entries.get(slug)
+  assert.deepEqual(entry.effects, [])
+  assert.throws(() => validateEntry(slug, {...entry, contents: []}))
+  assert.throws(() => validateEntry(slug, {...entry, effects: [{}]}))
+}
 // Pack resolution returns the actual canonical entry objects.
 assert.equal(resolve(pack, library).length, 2)
 for (const [sourceId, slug] of Object.entries(data.index)) {

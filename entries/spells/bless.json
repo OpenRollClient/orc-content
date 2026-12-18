@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "kind": "ability",
+  "category": "spell",
+  "slug": "bless",
+  "template": "TEMPLATE_ABILITY__SPELL__RANGED",
+  "name": {
+    "en": "Bless",
+    "es": "Bendición",
+    "de": "Segen",
+    "fr": "Bénédiction",
+    "zh": "祝福术",
+    "jp": "祝福"
+  },
+  "desc": {
+    "en": "A prayer of fortitude and luck, laid like a mantle over the worthy. Those it touches feel a quiet certainty settle in, their hands steadier and their resolve firmer, as if the gods themselves lean in to guide the moment.",
+    "es": "Una oración de fortaleza y suerte, tendida como un manto sobre los dignos. Quienes toca sienten asentarse en ellos una serena certeza: manos más firmes y voluntad más templada, como si los propios dioses se inclinaran para guiar el momento.",
+    "de": "Ein Gebet der Stärke und des Glücks, wie ein Mantel über die Würdigen gelegt. Die Berührten spüren stille Gewissheit in sich einziehen, ruhigere Hände und gefestigten Mut, als neigten sich die Götter selbst herab, um den Augenblick zu lenken.",
+    "fr": "Une prière de vaillance et de chance, posée comme un manteau sur ceux qui en sont dignes. Ceux qu'elle touche sentent une certitude paisible s'installer, les mains plus fermes et le cœur plus résolu, comme si les dieux eux-mêmes se penchaient pour guider l'instant.",
+    "zh": "一道祝祷勇气与好运的祈愿，如披风般覆在当受之人身上。被触及者感到一种沉静的笃定落进心底，双手更稳，意志更坚，仿佛诸神亲自俯身，指引这一瞬。",
+    "jp": "力と幸運への祈り。ふさわしい者たちの肩に、外套のようにそっと掛けられる。触れた者たちは、静かな確信が心に落ち着くのを感じる。手はより確かに、意志はより固く——まるで神々自身が身を乗り出して、この一瞬を導いているかのように。"
+  },
+  "activationTemplate": "DEFAULT_ACTIVATION_ONE_ACTION",
+  "rangeTemplate": "DEFAULT_ABILITY_RANGE_RANGED__30FT",
+  "areaTemplate": "DEFAULT_ABILITY_AREA_ACTOR",
+  "activation": {
+    "type": 1,
+    "cost": 1,
+    "costType": 1,
+    "condition": ""
+  },
+  "range": {
+    "type": 16,
+    "distance": 9,
+    "flags": 4
+  },
+  "area": {
+    "shape": 0,
+    "size": 0,
+    "flags": 4,
+    "width": 0,
+    "height": 0
+  },
+  "type": 65,
+  "flags": 512,
+  "flags_extra": 950273,
+  "flags_family": 131080,
+  "flags_source": 48,
+  "flags_rarity": 1024,
+  "flags_genre": 1073741824,
+  "flags_visibility": 1,
+  "criteria_grant": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 4096,
+      "targetId": "",
+      "flags": 128,
+      "value": 1
+    }
+  ],
+  "criteria_usage": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 256,
+      "value": 1
+    }
+  ],
+  "criteria_target": [
+    {
+      "type": 128,
+      "target": 4,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 2048,
+      "value": 1
+    }
+  ],
+  "attributes": {},
+  "symbols": {
+    "type": [
+      "CoreMechanic",
+      "Spell"
+    ],
+    "flags": [
+      "Ranged"
+    ],
+    "flags_extra": [
+      "Core",
+      "Concentration",
+      "Verbal",
+      "Somatic",
+      "Material"
+    ],
+    "flags_family": [
+      "Enchantment",
+      "Generic"
+    ],
+    "flags_source": [
+      "Divine",
+      "Natural"
+    ],
+    "flags_rarity": [
+      "Common"
+    ],
+    "flags_genre": [
+      "Universal"
+    ],
+    "flags_visibility": [
+      "Public"
+    ],
+    "range": {
+      "type": [
+        "Ranged"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "area": {
+      "shape": [
+        "None"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "activation": {
+      "type": [
+        "Action"
+      ],
+      "costType": [
+        "Action"
+      ]
+    },
+    "effects": []
+  },
+  "effectTemplates": [],
+  "effects": [],
+  "links": [],
+  "contents": [
+    {
+      "text": {
+        "en": "A prayer of fortitude and luck, laid like a mantle over the worthy. Those it touches feel a quiet certainty settle in, their hands steadier and their resolve firmer, as if the gods themselves lean in to guide the moment.",
+        "es": "Una oración de fortaleza y suerte, tendida como un manto sobre los dignos. Quienes toca sienten asentarse en ellos una serena certeza: manos más firmes y voluntad más templada, como si los propios dioses se inclinaran para guiar el momento.",
+        "de": "Ein Gebet der Stärke und des Glücks, wie ein Mantel über die Würdigen gelegt. Die Berührten spüren stille Gewissheit in sich einziehen, ruhigere Hände und gefestigten Mut, als neigten sich die Götter selbst herab, um den Augenblick zu lenken.",
+        "fr": "Une prière de vaillance et de chance, posée comme un manteau sur ceux qui en sont dignes. Ceux qu'elle touche sentent une certitude paisible s'installer, les mains plus fermes et le cœur plus résolu, comme si les dieux eux-mêmes se penchaient pour guider l'instant.",
+        "zh": "一道祝祷勇气与好运的祈愿，如披风般覆在当受之人身上。被触及者感到一种沉静的笃定落进心底，双手更稳，意志更坚，仿佛诸神亲自俯身，指引这一瞬。",
+        "jp": "力と幸運への祈り。ふさわしい者たちの肩に、外套のようにそっと掛けられる。触れた者たちは、静かな確信が心に落ち着くのを感じる。手はより確かに、意志はより固く——まるで神々自身が身を乗り出して、この一瞬を導いているかのように。"
+      },
+      "flags": 2,
+      "flags_visibility": 1025
+    },
+    {
+      "text": {
+        "en": "**Level:** 1st (enchantment)\n**Casting Time:** 1 action\n**Range:** 30 feet\n**Components:** V, S, M (a sprinkling of holy water)\n**Duration:** Concentration, up to 1 minute\n\nYou bless up to three creatures of your choice within range. Until the spell ends, whenever a target makes an attack roll or a saving throw, it can roll a d4 and add the number rolled to the attack roll or saving throw.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st.",
+        "es": "**Nivel:** 1.º (encantamiento)\n**Tiempo de lanzamiento:** 1 acción\n**Alcance:** 30 pies\n**Componentes:** V, S, M (una pizca de agua bendita)\n**Duración:** Concentración, hasta 1 minuto\n\nBendices hasta a tres criaturas de tu elección dentro del alcance. Hasta que el conjuro termine, cada vez que un objetivo haga una tirada de ataque o una tirada de salvación, puede tirar un d4 y sumar el número obtenido a la tirada de ataque o de salvación.\n\n**A niveles superiores.** Cuando lanzas este conjuro usando un espacio de conjuro de nivel 2 o superior, puedes elegir una criatura adicional por cada nivel de espacio por encima de 1.",
+        "de": "**Stufe:** 1 (Verzauberung)\n**Zauberzeit:** 1 Aktion\n**Reichweite:** 30 Fuß\n**Komponenten:** V, G, M (eine Prise Weihwasser)\n**Wirkungsdauer:** Konzentration, bis zu 1 Minute\n\nDu segnest bis zu drei Kreaturen deiner Wahl in Reichweite. Bis der Zauber endet, kann ein Ziel bei jedem Angriffswurf oder Rettungswurf einen W4 würfeln und das Ergebnis zu dem Angriffswurf oder Rettungswurf hinzuzählen.\n\n**Auf höheren Stufen.** Wenn du diesen Zauber mit einem Zauberplatz der Stufe 2 oder höher wirkst, kannst du für jede Stufe über der 1. ein weiteres Ziel wählen.",
+        "fr": "**Niveau :** 1er (enchantement)\n**Temps d'incantation :** 1 action\n**Portée :** 9 mètres (30 pieds)\n**Composantes :** V, S, M (une pincée d'eau bénite)\n**Durée :** Concentration, jusqu'à 1 minute\n\nVous bénissez jusqu'à trois créatures de votre choix à portée. Jusqu'à la fin du sort, chaque fois qu'une cible effectue un jet d'attaque ou un jet de sauvegarde, elle peut lancer un d4 et ajouter le nombre obtenu au jet d'attaque ou de sauvegarde.\n\n**Aux niveaux supérieurs.** Lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, vous pouvez cibler une créature supplémentaire pour chaque niveau d'emplacement au-dessus de 1er.",
+        "zh": "**等级：** 1环（惑控系）\n**施法时间：** 1 个动作\n**范围：** 30 英尺\n**成分：** 言语、姿势、材料（一小撮圣水）\n**持续时间：** 专注，至多 1 分钟\n\n你祝福射程内至多三个你选择的生物。在法术结束前，每当一个目标进行攻击掷骰或豁免掷骰时，它可以掷一颗 d4，并将掷出的数字加到该攻击掷骰或豁免掷骰上。\n\n**升环效果。** 当你使用 2 环或更高环位的法术位施放此法术时，每比 1 环高一级，就可以额外选择一个生物。",
+        "jp": "**レベル：** 1 (心術)\n**発動時間：** 1アクション\n**射程：** 30フィート\n**構成要素：** 音声、動作、物質（聖水をひとつまみ）\n**継続時間：** 集中、最大1分間\n\nあなたは射程内から選んだ、最大3体のクリーチャーを祝福します。呪文が終了するまで、目標が攻撃ロールまたはセーヴィング・スローを行うたびに、d4を振って、出た目をその攻撃ロールまたはセーヴィング・スローに加えることができます。\n\n**高レベルで発動した場合。** この呪文を2レベル以上の呪文スロットで発動した場合、1レベルを超えるスロット・レベルごとに、目標を1体追加できます。"
+      },
+      "flags": 32,
+      "flags_gameSystems": 16386,
+      "credits": {
+        "slug": "dnd-5e-srd-5-1",
+        "title": "System Reference Document 5.1",
+        "url": "https://dnd.wizards.com/resources/systems-reference-document",
+        "desc": {
+          "en": "Mechanics adapted from the Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "es": "Mecánicas adaptadas del Documento de Referencia del Sistema 5.1 de Dungeons & Dragons 5.ª edición.",
+          "de": "Mechaniken adaptiert aus dem Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "fr": "Mécaniques adaptées du System Reference Document 5.1 de Dungeons & Dragons 5e édition.",
+          "zh": "改编自《龙与地下城》第五版系统参考文档 5.1 的机制。",
+          "jp": "ダンジョンズ＆ドラゴンズ第5版システム・リファレンス・ドキュメント5.1より翻案した機構。"
+        },
+        "disclaimer": {
+          "en": "This work includes material from the System Reference Document 5.1 by Wizards of the Coast LLC, available under the Creative Commons Attribution 4.0 International License.",
+          "es": "Esta obra incluye material del System Reference Document 5.1 de Wizards of the Coast LLC, disponible bajo la Licencia Creative Commons Atribución 4.0 Internacional.",
+          "de": "Dieses Werk enthält Material aus dem System Reference Document 5.1 von Wizards of the Coast LLC, verfügbar unter der Creative Commons Namensnennung 4.0 International Lizenz.",
+          "fr": "Cette œuvre inclut du contenu du System Reference Document 5.1 de Wizards of the Coast LLC, disponible sous la licence Creative Commons Attribution 4.0 International.",
+          "zh": "本作品包含来自 Wizards of the Coast LLC 的《System Reference Document 5.1》的素材，依据知识共享署名 4.0 国际许可协议提供。",
+          "jp": "本作品には、Wizards of the Coast LLC による System Reference Document 5.1 の素材が含まれ、クリエイティブ・コモンズ 表示 4.0 国際ライセンスのもとで提供されています。"
+        },
+        "copyright": "© Wizards of the Coast LLC — SRD 5.1, CC BY 4.0",
+        "flags": 1,
+        "type": 0
+      },
+      "flags_visibility": 1025
+    }
+  ]
+}

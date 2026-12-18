@@ -28,6 +28,7 @@ function componentStatus(reference, observed) {
 
 function effectSummary(entry) {
   if (!entry) return undefined
+  if (!entry.effects.length) return 'Manual resolution'
   const dice = [...diceNotations(entry.effects)]
   return dice.length ? dice.join(' · ') : 'See structured effects'
 }
@@ -151,6 +152,9 @@ async function start() {
       return placeholders.some(token => Object.values(desc).some(text => !text.includes(token)))
     })) {
       article.append(node('p', 'Translation review pending. Some translated effect labels omit information found in English. The damage roll is unchanged.'))
+    }
+    if (entry && !entry.effects.length) {
+      article.append(node('p', 'Manual resolution. The game entry includes rules text but no automated effects.'))
     }
     if (entry?.desc?.en) {
       const summary = node('p', entry.desc.en)

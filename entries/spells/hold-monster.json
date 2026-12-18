@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "kind": "ability",
+  "category": "spell",
+  "slug": "hold-monster",
+  "template": "TEMPLATE_ABILITY__SPELL__ATTACK__RANGED__TARGET_ACTOR",
+  "name": {
+    "en": "Hold Monster",
+    "es": "Retener monstruo",
+    "de": "Monster festhalten",
+    "fr": "Immobilisation de monstre",
+    "zh": "定身怪物",
+    "jp": "ホールド・モンスター"
+  },
+  "desc": {
+    "en": "An enchantment of utter stillness that seizes a single creature and locks it rigid where it stands, muscles bound and will pinned, until the magic frays or the victim shakes it off. Hunters and duelists prize it for taking a dangerous foe out of a fight without a blow struck.",
+    "es": "Un encantamiento de quietud absoluta que atrapa a una sola criatura y la deja rígida donde está, los músculos atados y la voluntad clavada, hasta que la magia se deshilacha o la víctima se sacude de ella. Cazadores y duelistas lo aprecian por sacar de un combate a un enemigo peligroso sin asestar un golpe.",
+    "de": "Ein Zauber vollkommener Reglosigkeit, der eine einzelne Kreatur ergreift und sie starr an Ort und Stelle bannt, die Muskeln gebunden und der Wille festgenagelt, bis der Zauber ausfranst oder das Opfer ihn abschüttelt. Jäger und Duellanten schätzen ihn, um einen gefährlichen Feind ohne einen einzigen Schlag aus dem Kampf zu nehmen.",
+    "fr": "Un enchantement d'immobilité totale qui saisit une seule créature et la fige, raide, là où elle se tient, les muscles liés et la volonté clouée, jusqu'à ce que la magie s'effiloche ou que la victime s'en défasse. Chasseurs et duellistes le prisent pour retirer un ennemi dangereux d'un combat sans porter un seul coup.",
+    "zh": "一种极致静止的附魔，攫住一个生物并将其僵直地锁在原地，肌肉被缚、意志被钉，直到魔法磨散或受害者将其甩脱。猎手与决斗者珍视它，因它能不费一击便将危险的敌人逐出战斗。",
+    "jp": "完全なる静止の魅了の術。ただ一体のクリーチャーを捕らえ、その場に硬直させて縛りつけ、筋肉を縛め意志を釘付けにし、魔法がほつれるか、犠牲者が振り払うまで解けない。狩人や決闘者は、一撃も加えずに危険な敵を戦いから退けられるがゆえにこれを重んじる。"
+  },
+  "activationTemplate": "DEFAULT_ACTIVATION_ONE_ACTION",
+  "rangeTemplate": "DEFAULT_ABILITY_RANGE_RANGED__90FT",
+  "areaTemplate": "DEFAULT_ABILITY_AREA_ACTOR",
+  "activation": {
+    "type": 1,
+    "cost": 1,
+    "costType": 1,
+    "condition": ""
+  },
+  "range": {
+    "type": 16,
+    "distance": 27,
+    "flags": 4
+  },
+  "area": {
+    "shape": 0,
+    "size": 0,
+    "flags": 4,
+    "width": 0,
+    "height": 0
+  },
+  "type": 65,
+  "flags": 576,
+  "flags_extra": 950273,
+  "flags_family": 131080,
+  "flags_source": 40,
+  "flags_rarity": 1024,
+  "flags_genre": 1073741824,
+  "flags_visibility": 1,
+  "criteria_grant": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 4096,
+      "targetId": "",
+      "flags": 128,
+      "value": 1
+    }
+  ],
+  "criteria_usage": [
+    {
+      "type": 128,
+      "target": 2,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 256,
+      "value": 1
+    }
+  ],
+  "criteria_target": [
+    {
+      "type": 128,
+      "target": 4,
+      "targetType": 1,
+      "targetId": "",
+      "flags": 2048,
+      "value": 1
+    }
+  ],
+  "attributes": {},
+  "symbols": {
+    "type": [
+      "CoreMechanic",
+      "Spell"
+    ],
+    "flags": [
+      "Attack",
+      "Ranged"
+    ],
+    "flags_extra": [
+      "Core",
+      "Concentration",
+      "Verbal",
+      "Somatic",
+      "Material"
+    ],
+    "flags_family": [
+      "Enchantment",
+      "Generic"
+    ],
+    "flags_source": [
+      "Arcane",
+      "Natural"
+    ],
+    "flags_rarity": [
+      "Common"
+    ],
+    "flags_genre": [
+      "Universal"
+    ],
+    "flags_visibility": [
+      "Public"
+    ],
+    "range": {
+      "type": [
+        "Ranged"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "area": {
+      "shape": [
+        "None"
+      ],
+      "flags": [
+        "Meters"
+      ]
+    },
+    "activation": {
+      "type": [
+        "Action"
+      ],
+      "costType": [
+        "Action"
+      ]
+    },
+    "effects": []
+  },
+  "effectTemplates": [],
+  "effects": [],
+  "links": [],
+  "contents": [
+    {
+      "text": {
+        "en": "A hulking brute is frozen rigid mid-motion, bound in glowing rings of golden paralytic runes that circle its limbs and torso. Faint sigils of holding shimmer in the air around the immobilized creature, its muscles locked and eyes wide, a soft radiant light pinning it helpless against the gloom.",
+        "es": "Un bruto corpulento queda congelado y rígido a mitad de un movimiento, atado en relucientes anillos de runas paralizantes doradas que rodean sus miembros y su torso. Tenues sígilos de inmovilización relucen en el aire alrededor de la criatura paralizada, sus músculos bloqueados y sus ojos muy abiertos, una suave luz radiante clavándolo indefenso contra la penumbra.",
+        "de": "Ein massiger Unhold ist mitten in der Bewegung erstarrt, gebunden in glühenden Ringen goldener Lähmungsrunen, die seine Glieder und seinen Rumpf umkreisen. Schwache Festhalte-Sigillen schimmern in der Luft um die bewegungslose Kreatur, ihre Muskeln verriegelt und die Augen weit aufgerissen, ein sanftes strahlendes Licht heftet sie hilflos gegen das Dunkel.",
+        "fr": "Une brute massive est figée, rigide, en plein mouvement, ligotée dans des anneaux lumineux de runes paralysantes dorées qui encerclent ses membres et son torse. De faibles sigils d'immobilisation scintillent dans l'air autour de la créature immobilisée, ses muscles verrouillés et les yeux écarquillés, une douce lumière rayonnante la clouant, impuissante, contre la pénombre.",
+        "zh": "一个魁伟的巨怪在动作中途被冻结僵直，被一圈圈发光的金色麻痹符文缠束，环绕着它的四肢与躯干。淡淡的定身符文在这动弹不得的生物周围于空中闪烁，它的肌肉被锁死、双眼圆睁，一片柔和的辉光将它无助地钉在幽暗之中。",
+        "jp": "巨大な怪物が動作の途中で硬直して凍りつき、その手足と胴を巡る金色の麻痺のルーンの輝く輪に縛られている。かすかな束縛の印形が動けなくなったクリーチャーの周りの宙で瞬き、その筋肉は固まり目は見開かれ、柔らかな輝く光がそれを薄闇を背に無力に釘付けにする。"
+      },
+      "flags": 2,
+      "flags_visibility": 1025
+    },
+    {
+      "text": {
+        "en": "The caster targets one creature within range; unless it resists with a Wisdom save, it is held paralyzed for the duration. At the end of each of its turns it may attempt the save again to break free. The undead are unaffected.",
+        "es": "El lanzador elige a una criatura dentro del alcance; salvo que resista con una salvación de Sabiduría, queda paralizada mientras dure el hechizo. Al final de cada uno de sus turnos puede intentar de nuevo la salvación para liberarse. Los muertos vivientes no se ven afectados.",
+        "de": "Der Zaubernde nimmt eine Kreatur in Reichweite ins Visier; gelingt ihr kein Weisheitsrettungswurf, ist sie für die Dauer gelähmt. Am Ende jedes ihrer Züge darf sie den Rettungswurf erneut versuchen, um sich zu befreien. Untote sind nicht betroffen.",
+        "fr": "Le lanceur cible une créature à portée ; à moins qu'elle ne résiste par un jet de sauvegarde de Sagesse, elle est paralysée pour la durée du sort. À la fin de chacun de ses tours, elle peut retenter le jet pour se libérer. Les morts-vivants ne sont pas affectés.",
+        "zh": "施法者选定射程内一个生物；除非它以感知豁免抵抗，否则将在持续时间内被麻痹。在其每个回合结束时，它可再次尝试豁免以挣脱。不死生物不受影响。",
+        "jp": "術者は射程内のクリーチャー1体を対象とする。【判断力】セーヴで抵抗しなければ、持続時間中麻痺する。対象は自分の各ターン終了時に再度セーヴを試み、脱することができる。アンデッドは影響を受けない。"
+      },
+      "flags": 32,
+      "flags_gameSystems": 1025,
+      "credits": {
+        "slug": "orc-first-edition",
+        "title": "OpenRollClient — First Edition",
+        "url": "https://openrollclient.com/",
+        "desc": {
+          "en": "The neutral house ruleset of OpenRollClient, the default edition an entry targets.",
+          "es": "El conjunto de reglas neutral de OpenRollClient, la edición predeterminada a la que apunta una entrada.",
+          "de": "Das neutrale Hausregelwerk von OpenRollClient, die Standardedition, auf die ein Eintrag abzielt.",
+          "fr": "Le système de règles neutre d'OpenRollClient, l'édition par défaut que vise une entrée.",
+          "zh": "OpenRollClient 的中立自有规则体系，条目默认对应的版本。",
+          "jp": "OpenRollClient の中立なハウスルール。エントリが既定で対象とする版。"
+        },
+        "disclaimer": {
+          "en": "Original OpenRollClient content.",
+          "es": "Contenido original de OpenRollClient.",
+          "de": "Originaler OpenRollClient-Inhalt.",
+          "fr": "Contenu original OpenRollClient.",
+          "zh": "OpenRollClient 原创内容。",
+          "jp": "OpenRollClient のオリジナルコンテンツ。"
+        },
+        "copyright": "© OpenRollClient",
+        "flags": 1,
+        "type": 0
+      },
+      "flags_visibility": 1025
+    },
+    {
+      "text": {
+        "en": "Choose a creature that you can see within range. The target must succeed on a Wisdom saving throw or be paralyzed for the duration. This spell has no effect on undead. At the end of each of its turns, the target can make another Wisdom saving throw. On a success, the spell ends on the target.",
+        "es": "Elige una criatura que puedas ver dentro del alcance. El objetivo debe superar una tirada de salvación de Sabiduría o quedará paralizado mientras dure. Este hechizo no tiene efecto sobre los muertos vivientes. Al final de cada uno de sus turnos, el objetivo puede realizar otra tirada de salvación de Sabiduría. Si tiene éxito, el hechizo termina para el objetivo.",
+        "de": "Wählen Sie eine Kreatur in Reichweite, die Sie sehen können. Dem Ziel muss ein Weisheitsrettungswurf gelingen, andernfalls ist es für die Dauer gelähmt. Dieser Zauber hat keine Wirkung auf Untote. Am Ende jedes seiner Züge kann das Ziel einen weiteren Weisheitsrettungswurf ablegen. Bei einem Erfolg endet der Zauber für das Ziel.",
+        "fr": "Choisissez une créature que vous pouvez voir à portée. La cible doit réussir un jet de sauvegarde de Sagesse sous peine d'être paralysée pour la durée du sort. Ce sort n'a aucun effet sur les morts-vivants. À la fin de chacun de ses tours, la cible peut effectuer un autre jet de sauvegarde de Sagesse. En cas de réussite, le sort prend fin sur la cible.",
+        "zh": "选择一个在范围内你可以看到的生物。目标必须成功通过感知豁免检定，否则将在持续时间内被麻痹。该法术对不死生物无效。在目标的每个回合结束时，它可以再次进行感知豁免检定。成功时，法术在目标身上结束。",
+        "jp": "射程内に見えるクリーチャーを1体選択する。対象は【判断力】セーヴィング・スローに成功しなければならず、失敗するとこの呪文の持続時間中、麻痺状態になる。この呪文はアンデッドには効果がない。対象は自分のターンの終了時ごとに再び【判断力】セーヴィング・スローを行うことができる。成功すれば、その対象に対する呪文は終了する。"
+      },
+      "flags": 32,
+      "flags_gameSystems": 16386,
+      "credits": {
+        "slug": "dnd-5e-srd-5-1",
+        "title": "System Reference Document 5.1",
+        "url": "https://dnd.wizards.com/resources/systems-reference-document",
+        "desc": {
+          "en": "Mechanics adapted from the Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "es": "Mecánicas adaptadas del Documento de Referencia del Sistema 5.1 de Dungeons & Dragons 5.ª edición.",
+          "de": "Mechaniken adaptiert aus dem Dungeons & Dragons 5th Edition System Reference Document 5.1.",
+          "fr": "Mécaniques adaptées du System Reference Document 5.1 de Dungeons & Dragons 5e édition.",
+          "zh": "改编自《龙与地下城》第五版系统参考文档 5.1 的机制。",
+          "jp": "ダンジョンズ＆ドラゴンズ第5版システム・リファレンス・ドキュメント5.1より翻案した機構。"
+        },
+        "disclaimer": {
+          "en": "This work includes material from the System Reference Document 5.1 by Wizards of the Coast LLC, available under the Creative Commons Attribution 4.0 International License.",
+          "es": "Esta obra incluye material del System Reference Document 5.1 de Wizards of the Coast LLC, disponible bajo la Licencia Creative Commons Atribución 4.0 Internacional.",
+          "de": "Dieses Werk enthält Material aus dem System Reference Document 5.1 von Wizards of the Coast LLC, verfügbar unter der Creative Commons Namensnennung 4.0 International Lizenz.",
+          "fr": "Cette œuvre inclut du contenu du System Reference Document 5.1 de Wizards of the Coast LLC, disponible sous la licence Creative Commons Attribution 4.0 International.",
+          "zh": "本作品包含来自 Wizards of the Coast LLC 的《System Reference Document 5.1》的素材，依据知识共享署名 4.0 国际许可协议提供。",
+          "jp": "本作品には、Wizards of the Coast LLC による System Reference Document 5.1 の素材が含まれ、クリエイティブ・コモンズ 表示 4.0 国際ライセンスのもとで提供されています。"
+        },
+        "copyright": "© Wizards of the Coast LLC — SRD 5.1, CC BY 4.0",
+        "flags": 1,
+        "type": 0
+      },
+      "flags_visibility": 1025
+    }
+  ]
+}

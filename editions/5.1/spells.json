@@ -4,7 +4,7 @@
   "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
   "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
   "changes": "Spell headings indexed with local IDs. Abbreviated duplicate entry definitions were removed from this lookup: spells.json keeps the SRD roster, public attribution, references and a minimal sourceId-to-slug index. Canonical game data lives once in entries/spells/SLUG.json. The edition index contains no executable logic. See each entry for mechanics and edition credits.",
-  "coverage": "Use the 319 bold spell titles from Acid Arrow through Zone of Truth on PDF pages 114–193. Lowercase, remove curly apostrophes, replace nonletter runs with a hyphen and prefix srd:5.1:. The index maps 11 paired source IDs to slug-keyed files under entries/spells/; subtract those from roster keys for 308 pending review. Pending does not imply absence from the game.",
+  "coverage": "Use the 319 bold spell titles from Acid Arrow through Zone of Truth on PDF pages 114–193. Lowercase, remove curly apostrophes, replace nonletter runs with a hyphen and prefix srd:5.1:. The index maps 13 paired source IDs to slug-keyed files under entries/spells/; subtract those from roster keys for 306 pending review. Pending does not imply absence from the game.",
   "example": "jq '.effects[].diceNotation' entries/spells/magic-missile.json",
   "roster": {
     "srd:5.1:acid-arrow": "Acid Arrow",
@@ -338,6 +338,8 @@
     "srd:5.1:heat-metal": "heat-metal",
     "srd:5.1:lightning-bolt": "lightning-bolt",
     "srd:5.1:wall-of-fire": "wall-of-fire",
-    "srd:5.1:wall-of-ice": "wall-of-ice"
+    "srd:5.1:wall-of-ice": "wall-of-ice",
+    "srd:5.1:bless": "bless",
+    "srd:5.1:hold-monster": "hold-monster"
   }
 }

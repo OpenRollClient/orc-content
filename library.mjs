@@ -93,7 +93,13 @@ export function validateEntry(slug, entry) {
   for (const field of ['activation', 'range', 'area']) {
     if (!isRecord(entry.symbols[field])) throw Error(slug + '.symbols.' + field + ' must be an object.')
   }
-  if (!Array.isArray(entry.effects) || !entry.effects.length) throw Error(slug + ' needs at least one effect.')
+  if (!Array.isArray(entry.effects)) throw Error(slug + ' needs an effects array.')
+  // Only reviewed manual entries may have zero structured effects.
+  const manual = ['bless', 'hold-monster'].includes(slug)
+  if (manual !== (entry.effects.length === 0)) throw Error(slug + ' effect coverage changed. Review its automation status.')
+  if (manual && !entry.contents?.some(block => block.flags === SPECIFIC_EDITION_MECHANICS && block.credits?.slug === 'dnd-5e-srd-5-1')) {
+    throw Error(slug + ' needs credited mechanics for manual resolution.')
+  }
   if (!Array.isArray(entry.symbols.effects) || entry.symbols.effects.length !== entry.effects.length) {
     throw Error(slug + '.symbols.effects must align with effects.')
   }
@@ -109,7 +115,7 @@ export function validateEntry(slug, entry) {
   if ((entry.flags_visibility & PUBLIC_VISIBILITY) === 0 || (entry.flags_visibility & UNSAFE_VISIBILITY) !== 0) {
     throw Error(slug + ' must expose public visibility only.')
   }
-  if (!Array.isArray(entry.effects) || !entry.effects.length) throw Error(slug + ' needs at least one effect.')
+
   if (!Array.isArray(entry.effectTemplates) || entry.effectTemplates.length !== entry.effects.length ||
       entry.effectTemplates.some(templates => !Array.isArray(templates) || !templates.length ||
         templates.some(template => typeof template !== 'string' || !template))) {
